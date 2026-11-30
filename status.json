@@ -1,0 +1,176 @@
+{
+  "title": "MASACO ERP: app development status",
+  "generated": "2026-11-30",
+  "stages": [
+    {
+      "key": "planned",
+      "label": "Planned"
+    },
+    {
+      "key": "confirmed",
+      "label": "Design confirmed"
+    },
+    {
+      "key": "building",
+      "label": "Being built"
+    },
+    {
+      "key": "merged",
+      "label": "Built"
+    },
+    {
+      "key": "staging",
+      "label": "On the test system"
+    },
+    {
+      "key": "production",
+      "label": "In production"
+    }
+  ],
+  "apps": [
+    {
+      "tag": "OMAN",
+      "group": "product",
+      "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
+      "stage": "staging",
+      "last_stage": "production",
+      "version": "0.3.2",
+      "version_date": "2026-11-30",
+      "next_version": "0.3.3",
+      "slices_delivered": 3,
+      "note": "Three slices are built. Setup is being tried on the test system."
+    },
+    {
+      "tag": "TANDEM",
+      "group": "product",
+      "description": "Two companies that share stock: the invoices between them are prepared by the system.",
+      "stage": "staging",
+      "last_stage": "production",
+      "version": "0.3.1",
+      "version_date": "2026-11-29",
+      "next_version": "0.4.0",
+      "slices_delivered": 3,
+      "note": "Three slices are built."
+    },
+    {
+      "tag": "HAUL",
+      "group": "product",
+      "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
+      "stage": "confirmed",
+      "last_stage": "production",
+      "version": "",
+      "version_date": "",
+      "next_version": "",
+      "slices_delivered": 0,
+      "note": "The design of the first slice is confirmed. Nothing is built yet."
+    },
+    {
+      "tag": "ALIAS",
+      "group": "product",
+      "description": "Alternate and local names for items, and a search that finds them.",
+      "stage": "planned",
+      "last_stage": "production",
+      "version": "",
+      "version_date": "",
+      "next_version": "",
+      "slices_delivered": 0,
+      "note": ""
+    },
+    {
+      "tag": "FLASH",
+      "group": "product",
+      "description": "Support tool: lets a developer reproduce a reported problem away from the live system.",
+      "stage": "production",
+      "last_stage": "production",
+      "version": "0.2.0",
+      "version_date": "2026-11-25",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "One half runs on a developer machine only, by design."
+    },
+    {
+      "tag": "INTAKE",
+      "group": "product",
+      "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
+      "stage": "production",
+      "last_stage": "production",
+      "version": "0.1.2",
+      "version_date": "2026-11-25",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "First slice: supplier invoices. Installed, and not in daily use yet."
+    },
+    {
+      "tag": "INTAKE-PORTAL",
+      "group": "product",
+      "description": "Buyers and suppliers sign in to upload a document or look up an item.",
+      "stage": "planned",
+      "last_stage": "production",
+      "version": "",
+      "version_date": "",
+      "next_version": "",
+      "slices_delivered": 0,
+      "note": "Follows INTAKE."
+    },
+    {
+      "tag": "RELAY",
+      "group": "product",
+      "description": "Chat assistant for work groups: answers questions from the ERP and passes documents to INTAKE.",
+      "stage": "production",
+      "last_stage": "production",
+      "version": "0.1.3",
+      "version_date": "2026-11-25",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "The app is installed. The service that connects it to chat is built and not deployed yet."
+    },
+    {
+      "tag": "RAPID",
+      "group": "product",
+      "description": "Keyboard-only entry for documents with many lines.",
+      "stage": "merged",
+      "last_stage": "production",
+      "version": "0.1.0",
+      "version_date": "2026-11-30",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "First slice: less waiting per line. Its timing on the test system is not measured yet."
+    },
+    {
+      "tag": "PULSE",
+      "group": "tool",
+      "description": "Health checks: each app reports whether its own work is running.",
+      "stage": "production",
+      "last_stage": "production",
+      "version": "0.1.0",
+      "version_date": "2026-11-25",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": ""
+    },
+    {
+      "tag": "SEED",
+      "group": "tool",
+      "description": "One uniform set of test data for developers and the test system.",
+      "stage": "staging",
+      "last_stage": "staging",
+      "version": "0.0.1",
+      "version_date": "2026-11-30",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "Test data never goes to production, so the test system is its last stage."
+    },
+    {
+      "tag": "KIT",
+      "group": "tool",
+      "description": "Template that every new app starts from, with its checks and release recipe.",
+      "stage": "merged",
+      "last_stage": "merged",
+      "version": "",
+      "version_date": "",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "Not installed anywhere: it is a starting point, not an app."
+    }
+  ]
+}

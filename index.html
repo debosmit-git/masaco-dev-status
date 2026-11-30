@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MASACO ERP: app development status</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #18202b; --muted: #5b6676; --line: #dfe3e9;
+    --done: #1f6f5c; --now: #0f8a6d; --todo: #e3e7ed; --na: #f1f3f6; --warn: #8a5a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161c; --card: #1a2029; --ink: #e8ecf1; --muted: #9aa5b4; --line: #2c3541;
+      --done: #2f9c82; --now: #49c7a6; --todo: #2a323d; --na: #1f262f; --warn: #e0b45a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 20px 56px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 40px 0 12px; }
+  p.lead { color: var(--muted); margin: 0 0 24px; max-width: 70ch; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .tile b { display: block; font-size: 1.7rem; line-height: 1.2; }
+  .tile span { color: var(--muted); font-size: .85rem; }
+  .app { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+         padding: 14px 16px; margin-bottom: 10px; }
+  .app header { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .tag { font-weight: 700; letter-spacing: .03em; }
+  .desc { color: var(--muted); flex: 1 1 320px; }
+  .where { font-weight: 600; white-space: nowrap; }
+  .track { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin: 12px 0 4px;
+           padding: 0; list-style: none; }
+  .track li { font-size: .72rem; color: var(--muted); text-align: center; }
+  .track li::before { content: ""; display: block; height: 10px; border-radius: 5px;
+                      background: var(--todo); margin-bottom: 4px; }
+  .track li.done::before { background: var(--done); }
+  .track li.now::before { background: var(--now); box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--now); }
+  .track li.now { color: var(--ink); font-weight: 600; }
+  .track li.na::before { background: repeating-linear-gradient(135deg, var(--na) 0 5px, var(--todo) 5px 7px); }
+  .track li.na { text-decoration: line-through; }
+  .note { color: var(--muted); font-size: .9rem; margin: 6px 0 0; }
+  .next { color: var(--warn); }
+  .scroll { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  td.num { white-space: nowrap; }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 36px; max-width: 75ch; }
+  @media (max-width: 560px) { .track li { font-size: 0; } .track li.now { font-size: .72rem; grid-column: auto; } }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">MASACO ERP: app development status</h1>
+  <p class="lead">Where each custom app stands against the plan. An app moves from left to right:
+    planned, design confirmed, being built, built, on the test system, in production.
+    <span id="generated"></span></p>
+
+  <div class="tiles" id="tiles" aria-label="Products at each stage"></div>
+
+  <h2>Products</h2>
+  <div id="products"></div>
+
+  <h2>Internal tools</h2>
+  <div id="tools"></div>
+
+  <h2>All apps as a list</h2>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>App</th><th>What it does</th><th>Stage</th><th>Version</th><th>Version dated</th>
+        <th>Next version</th><th>Slices built</th><th>Note</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p>How to read it. The stage is taken from the release records, not typed by hand: "In production" means
+      the app is installed on the live system, "On the test system" means the version shown has been deployed
+      there, and "Built" means the code is finished and reviewed and waits for its first deploy. "Next version"
+      is built and waits for its deploy to the test system. A slice is one part of an app that is planned,
+      built and reviewed on its own. An installed app is not always in daily use yet; the note says so.</p>
+    <p id="failed" hidden>The status data could not be loaded. Reload the page.</p>
+  </footer>
+</main>
+<script>
+(function () {
+  "use strict";
+  function el(name, text, cls) {
+    var node = document.createElement(name);
+    if (text !== undefined && text !== null) { node.textContent = text; }
+    if (cls) { node.className = cls; }
+    return node;
+  }
+  function render(data) {
+    var keys = data.stages.map(function (s) { return s.key; });
+    var label = {};
+    data.stages.forEach(function (s) { label[s.key] = s.label; });
+    document.getElementById("title").textContent = data.title;
+    document.title = data.title;
+    document.getElementById("generated").textContent = "Last change: " + data.generated + ".";
+
+    var products = data.apps.filter(function (a) { return a.group === "product"; });
+    var tiles = document.getElementById("tiles");
+    data.stages.slice().reverse().forEach(function (s) {
+      var count = products.filter(function (a) { return a.stage === s.key; }).length;
+      var tile = el("div", null, "tile");
+      tile.appendChild(el("b", String(count)));
+      tile.appendChild(el("span", s.label));
+      tiles.appendChild(tile);
+    });
+
+    data.apps.forEach(function (app) {
+      var at = keys.indexOf(app.stage);
+      var last = keys.indexOf(app.last_stage);
+      var card = el("section", null, "app");
+      var head = el("header");
+      head.appendChild(el("span", app.tag, "tag"));
+      head.appendChild(el("span", app.description, "desc"));
+      head.appendChild(el("span", label[app.stage] + (app.version ? " · " + app.version : ""), "where"));
+      card.appendChild(head);
+      var track = el("ol", null, "track");
+      track.setAttribute("aria-label", app.tag + ": stage " + (at + 1) + " of " + (last + 1) + ", " + label[app.stage]);
+      data.stages.forEach(function (s, i) {
+        var cls = i > last ? "na" : i < at ? "done" : i === at ? "now" : "";
+        track.appendChild(el("li", s.label, cls));
+      });
+      card.appendChild(track);
+      var parts = [];
+      if (app.next_version) { parts.push(el("span", "Version " + app.next_version + " is built and waits for the test system. ", "next")); }
+      if (app.note) { parts.push(el("span", app.note)); }
+      if (parts.length) {
+        var note = el("p", null, "note");
+        parts.forEach(function (p) { note.appendChild(p); });
+        card.appendChild(note);
+      }
+      document.getElementById(app.group === "product" ? "products" : "tools").appendChild(card);
+
+      var row = el("tr");
+      row.appendChild(el("td", app.tag, "tag"));
+      row.appendChild(el("td", app.description));
+      row.appendChild(el("td", label[app.stage], "num"));
+      row.appendChild(el("td", app.version || "–", "num"));
+      row.appendChild(el("td", app.version_date || "–", "num"));
+      row.appendChild(el("td", app.next_version || "–", "num"));
+      row.appendChild(el("td", String(app.slices_delivered), "num"));
+      row.appendChild(el("td", app.note));
+      document.getElementById("rows").appendChild(row);
+    });
+  }
+  fetch("status.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) { throw new Error(r.status); } return r.json(); })
+    .then(render)
+    .catch(function () { document.getElementById("failed").hidden = false; });
+}());
+</script>
+</body>
+</html>
