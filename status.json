@@ -70,8 +70,8 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.3.1",
+      "version_date": "2026-12-01",
       "next_version": "",
       "slices_delivered": 0,
       "note": ""
@@ -96,9 +96,9 @@
       "last_stage": "production",
       "version": "0.1.2",
       "version_date": "2026-11-25",
-      "next_version": "0.6.0",
-      "slices_delivered": 6,
-      "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document. Installed, and not in daily use yet."
+      "next_version": "0.7.0",
+      "slices_delivered": 7,
+      "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. Installed, and not in daily use yet."
     },
     {
       "tag": "INTAKE-PORTAL",
@@ -120,7 +120,7 @@
       "last_stage": "production",
       "version": "0.1.3",
       "version_date": "2026-11-25",
-      "next_version": "",
+      "next_version": "0.1.4",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet."
     },
@@ -130,8 +130,8 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.3.1",
+      "version_date": "2026-12-01",
       "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet."
