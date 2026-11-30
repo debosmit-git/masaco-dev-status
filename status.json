@@ -46,8 +46,8 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.2",
-      "version_date": "2026-11-30",
+      "version": "",
+      "version_date": "",
       "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built."
