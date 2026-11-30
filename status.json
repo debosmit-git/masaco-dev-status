@@ -70,8 +70,8 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.3.0",
-      "version_date": "2026-11-30",
+      "version": "",
+      "version_date": "",
       "next_version": "",
       "slices_delivered": 0,
       "note": ""
@@ -130,8 +130,8 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.3.0",
-      "version_date": "2026-11-30",
+      "version": "",
+      "version_date": "",
       "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet."
