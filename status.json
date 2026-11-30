@@ -34,8 +34,8 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.3.3",
-      "version_date": "2026-11-30",
+      "version": "",
+      "version_date": "",
       "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system."
