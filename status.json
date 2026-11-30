@@ -130,8 +130,8 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.3.1",
-      "version_date": "2026-12-01",
+      "version": "",
+      "version_date": "",
       "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet."
