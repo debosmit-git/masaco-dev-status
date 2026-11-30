@@ -73,8 +73,8 @@
       "version": "0.3.1",
       "version_date": "2026-12-01",
       "next_version": "",
-      "slices_delivered": 0,
-      "note": ""
+      "slices_delivered": 3,
+      "note": "Three slices are built: search by other names, import and export of the name list, and the names each customer and supplier uses. Tried on the test system with test names. Not in daily use yet."
     },
     {
       "tag": "FLASH",
