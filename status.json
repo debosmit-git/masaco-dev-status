@@ -34,8 +34,8 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.4.0",
+      "version_date": "2026-11-30",
       "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system."
@@ -46,8 +46,8 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.5.0",
+      "version_date": "2026-11-30",
       "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built."
@@ -96,9 +96,9 @@
       "last_stage": "production",
       "version": "0.1.2",
       "version_date": "2026-11-25",
-      "next_version": "0.5.0",
-      "slices_delivered": 5,
-      "note": "Supplier invoices and suppliers' goods notes, reviewed beside the document. Installed, and not in daily use yet."
+      "next_version": "0.6.0",
+      "slices_delivered": 6,
+      "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document. Installed, and not in daily use yet."
     },
     {
       "tag": "INTAKE-PORTAL",
@@ -130,8 +130,8 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.3.0",
+      "version_date": "2026-11-30",
       "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet."
