@@ -72,7 +72,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-01",
-      "next_version": "",
+      "next_version": "0.7.0",
       "slices_delivered": 3,
       "note": "Three slices are built: search by other names, import and export of the name list, and the names each customer and supplier uses. Tried on the test system with test names. Not in daily use yet."
     },
@@ -96,7 +96,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-01",
-      "next_version": "",
+      "next_version": "0.9.0",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet."
     },
@@ -132,7 +132,7 @@
       "last_stage": "production",
       "version": "0.3.2",
       "version_date": "2026-12-01",
-      "next_version": "",
+      "next_version": "0.4.0",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet."
     },
