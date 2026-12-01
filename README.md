@@ -9,6 +9,7 @@ project stands against its plan: as a stage track per app, and as a list.
 |---|---|
 | `index.html` | The page. Plain HTML, CSS and a short script; it loads nothing from other sites. |
 | `status.json` | The data the page shows. Written by an automated job; do not edit it by hand. |
+| `favicon.svg`, `apple-touch-icon.png` | The page's icon: the same mark as in its top bar. |
 | `CNAME` | The custom domain for GitHub Pages. |
 
 ## How it is updated
