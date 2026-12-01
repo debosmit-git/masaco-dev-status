@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.4.0",
       "version_date": "2026-11-30",
-      "next_version": "0.4.2",
+      "next_version": "0.4.3",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -437,7 +437,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-01",
-      "next_version": "0.11.0",
+      "next_version": "0.12.1",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -603,7 +603,7 @@
       "last_stage": "production",
       "version": "0.1.4",
       "version_date": "2026-12-01",
-      "next_version": "0.1.5",
+      "next_version": "0.1.6",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
@@ -671,7 +671,7 @@
       "last_stage": "production",
       "version": "0.3.2",
       "version_date": "2026-12-01",
-      "next_version": "0.5.1",
+      "next_version": "0.5.2",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -757,7 +757,7 @@
       "last_stage": "production",
       "version": "0.4.1",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.4.2",
       "slices_delivered": 1,
       "note": "First slice. On the test system only; not in daily use yet.",
       "features": [
@@ -837,7 +837,7 @@
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-11-29",
-      "next_version": "",
+      "next_version": "0.1.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -881,7 +881,7 @@
       "last_stage": "staging",
       "version": "0.0.1",
       "version_date": "2026-12-01",
-      "next_version": "",
+      "next_version": "0.0.4",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
