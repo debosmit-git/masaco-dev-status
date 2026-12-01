@@ -6,163 +6,516 @@
 <meta name="robots" content="noindex">
 <title>MASACO ERP: app development status</title>
 <style>
+  /* Laid out like a custom app in ERPNext's Desk: a workspace, a list, a form with a child table,
+     a kanban board. The code and the styling are this page's own. */
   :root {
-    --bg: #f6f7f9; --card: #ffffff; --ink: #18202b; --muted: #5b6676; --line: #dfe3e9;
-    --done: #1f6f5c; --now: #0f8a6d; --todo: #e3e7ed; --na: #f1f3f6; --warn: #8a5a00;
+    --bg: #f8f8f8; --surface: #ffffff; --subtle: #f3f3f3; --line: #e2e2e2; --line-soft: #ededed;
+    --ink: #1f272e; --ink-2: #4a4a4a; --ink-3: #6b6b6b; --accent: #2490ef; --focus: #2490ef55;
+    --green: #1b7a4c; --green-bg: #e4f5e9; --blue: #1c64ab; --blue-bg: #e2f1fd;
+    --cyan: #136c79; --cyan-bg: #ddf5f8; --orange: #a8500a; --orange-bg: #fdefe0;
+    --purple: #5b41b0; --purple-bg: #eeeafc; --gray: #4f5a64; --gray-bg: #eef0f2;
+    --shadow: 0 1px 2px rgba(25, 39, 52, .05), 0 0 0 1px rgba(25, 39, 52, .06);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #12161c; --card: #1a2029; --ink: #e8ecf1; --muted: #9aa5b4; --line: #2c3541;
-      --done: #2f9c82; --now: #49c7a6; --todo: #2a323d; --na: #1f262f; --warn: #e0b45a;
+      --bg: #171717; --surface: #1f1f1f; --subtle: #262626; --line: #343434; --line-soft: #2c2c2c;
+      --ink: #f0f0f0; --ink-2: #c4c4c4; --ink-3: #909090; --accent: #5aa9f2; --focus: #5aa9f255;
+      --green: #58c48f; --green-bg: #17352a; --blue: #6cb3f0; --blue-bg: #17304a;
+      --cyan: #5cc4d1; --cyan-bg: #143338; --orange: #f0a35c; --orange-bg: #3d2a17;
+      --purple: #a996f0; --purple-bg: #2b2547; --gray: #a3adb8; --gray-bg: #2c3136;
+      --shadow: 0 0 0 1px rgba(255, 255, 255, .07);
     }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 1040px; margin: 0 auto; padding: 32px 20px 56px; }
-  h1 { font-size: 1.6rem; margin: 0 0 4px; }
-  h2 { font-size: 1.15rem; margin: 40px 0 12px; }
-  p.lead { color: var(--muted); margin: 0 0 24px; max-width: 70ch; }
-  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
-  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
-  .tile b { display: block; font-size: 1.7rem; line-height: 1.2; }
-  .tile span { color: var(--muted); font-size: .85rem; }
-  .app { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
-         padding: 14px 16px; margin-bottom: 10px; }
-  .app header { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
-  .tag { font-weight: 700; letter-spacing: .03em; }
-  .desc { color: var(--muted); flex: 1 1 320px; }
-  .where { font-weight: 600; white-space: nowrap; }
-  .track { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin: 12px 0 4px;
-           padding: 0; list-style: none; }
-  .track li { font-size: .72rem; color: var(--muted); text-align: center; }
-  .track li::before { content: ""; display: block; height: 10px; border-radius: 5px;
-                      background: var(--todo); margin-bottom: 4px; }
-  .track li.done::before { background: var(--done); }
-  .track li.now::before { background: var(--now); box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--now); }
-  .track li.now { color: var(--ink); font-weight: 600; }
-  .track li.na::before { background: repeating-linear-gradient(135deg, var(--na) 0 5px, var(--todo) 5px 7px); }
-  .track li.na { text-decoration: line-through; }
-  .note { color: var(--muted); font-size: .9rem; margin: 6px 0 0; }
-  .next { color: var(--warn); }
-  .scroll { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
-  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
-  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { color: var(--muted); font-weight: 600; white-space: nowrap; }
-  tr:last-child td { border-bottom: 0; }
-  td.num { white-space: nowrap; }
-  footer { color: var(--muted); font-size: .85rem; margin-top: 36px; max-width: 75ch; }
-  .credit { font-size: .75rem; opacity: .7; margin-top: 28px; }
-  .credit a { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
-  .credit a:hover, .credit a:focus { opacity: 1; border-bottom-style: solid; }
-  @media (max-width: 560px) { .track li { font-size: 0; } .track li.now { font-size: .72rem; grid-column: auto; } }
+         font: 14px/1.5 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible
+    { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  h1, h2, h3, p { margin: 0; }
+
+  /* Navbar */
+  .navbar { position: sticky; top: 0; z-index: 5; height: 48px; display: flex; align-items: center; gap: 14px;
+            padding: 0 16px; background: var(--surface); border-bottom: 1px solid var(--line); }
+  .mark { width: 26px; height: 26px; border-radius: 7px; background: var(--ink); color: var(--surface);
+          display: grid; place-items: center; font-weight: 700; font-size: 13px; flex: none; }
+  .crumbs { display: flex; gap: 6px; align-items: center; color: var(--ink-3); min-width: 0; white-space: nowrap; }
+  .crumbs > * { flex: none; } .crumbs b { flex: 0 1 auto; min-width: 0; }
+  .crumbs a:hover { color: var(--ink); }
+  .crumbs b { color: var(--ink); font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+  .search { margin-left: auto; width: min(320px, 38vw); height: 30px; border: 0; border-radius: 8px;
+            background: var(--subtle); color: var(--ink); padding: 0 12px; font: inherit; }
+  .search::placeholder { color: var(--ink-3); }
+  .ro { font-size: 12px; color: var(--ink-3); border: 1px solid var(--line); border-radius: 999px;
+        padding: 2px 9px; white-space: nowrap; }
+
+  /* Shell */
+  .shell { display: grid; grid-template-columns: 220px minmax(0, 1fr); max-width: 1320px; margin: 0 auto; }
+  .sidebar { position: sticky; top: 48px; align-self: start; height: calc(100vh - 48px); overflow: auto;
+             padding: 16px 10px 24px; }
+  .sidebar h3 { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3);
+                font-weight: 600; padding: 12px 10px 6px; }
+  .sidebar a { display: flex; align-items: center; gap: 9px; padding: 6px 10px; border-radius: 8px; color: var(--ink-2); }
+  .sidebar a:hover { background: var(--subtle); }
+  .sidebar a.on { background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: var(--shadow); }
+  .sidebar .count { margin-left: auto; font-size: 12px; color: var(--ink-3); font-weight: 400; }
+  main { padding: 22px 24px 60px; min-width: 0; }
+  .page-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-bottom: 18px; }
+  .page-head h1 { font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
+  .page-head .sub { color: var(--ink-3); flex: 0 0 100%; padding-right: max(0px, calc(100% - 78ch)); }
+  .muted { color: var(--ink-3); }
+  .section-title { font-size: 13px; font-weight: 600; color: var(--ink-2); margin: 26px 0 10px; }
+  .card { background: var(--surface); border-radius: 10px; box-shadow: var(--shadow); }
+
+  /* Indicator pills and dots, in the colours Desk uses for document status */
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 8px; border-radius: 999px;
+          font-size: 12px; font-weight: 500; white-space: nowrap; color: var(--c); background: var(--b); }
+  .pill::before, .dot { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--c); flex: none; }
+  .dot { display: inline-block; }
+  .s-production { --c: var(--green); --b: var(--green-bg); }
+  .s-staging { --c: var(--blue); --b: var(--blue-bg); }
+  .s-merged { --c: var(--cyan); --b: var(--cyan-bg); }
+  .s-building { --c: var(--orange); --b: var(--orange-bg); }
+  .s-confirmed { --c: var(--purple); --b: var(--purple-bg); }
+  .s-planned { --c: var(--gray); --b: var(--gray-bg); }
+
+  /* Workspace */
+  .shortcuts { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  .shortcut { padding: 12px 14px; display: flex; align-items: center; gap: 8px; font-weight: 600; }
+  .shortcut:hover { box-shadow: var(--shadow), 0 0 0 3px var(--focus); }
+  .shortcut .arrow { color: var(--ink-3); font-weight: 400; }
+  .shortcut .badge { margin-left: auto; font-size: 12px; font-weight: 500; color: var(--ink-3);
+                     background: var(--subtle); border-radius: 999px; padding: 1px 8px; }
+  .numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+  .number { padding: 14px 16px; }
+  .number .label { color: var(--ink-3); font-size: 12px; }
+  .number .value { font-size: 26px; font-weight: 700; letter-spacing: -.02em; line-height: 1.25; }
+  .number .of { font-size: 13px; font-weight: 400; color: var(--ink-3); letter-spacing: 0; }
+  .two { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 12px; }
+  .widget { padding: 16px; }
+  .widget h2 { font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+  .bars { display: grid; grid-template-columns: max-content 1fr max-content; gap: 9px 12px; align-items: center; }
+  .bars a { font-weight: 600; font-size: 12px; letter-spacing: .02em; }
+  .bars a:hover { color: var(--accent); }
+  .bar { display: flex; height: 12px; border-radius: 4px; overflow: hidden; background: var(--subtle); gap: 1px; }
+  .bar i { display: block; height: 100%; }
+  .l-shipped { background: var(--green); } .l-now { background: var(--blue); }
+  .l-next { background: var(--purple); opacity: .75; } .l-later { background: var(--gray); opacity: .45; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 14px; font-size: 12px; color: var(--ink-3); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+  .links { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .links .card { padding: 14px 16px; }
+  .links h2 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+  .links a { display: flex; align-items: center; gap: 9px; padding: 4px 0; color: var(--ink-2); }
+  .links a:hover { color: var(--ink); }
+  .links small { margin-left: auto; color: var(--ink-3); }
+
+  /* Timeline (the activity list of a document) */
+  .timeline { list-style: none; margin: 0; padding: 0 0 0 6px; }
+  .timeline li { position: relative; padding: 0 0 14px 20px; border-left: 1px solid var(--line); }
+  .timeline li:last-child { border-left-color: transparent; padding-bottom: 0; }
+  .timeline li::before { content: ""; position: absolute; left: -4px; top: 6px; width: 7px; height: 7px;
+                         border-radius: 50%; background: var(--surface); border: 1px solid var(--ink-3); }
+  .timeline time { color: var(--ink-3); font-size: 12px; display: block; }
+  .timeline b { font-weight: 600; }
+  .empty { color: var(--ink-3); padding: 18px 0; text-align: center; }
+
+  /* List view */
+  .listwrap { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 18px; }
+  .filters h3 { font-size: 12px; font-weight: 600; color: var(--ink-3); margin: 0 0 6px; padding: 0 8px; }
+  .filters button { display: flex; width: 100%; align-items: center; gap: 8px; border: 0; background: none; color: var(--ink-2);
+                    font: inherit; text-align: left; padding: 5px 8px; border-radius: 6px; cursor: pointer; }
+  .filters button:hover { background: var(--subtle); }
+  .filters button[aria-pressed="true"] { background: var(--surface); box-shadow: var(--shadow); color: var(--ink); font-weight: 600; }
+  .filters .count { margin-left: auto; color: var(--ink-3); font-weight: 400; font-size: 12px; }
+  .list .row { display: grid; grid-template-columns: minmax(0, 2.4fr) 150px 84px 130px 96px; gap: 12px; align-items: center;
+               padding: 10px 16px; border-bottom: 1px solid var(--line-soft); }
+  .list .row:last-child { border-bottom: 0; }
+  .list .head { color: var(--ink-3); font-size: 12px; background: var(--subtle); border-radius: 10px 10px 0 0; padding: 8px 16px; }
+  .list a.row:hover { background: var(--subtle); }
+  .subject b { font-weight: 600; letter-spacing: .02em; margin-right: 8px; }
+  .subject span { color: var(--ink-3); }
+  .subject { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mini { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-3); }
+  .mini .bar { flex: 1; height: 6px; }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* Form view */
+  .form { padding: 0; overflow: hidden; }
+  .form section { padding: 18px 20px; border-bottom: 1px solid var(--line-soft); }
+  .form section:last-child { border-bottom: 0; }
+  .form h2 { font-size: 13px; font-weight: 600; margin-bottom: 14px; }
+  .steps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; list-style: none; margin: 0; padding: 0; }
+  .steps li { font-size: 11.5px; color: var(--ink-3); text-align: center; }
+  .steps li::before { content: ""; display: block; height: 8px; border-radius: 4px; background: var(--subtle); margin-bottom: 6px; }
+  .steps li.done::before { background: var(--green); opacity: .45; }
+  .steps li.now::before { background: var(--c, var(--green)); }
+  .steps li.now { color: var(--ink); font-weight: 600; }
+  .steps li.na::before { background: repeating-linear-gradient(135deg, var(--subtle) 0 5px, var(--line) 5px 7px); }
+  .steps li.na { text-decoration: line-through; }
+  .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 28px; }
+  .field label { display: block; font-size: 12px; color: var(--ink-3); margin-bottom: 4px; }
+  .field .control { background: var(--subtle); border-radius: 8px; padding: 6px 10px; min-height: 32px; }
+  .field.wide { grid-column: 1 / -1; }
+  .grid { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .grid .gr { display: grid; grid-template-columns: 44px minmax(0, 1fr) 76px 168px; align-items: center;
+              border-bottom: 1px solid var(--line-soft); }
+  .grid .gr:last-child { border-bottom: 0; }
+  .grid .gr > * { padding: 7px 10px; }
+  .grid .gh { background: var(--subtle); color: var(--ink-3); font-size: 12px; }
+  .grid .idx { color: var(--ink-3); text-align: center; border-right: 1px solid var(--line-soft); }
+  .pager { display: flex; gap: 6px; margin-left: auto; }
+  .btn { border: 0; background: var(--subtle); color: var(--ink); border-radius: 8px; padding: 5px 11px; font: inherit; cursor: pointer;
+         min-width: 32px; min-height: 32px; display: inline-grid; place-items: center; }
+  .btn:hover { background: var(--line); }
+
+  /* Kanban board */
+  .board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; align-items: start; }
+  .col { background: var(--subtle); border-radius: 10px; padding: 10px; min-width: 0; }
+  .col > h2 { font-size: 13px; font-weight: 600; display: flex; align-items: center; gap: 8px; padding: 2px 4px 2px; }
+  .col > p { font-size: 12px; color: var(--ink-3); padding: 0 4px 10px; }
+  .col .count { color: var(--ink-3); font-weight: 400; }
+  .kcard { background: var(--surface); border-radius: 8px; box-shadow: var(--shadow); padding: 9px 11px; margin-bottom: 8px; }
+  .kcard .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; margin-top: 6px; font-size: 12px; color: var(--ink-3); }
+  .kcard .meta a { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; letter-spacing: .02em; color: var(--ink-2); }
+  .kcard .meta a:hover { color: var(--accent); }
+  .kcard .meta .v { margin-left: auto; }
+  details.kcard summary { cursor: pointer; display: flex; align-items: center; gap: 8px; font-weight: 600; letter-spacing: .02em; list-style: none; }
+  details.kcard summary::-webkit-details-marker { display: none; }
+  details.kcard summary::after { content: "+"; margin-left: 8px; color: var(--ink-3); font-weight: 400; }
+  details.kcard[open] summary::after { content: "\2212"; }
+  details.kcard summary .count { margin-left: auto; font-weight: 400; color: var(--ink-3); font-size: 12px; }
+  details.kcard ul { margin: 8px 0 0; padding: 0 0 0 16px; color: var(--ink-2); }
+  details.kcard li { margin: 3px 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chips button { border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 999px;
+                  padding: 2px 10px; font: inherit; font-size: 12px; cursor: pointer; }
+  .chips button[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 12.5px; max-width: 86ch; }
+  footer p + p { margin-top: 8px; }
+
+  /* Short labels never break; running text avoids a last line of one word. */
+  .pill, .badge, .count, .num, time, .chips button, .sidebar a, .kcard .meta > *, .btn, .ro, .legend span { white-space: nowrap; }
+  h1, h2, .number .label, .field label { text-wrap: balance; }
+  p, li, .sub, .kcard, .control, .gr > span, .subject { text-wrap: pretty; }
+  .steps-caption { display: none; color: var(--ink-2); margin-top: 10px; }
+  .steps-caption b { font-weight: 600; color: var(--ink); }
+
+  @media (max-width: 1180px) {
+    .board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .two { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 900px) {
+    .shell { grid-template-columns: minmax(0, 1fr); }
+    .sidebar { position: static; height: auto; display: flex; gap: 4px; overflow-x: auto; padding: 8px 12px;
+               border-bottom: 1px solid var(--line); scrollbar-width: none; }
+    .sidebar::-webkit-scrollbar { display: none; }
+    .sidebar h3, .sidebar .apps { display: none; }
+    main { padding: 18px 16px 48px; }
+    .listwrap { grid-template-columns: minmax(0, 1fr); }
+    .filters { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+    .filters h3 { margin: 0; padding: 0 6px 0 2px; }
+    .filters button { width: auto; border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; font-size: 12px; }
+    .filters .count { margin-left: 2px; }
+    .list .row { grid-template-columns: minmax(0, 1fr) 150px 64px 110px; }
+    .list a.row .subject { white-space: normal; }
+    .list .row > :nth-child(5) { display: none; }
+  }
+  @media (max-width: 640px) {
+    .navbar { height: auto; flex-wrap: wrap; gap: 8px 12px; padding: 9px 14px; }
+    .crumbs { flex: 1; overflow: hidden; }
+    .crumbs a:first-child:not(:only-child), .crumbs a:first-child:not(:only-child) + span { display: none; }
+    .ro { display: none; }
+    .search { order: 3; flex: 1 0 100%; width: auto; margin: 0; height: 34px; }
+    main { padding: 16px 14px 44px; }
+    .page-head h1 { font-size: 18px; }
+    .shortcuts { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .numbers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .number { padding: 12px 14px; }
+    .number .value { font-size: 22px; }
+    .widget { padding: 14px; }
+    .links { grid-template-columns: minmax(0, 1fr); }
+    .fields { grid-template-columns: minmax(0, 1fr); }
+    .form section { padding: 16px 14px; }
+    .list .row { grid-template-columns: minmax(0, 1fr) max-content; padding: 10px 12px; }
+    .list .row > :nth-child(n+3) { display: none; }
+    .list a.row .subject { white-space: normal; }
+    .list a.row .subject b { display: block; }
+    .grid .gr { grid-template-columns: 30px minmax(0, 1fr); }
+    .grid .gh > :nth-child(n+3), .grid .gr > :nth-child(3) { display: none; }
+    .grid .gr:not(.gh) > :nth-child(4) { grid-column: 2; padding-top: 0; }
+    .grid .idx { align-self: stretch; }
+    .board { grid-template-columns: minmax(0, 1fr); }
+    .steps { gap: 3px; }
+    .steps li { font-size: 0; }
+    .steps li::before { margin-bottom: 0; }
+    .steps-caption { display: block; }
+    .bars { grid-template-columns: max-content 1fr; }
+    .bars > :nth-child(3n) { display: none; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <h1 id="title">MASACO ERP: app development status</h1>
-  <p class="lead">Where each custom app stands against the plan. An app moves from left to right:
-    planned, design confirmed, being built, built, on the test system, in production.
-    <span id="generated"></span></p>
-
-  <div class="tiles" id="tiles" aria-label="Products at each stage"></div>
-
-  <h2>Products</h2>
-  <div id="products"></div>
-
-  <h2>Internal tools</h2>
-  <div id="tools"></div>
-
-  <h2>All apps as a list</h2>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>App</th><th>What it does</th><th>Stage</th><th>Version</th><th>Version dated</th>
-        <th>Next version</th><th>Slices built</th><th>Note</th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
-  </div>
-
-  <footer>
-    <p>How to read it. The stage is taken from the release records, not typed by hand: "In production" means
-      the app is installed on the live system, "On the test system" means the version shown has been deployed
-      there, and "Built" means the code is finished and reviewed and waits for its first deploy. "Next version"
-      is built and waits for its deploy to the test system. A slice is one part of an app that is planned,
-      built and reviewed on its own. An installed app is not always in daily use yet; the note says so.</p>
-    <p id="failed" hidden>The status data could not be loaded. Reload the page.</p>
-    <p class="credit">Developed by Debosmit Majumder ·
-      <a href="mailto:hello@debosmit.com">hello@debosmit.com</a> ·
-      <a href="https://www.linkedin.com/in/debosmit/" rel="noopener noreferrer">LinkedIn</a></p>
-  </footer>
-</main>
+<header class="navbar">
+  <a class="mark" href="#/home" aria-label="Home">M</a>
+  <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+  <input class="search" id="search" type="search" placeholder="Search apps and features" aria-label="Search apps and features">
+  <span class="ro" title="Nothing on this page can be changed or signed in to">Public · read-only</span>
+</header>
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Sections"></aside>
+  <main>
+    <div id="view" aria-live="polite"><p class="muted">Loading the status…</p></div>
+    <noscript><p>This page needs JavaScript to show the status. The data is in the file status.json beside it.</p></noscript>
+    <footer>
+      <p><b>How to read it.</b> Nobody types a status here. Each app's stage comes from the release records, and
+        each feature carries the version it first shipped in: a feature is “In production” once the live
+        system runs that version, “On the test system” once the test system does, and “Planned” while it has
+        no version. The roadmap is those same features, sorted into four columns; it gives an order, not dates.
+        An installed app is not always in daily use yet; its note says so.</p>
+      <p>The page is laid out like a workspace in ERPNext because the apps are ERPNext customisations. It is a
+        public, read-only page: it is not an ERPNext site, and nothing here can be signed in to or changed.
+        <span id="stamp"></span></p>
+    </footer>
+  </main>
+</div>
 <script>
 (function () {
   "use strict";
-  function el(name, text, cls) {
-    var node = document.createElement(name);
-    if (text !== undefined && text !== null) { node.textContent = text; }
-    if (cls) { node.className = cls; }
+  var LANES = [
+    { key: "shipped", label: "Shipped", hint: "Deployed to the live system (test data: to the test system)" },
+    { key: "now", label: "Now", hint: "Built: on the test system or waiting for its deploy" },
+    { key: "next", label: "Next", hint: "The next planned features of apps that are confirmed or under way" },
+    { key: "later", label: "Later", hint: "Planned, with no order set yet" }
+  ];
+  var data, label = {}, keys = [], query = "", stageFilter = "", appFilter = "";
+
+  function h(name, attrs, kids) {
+    var node = document.createElement(name), key;
+    for (key in (attrs || {})) {
+      if (key === "class") { node.className = attrs[key]; }
+      else if (key === "text") { node.textContent = attrs[key]; }
+      else if (key === "on") { node.addEventListener("click", attrs[key]); }
+      else if (attrs[key] !== null && attrs[key] !== undefined) { node.setAttribute(key, attrs[key]); }
+    }
+    (kids || []).forEach(function (kid) {
+      if (kid !== null && kid !== undefined) { node.appendChild(typeof kid === "string" ? document.createTextNode(kid) : kid); }
+    });
     return node;
   }
-  function render(data) {
-    var keys = data.stages.map(function (s) { return s.key; });
-    var label = {};
-    data.stages.forEach(function (s) { label[s.key] = s.label; });
-    document.getElementById("title").textContent = data.title;
-    document.title = data.title;
-    document.getElementById("generated").textContent = "Last change: " + data.generated + ".";
-
-    var products = data.apps.filter(function (a) { return a.group === "product"; });
-    var tiles = document.getElementById("tiles");
-    data.stages.slice().reverse().forEach(function (s) {
-      var count = products.filter(function (a) { return a.stage === s.key; }).length;
-      var tile = el("div", null, "tile");
-      tile.appendChild(el("b", String(count)));
-      tile.appendChild(el("span", s.label));
-      tiles.appendChild(tile);
-    });
-
-    data.apps.forEach(function (app) {
-      var at = keys.indexOf(app.stage);
-      var last = keys.indexOf(app.last_stage);
-      var card = el("section", null, "app");
-      var head = el("header");
-      head.appendChild(el("span", app.tag, "tag"));
-      head.appendChild(el("span", app.description, "desc"));
-      head.appendChild(el("span", label[app.stage] + (app.version ? " · " + app.version : ""), "where"));
-      card.appendChild(head);
-      var track = el("ol", null, "track");
-      track.setAttribute("aria-label", app.tag + ": stage " + (at + 1) + " of " + (last + 1) + ", " + label[app.stage]);
-      data.stages.forEach(function (s, i) {
-        var cls = i > last ? "na" : i < at ? "done" : i === at ? "now" : "";
-        track.appendChild(el("li", s.label, cls));
-      });
-      card.appendChild(track);
-      var parts = [];
-      if (app.next_version) { parts.push(el("span", "Version " + app.next_version + " is built and waits for the test system. ", "next")); }
-      if (app.note) { parts.push(el("span", app.note)); }
-      if (parts.length) {
-        var note = el("p", null, "note");
-        parts.forEach(function (p) { note.appendChild(p); });
-        card.appendChild(note);
-      }
-      document.getElementById(app.group === "product" ? "products" : "tools").appendChild(card);
-
-      var row = el("tr");
-      row.appendChild(el("td", app.tag, "tag"));
-      row.appendChild(el("td", app.description));
-      row.appendChild(el("td", label[app.stage], "num"));
-      row.appendChild(el("td", app.version || "–", "num"));
-      row.appendChild(el("td", app.version_date || "–", "num"));
-      row.appendChild(el("td", app.next_version || "–", "num"));
-      row.appendChild(el("td", String(app.slices_delivered), "num"));
-      row.appendChild(el("td", app.note));
-      document.getElementById("rows").appendChild(row);
-    });
+  function pill(state) { return h("span", { class: "pill s-" + state, text: state === "planned" ? "Planned" : label[state] }); }
+  function dot(state) { return h("span", { class: "dot s-" + state, "aria-hidden": "true" }); }
+  function byLane(app, lane) { return app.features.filter(function (f) { return f.lane === lane; }).length; }
+  function total(lane) { return data.apps.reduce(function (n, a) { return n + byLane(a, lane); }, 0); }
+  function matches(app) {
+    if (!query) { return true; }
+    var text = (app.tag + " " + app.description + " " + app.note + " " + app.features.map(function (f) { return f.text; }).join(" ")).toLowerCase();
+    return text.indexOf(query) !== -1;
   }
+  function day(iso) {
+    var d = new Date(iso + "T00:00:00Z");
+    // No-break spaces: a date never splits over two lines.
+    return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).replace(/ /g, "\u00a0");
+  }
+  function laneBar(app) {
+    var bar = h("span", { class: "bar", role: "img", "aria-label": LANES.map(function (l) { return byLane(app, l.key) + " " + l.label.toLowerCase(); }).join(", ") });
+    LANES.forEach(function (l) {
+      var n = byLane(app, l.key);
+      if (n) { var seg = h("i", { class: "l-" + l.key, title: n + " " + l.label.toLowerCase() }); seg.style.flex = String(n); bar.appendChild(seg); }
+    });
+    return bar;
+  }
+  function timeline(lines, withTag) {
+    if (!lines.length) { return h("p", { class: "empty", text: "Nothing has moved yet since this list was started." }); }
+    return h("ul", { class: "timeline" }, lines.map(function (line) {
+      return h("li", null, [
+        withTag ? h("a", { href: "#/app/" + line.tag }, [h("b", { text: line.tag })]) : null,
+        withTag ? " · " : null, line.text, h("time", { datetime: line.date, text: day(line.date) })
+      ]);
+    }));
+  }
+
+  /* ---------- views ---------- */
+  function home() {
+    var products = data.apps.filter(function (a) { return a.group === "product"; });
+    var inProd = products.filter(function (a) { return a.stage === "production"; }).length;
+    var onTest = products.filter(function (a) { return a.stage === "staging"; }).length;
+    var all = LANES.reduce(function (n, l) { return n + total(l.key); }, 0);
+    function number(text, value, of) {
+      return h("div", { class: "card number" }, [h("div", { class: "label", text: text }),
+        h("div", { class: "value" }, [String(value), of ? h("span", { class: "of", text: " " + of }) : null])]);
+    }
+    function shortcut(text, href, badge) {
+      return h("a", { class: "card shortcut", href: href }, [text, h("span", { class: "arrow", text: "→" }), h("span", { class: "badge", text: badge })]);
+    }
+    var bars = h("div", { class: "bars" });
+    data.apps.filter(function (a) { return a.features.length; }).forEach(function (app) {
+      bars.appendChild(h("a", { href: "#/app/" + app.tag, text: app.tag }));
+      bars.appendChild(laneBar(app));
+      bars.appendChild(h("span", { class: "muted num", text: byLane(app, "shipped") + " of " + app.features.length }));
+    });
+    function group(title, key) {
+      return h("div", { class: "card" }, [h("h2", { text: title })].concat(data.apps.filter(function (a) { return a.group === key; }).map(function (a) {
+        return h("a", { href: "#/app/" + a.tag }, [dot(a.stage), a.tag, h("small", { text: label[a.stage] })]);
+      })));
+    }
+    return [
+      h("div", { class: "page-head" }, [h("h1", { text: "Development Status" }),
+        h("p", { class: "sub", text: "Where each custom app stands against the plan, feature by feature. Checked " + day(data.checked) + "; last change " + day(data.generated) + "." })]),
+      h("div", { class: "section-title", text: "Shortcuts" }),
+      h("div", { class: "shortcuts" }, [shortcut("Apps", "#/apps", data.apps.length + " apps"), shortcut("Roadmap", "#/roadmap", total("now") + " in progress"),
+        shortcut("Activity", "#/activity", data.activity.length ? "latest " + day(data.activity[0].date) : "none yet")]),
+      h("div", { class: "section-title", text: "At a glance" }),
+      h("div", { class: "numbers" }, [number("Products in production", inProd, "of " + products.length), number("Products on test", onTest),
+        number("Features shipped", total("shipped"), "of " + all), number("Features in progress", total("now")), number("Features planned", total("next") + total("later"))]),
+      h("div", { class: "section-title", text: "Progress" }),
+      h("div", { class: "two" }, [
+        h("div", { class: "card widget" }, [h("h2", { text: "Features by app" }), bars,
+          h("div", { class: "legend" }, LANES.map(function (l) { return h("span", null, [h("i", { class: "l-" + l.key }), l.label]); }))]),
+        h("div", { class: "card widget" }, [h("h2", { text: "Recent activity" }), timeline(data.activity.slice(0, 7), true)])
+      ]),
+      h("div", { class: "section-title", text: "Apps" }),
+      h("div", { class: "links" }, [group("Products", "product"), group("Internal tools", "tool")])
+    ];
+  }
+
+  function apps() {
+    var rows = data.apps.filter(matches).filter(function (a) { return !stageFilter || a.stage === stageFilter; });
+    function filter(key, text, count) {
+      return h("button", { type: "button", "aria-pressed": String(stageFilter === key), on: function () { stageFilter = key; render(); } },
+        [key ? dot(key) : null, text, h("span", { class: "count", text: String(count) })]);
+    }
+    var filters = h("div", { class: "filters" }, [h("h3", { text: "Stage" }), filter("", "All", data.apps.filter(matches).length)].concat(
+      data.stages.slice().reverse().map(function (s) {
+        var n = data.apps.filter(matches).filter(function (a) { return a.stage === s.key; }).length;
+        return n ? filter(s.key, s.label, n) : null;
+      })));
+    var list = h("div", { class: "card list" }, [h("div", { class: "row head" }, [h("span", { text: "App" }), h("span", { text: "Stage" }),
+      h("span", { text: "Version" }), h("span", { text: "Features shipped" }), h("span", { text: "Version dated" })])].concat(rows.map(function (app) {
+      return h("a", { class: "row", href: "#/app/" + app.tag }, [
+        h("span", { class: "subject" }, [h("b", { text: app.tag }), h("span", { text: app.description })]), h("span", null, [pill(app.stage)]),
+        h("span", { class: "num", text: app.version || "–" }),
+        h("span", { class: "mini" }, app.features.length ? [laneBar(app), byLane(app, "shipped") + "/" + app.features.length] : ["–"]),
+        h("span", { class: "num muted", text: app.version_date ? day(app.version_date) : "–" })]);
+    })));
+    if (!rows.length) { list.appendChild(h("p", { class: "empty", text: "No app matches." })); }
+    return [h("div", { class: "page-head" }, [h("h1", { text: "Apps" }), h("span", { class: "muted", text: rows.length + " of " + data.apps.length })]),
+      h("div", { class: "listwrap" }, [filters, list])];
+  }
+
+  function form(tag) {
+    var index = data.apps.findIndex(function (a) { return a.tag === tag; });
+    if (index === -1) { return [h("p", { class: "empty", text: "There is no app with that name." })]; }
+    var app = data.apps[index], at = keys.indexOf(app.stage), last = keys.indexOf(app.last_stage);
+    function field(text, value, wide) {
+      return h("div", { class: "field" + (wide ? " wide" : "") }, [h("label", { text: text }), h("div", { class: "control", text: value || "–" })]);
+    }
+    var steps = h("ol", { class: "steps s-" + app.stage, "aria-label": "Stage " + (at + 1) + " of " + (last + 1) + ": " + label[app.stage] },
+      data.stages.map(function (s, i) { return h("li", { class: i > last ? "na" : i < at ? "done" : i === at ? "now" : "", text: s.label }); }));
+    var grid = h("div", { class: "grid" }, [h("div", { class: "gr gh" }, [h("span", { class: "idx", text: "No." }), h("span", { text: "Feature" }),
+      h("span", { text: "Since" }), h("span", { text: "Status" })])].concat(app.features.map(function (f, i) {
+      return h("div", { class: "gr" }, [h("span", { class: "idx", text: String(i + 1) }), h("span", { text: f.text }),
+        h("span", { class: "num muted", text: f.since || "–" }), h("span", null, [pill(f.state)])]);
+    })));
+    var prev = data.apps[index - 1], next = data.apps[index + 1];
+    return [
+      h("div", { class: "page-head" }, [h("h1", { text: app.tag }), pill(app.stage),
+        h("div", { class: "pager" }, [prev ? h("a", { class: "btn", href: "#/app/" + prev.tag, "aria-label": "Previous app: " + prev.tag, text: "‹" }) : null,
+          next ? h("a", { class: "btn", href: "#/app/" + next.tag, "aria-label": "Next app: " + next.tag, text: "›" }) : null]),
+        h("p", { class: "sub", text: app.description })]),
+      h("div", { class: "card form" }, [
+        h("section", null, [h("h2", { text: "Stage" }), steps,
+          h("p", { class: "steps-caption" }, ["Stage " + (at + 1) + " of " + (last + 1) + ": ", h("b", { text: label[app.stage] })])]),
+        h("section", null, [h("h2", { text: "Details" }), h("div", { class: "fields" }, [
+          field("Stage", label[app.stage]), field("Kind", app.group === "product" ? "Product" : "Internal tool"),
+          field("Version", app.version), field("Version dated", app.version_date ? day(app.version_date) : ""),
+          field("Next version, waiting for its deploy", app.next_version),
+          field("Features shipped", app.features.length ? byLane(app, "shipped") + " of " + app.features.length : ""),
+          app.note ? field("Note", app.note, true) : null])]),
+        h("section", null, [h("h2", { text: "Features" }), app.features.length ? grid : h("p", { class: "empty", text: "No feature list for this one." })]),
+        h("section", null, [h("h2", { text: "Activity" }), timeline(data.activity.filter(function (l) { return l.tag === app.tag; }), false)])
+      ])
+    ];
+  }
+
+  function roadmap() {
+    var shown = data.apps.filter(function (a) { return a.features.length && (!appFilter || a.tag === appFilter); });
+    function hit(app, f) { return !query || (app.tag + " " + f.text).toLowerCase().indexOf(query) !== -1; }
+    var chips = h("div", { class: "chips" }, [h("button", { type: "button", "aria-pressed": String(!appFilter), text: "All apps", on: function () { appFilter = ""; render(); } })].concat(
+      data.apps.filter(function (a) { return a.features.length; }).map(function (a) {
+        return h("button", { type: "button", "aria-pressed": String(appFilter === a.tag), text: a.tag, on: function () { appFilter = a.tag; render(); } });
+      })));
+    var board = h("div", { class: "board" }, LANES.map(function (lane) {
+      var cards = [], count = 0;
+      shown.forEach(function (app) {
+        var items = app.features.filter(function (f) { return f.lane === lane.key && hit(app, f); });
+        count += items.length;
+        if (!items.length) { return; }
+        if (lane.key === "shipped") {  // a long column of finished work: one card per app, opened on demand
+          var box = h("details", { class: "kcard" }, [h("summary", null, [dot(app.stage), app.tag, h("span", { class: "count", text: items.length + (items.length === 1 ? " feature" : " features") })]),
+            h("ul", null, items.map(function (f) { return h("li", { text: f.text }); }))]);
+          if (appFilter || query) { box.open = true; }
+          cards.push(box);
+        } else {
+          items.forEach(function (f) {
+            cards.push(h("div", { class: "kcard" }, [f.text, h("div", { class: "meta" }, [h("a", { href: "#/app/" + app.tag }, [dot(f.state), app.tag]),
+              h("span", { text: f.state === "planned" ? "" : label[f.state] }), h("span", { class: "v num", text: f.since })])]));
+          });
+        }
+      });
+      return h("div", { class: "col" }, [h("h2", null, [lane.label, h("span", { class: "count", text: String(count) })]), h("p", { text: lane.hint })].concat(
+        cards.length ? cards : [h("p", { class: "empty", text: "Nothing here." })]));
+    }));
+    return [h("div", { class: "page-head" }, [h("h1", { text: "Roadmap" }),
+      h("p", { class: "sub", text: "Every feature in one of four columns. A feature moves to the left by itself when its version is deployed. The columns give an order, not dates." })]),
+      chips, h("div", { style: "height:14px" }), board];
+  }
+
+  function activity() {
+    return [h("div", { class: "page-head" }, [h("h1", { text: "Activity" }),
+      h("p", { class: "sub", text: "What moved, newest first: an app that reached a new stage or version, and a feature that was added or deployed. Written by the page's own daily check, from " + day("2026-12-01") + " on." })]),
+      h("div", { class: "card widget" }, [timeline(data.activity, true)])];
+  }
+
+  /* ---------- shell ---------- */
+  function route() {
+    var parts = (location.hash || "#/home").replace(/^#\/?/, "").split("/");
+    return { name: parts[0] || "home", arg: decodeURIComponent(parts[1] || "") };
+  }
+  function render() {
+    var r = route(), view = document.getElementById("view"), nodes;
+    if (query && r.name === "home") { r.name = "apps"; }
+    nodes = r.name === "apps" ? apps() : r.name === "app" ? form(r.arg) : r.name === "roadmap" ? roadmap() : r.name === "activity" ? activity() : home();
+    view.replaceChildren.apply(view, nodes);
+
+    var crumbs = [h("a", { href: "#/home", text: "Development Status" })];
+    if (r.name === "app") { crumbs.push("/", h("a", { href: "#/apps", text: "Apps" }), "/", h("b", { text: r.arg })); }
+    else if (r.name !== "home") { crumbs.push("/", h("b", { text: r.name.charAt(0).toUpperCase() + r.name.slice(1) })); }
+    document.getElementById("crumbs").replaceChildren.apply(document.getElementById("crumbs"), crumbs.map(function (c) { return typeof c === "string" ? h("span", { text: c }) : c; }));
+
+    function item(text, href, on, extra) { return h("a", { href: href, class: on ? "on" : "", "aria-current": on ? "page" : null }, [text].concat(extra || [])); }
+    var side = [h("h3", { text: "Development" }), item("Home", "#/home", r.name === "home"), item("Apps", "#/apps", r.name === "apps", [h("span", { class: "count", text: String(data.apps.length) })]),
+      item("Roadmap", "#/roadmap", r.name === "roadmap"), item("Activity", "#/activity", r.name === "activity"), h("h3", { text: "Apps" }),
+      h("div", { class: "apps" }, data.apps.map(function (a) { return h("a", { href: "#/app/" + a.tag, class: r.name === "app" && r.arg === a.tag ? "on" : "" }, [dot(a.stage), a.tag]); }))];
+    document.getElementById("sidebar").replaceChildren.apply(document.getElementById("sidebar"), side);
+    document.title = (r.name === "app" ? r.arg + " · " : "") + data.title;
+  }
+
   fetch("status.json", { cache: "no-store" })
-    .then(function (r) { if (!r.ok) { throw new Error(r.status); } return r.json(); })
-    .then(render)
-    .catch(function () { document.getElementById("failed").hidden = false; });
+    .then(function (response) { if (!response.ok) { throw new Error(response.status); } return response.json(); })
+    .then(function (json) {
+      data = json;
+      data.activity = data.activity || [];
+      data.apps.forEach(function (a) { a.features = a.features || []; });
+      keys = data.stages.map(function (s) { label[s.key] = s.label; return s.key; });
+      document.getElementById("stamp").textContent = "Checked " + day(data.checked || data.generated) + ".";
+      document.getElementById("search").addEventListener("input", function (event) { query = event.target.value.trim().toLowerCase(); render(); });
+      window.addEventListener("hashchange", function () { window.scrollTo(0, 0); render(); });
+      render();
+    })
+    .catch(function () { document.getElementById("view").replaceChildren(h("p", { class: "empty", text: "The status data could not be loaded. Reload the page." })); });
 }());
 </script>
 </body>
