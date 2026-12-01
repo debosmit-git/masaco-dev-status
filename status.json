@@ -223,7 +223,7 @@
       "tag": "HAUL",
       "group": "product",
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
-      "stage": "merged",
+      "stage": "staging",
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-01",
@@ -914,6 +914,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-01",
+      "tag": "HAUL",
+      "text": "Now on the test system, version 0.1.0"
+    },
     {
       "date": "2026-12-01",
       "tag": "HAUL",
