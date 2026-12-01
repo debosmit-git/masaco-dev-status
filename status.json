@@ -101,16 +101,16 @@
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet."
     },
     {
-      "tag": "INTAKE-PORTAL",
+      "tag": "PARTNERS",
       "group": "product",
-      "description": "Buyers and suppliers sign in to upload a document or look up an item.",
-      "stage": "staging",
+      "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
+      "stage": "building",
       "last_stage": "production",
-      "version": "0.2.0",
-      "version_date": "2026-12-01",
+      "version": "",
+      "version_date": "",
       "next_version": "",
-      "slices_delivered": 2,
-      "note": "A supplier can sign in, hand in a document and see where it stands. Switched off until it is set up."
+      "slices_delivered": 3,
+      "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned."
     },
     {
       "tag": "RELAY",
