@@ -48,7 +48,7 @@
       "last_stage": "production",
       "version": "0.5.0",
       "version_date": "2026-11-30",
-      "next_version": "",
+      "next_version": "0.5.1",
       "slices_delivered": 3,
       "note": "Three slices are built."
     },
@@ -96,21 +96,21 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-11-30",
-      "next_version": "0.7.0",
-      "slices_delivered": 7,
-      "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. Installed, and not in daily use yet."
+      "next_version": "0.8.0",
+      "slices_delivered": 8,
+      "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet."
     },
     {
       "tag": "INTAKE-PORTAL",
       "group": "product",
       "description": "Buyers and suppliers sign in to upload a document or look up an item.",
-      "stage": "building",
+      "stage": "merged",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.2.0",
+      "version_date": "2026-12-01",
       "next_version": "",
       "slices_delivered": 2,
-      "note": "A supplier can sign in, hand in a document and see where it stands. Built, and not on the test system yet."
+      "note": "A supplier can sign in, hand in a document and see where it stands. Switched off until it is set up."
     },
     {
       "tag": "RELAY",
@@ -130,8 +130,8 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.3.2",
+      "version_date": "2026-12-01",
       "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet."
