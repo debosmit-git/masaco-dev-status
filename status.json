@@ -104,13 +104,13 @@
       "tag": "INTAKE-PORTAL",
       "group": "product",
       "description": "Buyers and suppliers sign in to upload a document or look up an item.",
-      "stage": "planned",
+      "stage": "building",
       "last_stage": "production",
       "version": "",
       "version_date": "",
       "next_version": "",
-      "slices_delivered": 0,
-      "note": "Follows INTAKE."
+      "slices_delivered": 2,
+      "note": "A supplier can sign in, hand in a document and see where it stands. Built, and not on the test system yet."
     },
     {
       "tag": "RELAY",
