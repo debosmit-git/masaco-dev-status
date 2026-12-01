@@ -225,9 +225,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.1.0",
-      "version_date": "2026-12-01",
-      "next_version": "0.2.0",
+      "version": "0.2.0",
+      "version_date": "2026-12-02",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -926,6 +926,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-01",
+      "tag": "HAUL",
+      "text": "Version 0.2.0 is on the test system"
+    },
     {
       "date": "2026-12-01",
       "tag": "ALIAS",
