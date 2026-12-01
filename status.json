@@ -283,7 +283,7 @@
       "last_stage": "production",
       "version": "0.7.1",
       "version_date": "2026-12-01",
-      "next_version": "",
+      "next_version": "0.8.0",
       "slices_delivered": 7,
       "note": "Seven slices are built. An item is found by any of its names; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet.",
       "features": [
@@ -745,7 +745,7 @@
       "last_stage": "production",
       "version": "0.4.0",
       "version_date": "2026-12-01",
-      "next_version": "",
+      "next_version": "0.4.1",
       "slices_delivered": 1,
       "note": "First slice. On the test system only; not in daily use yet.",
       "features": [
