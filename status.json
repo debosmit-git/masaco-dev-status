@@ -281,9 +281,9 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "version_date": "2026-12-01",
-      "next_version": "0.7.1",
+      "next_version": "",
       "slices_delivered": 7,
       "note": "Seven slices are built. An item is found by any of its names; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet.",
       "features": [
@@ -521,9 +521,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "version_date": "2026-12-01",
-      "next_version": "0.4.1",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -743,9 +743,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.1.0",
+      "version": "0.4.0",
       "version_date": "2026-12-01",
-      "next_version": "0.4.0",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice. On the test system only; not in daily use yet.",
       "features": [
@@ -914,6 +914,21 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-01",
+      "tag": "ALIAS",
+      "text": "Version 0.7.1 is on the test system"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "PARTNERS",
+      "text": "Version 0.4.1 is on the test system"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "FRESH",
+      "text": "Version 0.4.0 is on the test system"
+    },
     {
       "date": "2026-12-01",
       "tag": "HAUL",
