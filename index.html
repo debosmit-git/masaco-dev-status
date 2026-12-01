@@ -195,6 +195,9 @@
 
   footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 12.5px; max-width: 86ch; }
   footer p + p { margin-top: 8px; }
+  footer .credit { margin-top: 20px; font-size: 12px; }
+  .credit a { border-bottom: 1px dotted currentColor; }
+  .credit a:hover, .credit a:focus { color: var(--ink); border-bottom-style: solid; }
 
   /* Short labels never break; running text avoids a last line of one word. */
   .pill, .badge, .count, .num, time, .chips button, .sidebar a, .kcard .meta > *, .btn, .ro, .legend span { white-space: nowrap; }
@@ -278,6 +281,9 @@
       <p>The page is laid out like a workspace in ERPNext because the apps are ERPNext customisations. It is a
         public, read-only page: it is not an ERPNext site, and nothing here can be signed in to or changed.
         <span id="stamp"></span></p>
+      <p class="credit">Developed by Debosmit Majumder ·
+        <a href="mailto:hello@debosmit.com">hello@debosmit.com</a> ·
+        <a href="https://www.linkedin.com/in/debosmit/" rel="noopener noreferrer">LinkedIn</a></p>
     </footer>
   </main>
 </div>
