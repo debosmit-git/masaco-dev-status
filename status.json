@@ -284,8 +284,8 @@
       "version": "0.8.0",
       "version_date": "2026-12-02",
       "next_version": "",
-      "slices_delivered": 7,
-      "note": "Seven slices are built. An item is found by any of its names; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet.",
+      "slices_delivered": 8,
+      "note": "Eight slices are built. An item is found by any of its names, its Arabic name included; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet.",
       "features": [
         {
           "text": "Other names and codes for an item, for everyone or one partner",
@@ -350,6 +350,18 @@
         {
           "text": "Item search shows the stock of each choice on selling forms",
           "since": "0.7.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Item search and matching find an item by its Arabic name",
+          "since": "0.8.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Arabic names of the item, customer and company on the two prints",
+          "since": "0.8.0",
           "state": "staging",
           "lane": "now"
         },
@@ -914,6 +926,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-01",
+      "tag": "ALIAS",
+      "text": "New: Item search and matching find an item by its Arabic name (on the test system)"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "ALIAS",
+      "text": "New: Arabic names of the item, customer and company on the two prints (on the test system)"
+    },
     {
       "date": "2026-12-01",
       "tag": "ALIAS",
