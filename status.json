@@ -141,7 +141,7 @@
       "last_stage": "production",
       "version": "0.5.1",
       "version_date": "2026-12-01",
-      "next_version": "0.7.2",
+      "next_version": "0.7.3",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -227,7 +227,7 @@
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-01",
-      "next_version": "",
+      "next_version": "0.2.0",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -659,7 +659,7 @@
       "last_stage": "production",
       "version": "0.3.2",
       "version_date": "2026-12-01",
-      "next_version": "0.4.1",
+      "next_version": "0.5.1",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
