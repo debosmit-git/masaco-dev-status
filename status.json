@@ -1,6 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
   "generated": "2026-12-01",
+  "checked": "2026-12-01",
   "stages": [
     {
       "key": "planned",
@@ -38,7 +39,99 @@
       "version_date": "2026-11-30",
       "next_version": "0.4.1",
       "slices_delivered": 3,
-      "note": "Three slices are built. Setup is being tried on the test system."
+      "note": "Three slices are built. Setup is being tried on the test system.",
+      "features": [
+        {
+          "text": "Site and company setup for Oman that never overwrites a value a person chose",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "VAT accounts, tax categories and tax templates per company, with a dated rate",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Tax invoice numbers in an unbroken series, with a reason for every cancellation",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Tax invoice and tax credit note print in English and Arabic",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Tax invoices emailed as a PDF to chosen customers",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Holiday list per company and year with the weekly day off",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Social insurance components for payroll, with dated rates",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "VAT return report per company and quarter, checked against the ledger",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Import declaration record with the value and VAT assessed by Customs",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Exempt sales and exports with their own tax categories and return boxes",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "VAT class on products and product groups that sets the rate per invoice line",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Zero-rated food list by customs tariff code, with a class proposed per product",
+          "since": "0.4.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Wage payment file for the bank",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Payroll rules for leave, overtime and working hours",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Electronic invoicing once the rules are published",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        }
+      ]
     },
     {
       "tag": "TANDEM",
@@ -50,7 +143,81 @@
       "version_date": "2026-12-01",
       "next_version": "0.6.1",
       "slices_delivered": 3,
-      "note": "Three slices are built."
+      "note": "Three slices are built.",
+      "features": [
+        {
+          "text": "Trading pair of two companies with a readiness check",
+          "since": "0.0.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Period invoice drafted from the selling company's sales, one line per item",
+          "since": "0.0.2",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Second person confirms a period invoice and the matching invoices are made together",
+          "since": "0.0.3",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Accounting period refused while sales lack a confirmed period invoice",
+          "since": "0.0.4",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Cost pass-on between the companies, prepared by one person and confirmed by another",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Reports comparing the two companies and the balance between them",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Stock count record that a second person confirms",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Stock notes for free replacements and write-offs with a reason",
+          "since": "0.3.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Stock Count Explained report for stock that moved without a sale or purchase",
+          "since": "0.3.2",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Receipt pass-on for money a customer paid to the other company",
+          "since": "0.3.3",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Company Figures report, month by month for one company",
+          "since": "0.4.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Losses by Product report with reasons for goods that spoil",
+          "since": "0.6.0",
+          "state": "staging",
+          "lane": "now"
+        }
+      ]
     },
     {
       "tag": "HAUL",
@@ -62,7 +229,51 @@
       "version_date": "",
       "next_version": "",
       "slices_delivered": 0,
-      "note": "The design of the first slice is confirmed. Nothing is built yet."
+      "note": "The design of the first slice is confirmed. Nothing is built yet.",
+      "features": [
+        {
+          "text": "Truck and trailer details with search by plate or chassis number",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Fridge units tracked apart from the truck, with their own service history",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Reminders before vehicle, driver and company papers fall due",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Fuel and trip expenses entered per vehicle with a photo of the receipt",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Workshop job cards with parts, mechanic hours and planned services",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Workshop view for workshop staff, without prices or accounts",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Cost per vehicle report built from purchase bills, claims and stock issues",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        }
+      ]
     },
     {
       "tag": "ALIAS",
@@ -74,7 +285,81 @@
       "version_date": "2026-12-01",
       "next_version": "",
       "slices_delivered": 7,
-      "note": "Seven slices are built. An item is found by any of its names; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet."
+      "note": "Seven slices are built. An item is found by any of its names; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet.",
+      "features": [
+        {
+          "text": "Other names and codes for an item, for everyone or one partner",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Item search on every form finds items by their other names",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Import of names from a file, with a check-only run",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Export of names to a file that can be imported again",
+          "since": "0.2.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Partner's own item name chosen for use on documents",
+          "since": "0.3.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Report of item names for one customer or supplier",
+          "since": "0.3.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Purchase order and delivery note prints with the partner's item names",
+          "since": "0.4.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Item search puts the names of the form's customer or supplier first",
+          "since": "0.5.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "One name for several items, in an order of preference",
+          "since": "0.6.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Matching takes the first choice that has enough stock",
+          "since": "0.7.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Item search shows the stock of each choice on selling forms",
+          "since": "0.7.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Ready lists of local names for fresh produce",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        }
+      ]
     },
     {
       "tag": "FLASH",
@@ -86,7 +371,51 @@
       "version_date": "2026-11-25",
       "next_version": "",
       "slices_delivered": 1,
-      "note": "One half runs on a developer machine only, by design."
+      "note": "One half runs on a developer machine only, by design.",
+      "features": [
+        {
+          "text": "Reproduce a reported problem on a developer's machine, away from the live system",
+          "since": "0.0.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Off until an administrator allows it, with an end date",
+          "since": "0.0.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Record of every use",
+          "since": "0.0.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Clear notice on screen while a developer works on a copy",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Health checks that report whether the tool is on and whether a run failed",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Workspace and settings screens for administrators",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Documentation for use by another organisation",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        }
+      ]
     },
     {
       "tag": "INTAKE",
@@ -98,7 +427,93 @@
       "version_date": "2026-12-01",
       "next_version": "0.11.0",
       "slices_delivered": 8,
-      "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet."
+      "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
+      "features": [
+        {
+          "text": "Supplier invoice as a PDF or picture becomes a draft purchase invoice",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Review queue where staff approve or reject each document",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Health checks for documents that wait too long or fail",
+          "since": "0.1.2",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Staff choose the supplier and items before a draft is made",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Remember a supplier's wording so the next document matches by itself",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Original document opens beside the form for review",
+          "since": "0.4.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Supplier goods note becomes a draft purchase receipt",
+          "since": "0.5.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Customer order or enquiry becomes a draft sales order or quotation",
+          "since": "0.6.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Daily limits on documents, for everyone and per person",
+          "since": "0.7.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Documents from outside the company always wait for a member of staff",
+          "since": "0.8.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Customer order lines take the first choice that is in stock",
+          "since": "0.9.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Documents emailed by known senders join the review queue",
+          "since": "0.10.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Spreadsheet import where the AI model only maps the columns",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Fuel receipts from drivers prepared as draft expense entries",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        }
+      ]
     },
     {
       "tag": "PARTNERS",
@@ -110,7 +525,63 @@
       "version_date": "2026-12-01",
       "next_version": "",
       "slices_delivered": 3,
-      "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned."
+      "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned.",
+      "features": [
+        {
+          "text": "Portal settings with an on and off switch and daily limits",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Page where a signed-in supplier hands in a PDF or picture",
+          "since": "0.2.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "List of what a supplier handed in, each with its state",
+          "since": "0.2.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Daily limits per portal user and per supplier",
+          "since": "0.2.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Welcome text and sign-in button for visitors who are not signed in",
+          "since": "0.3.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Note for visitors in the organisation's own words",
+          "since": "0.3.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Home page for suppliers and buyers after sign-in",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Notices for suppliers, for buyers or for both",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "List of the documents a partner still owes",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        }
+      ]
     },
     {
       "tag": "RELAY",
@@ -122,7 +593,63 @@
       "version_date": "2026-12-01",
       "next_version": "",
       "slices_delivered": 1,
-      "note": "The app is installed. The service that connects it to chat is built and not deployed yet."
+      "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
+      "features": [
+        {
+          "text": "Documents tagged in a work chat go to the intake queue for review",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Questions tagged in a work chat answered by an AI model from ERP records",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Answers limited to what the asking user may read",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Answers sent to the group or privately, as set per group",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Groups stay switched off until a manager allows them",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Alerts to managers when the chat connection goes quiet",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Alerts sent by email as well as in the ERP",
+          "since": "0.1.2",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Health checks for a status page",
+          "since": "0.1.3",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Connecting service running for the live system",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        }
+      ]
     },
     {
       "tag": "RAPID",
@@ -134,7 +661,161 @@
       "version_date": "2026-12-01",
       "next_version": "0.4.0",
       "slices_delivered": 1,
-      "note": "First slice: less waiting per line. Its timing on the test system is not measured yet."
+      "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
+      "features": [
+        {
+          "text": "Quantity change on an invoice line asks the server once, not twice",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Enter moves to the next field and on to the next line",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "One key saves, submits and opens the next blank document",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Running count of lines, quantity and total on the form",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Function keys open a new document of each kind from any page",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Keys typed while the form is busy are kept in order",
+          "since": "0.2.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Profile per kind of document sets where Enter stops and the defaults",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Print from the accept key",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Short codes and alias names accepted in the item cell",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Guide to the keys for the person who enters documents",
+          "since": "0.3.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Enter on a shared product name takes the first item in stock",
+          "since": "0.4.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Profile chooses which columns the items table shows",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        }
+      ]
+    },
+    {
+      "tag": "FRESH",
+      "group": "product",
+      "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
+      "stage": "staging",
+      "last_stage": "production",
+      "version": "0.1.0",
+      "version_date": "2026-12-01",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "First slice. On the test system only; not in daily use yet.",
+      "features": [
+        {
+          "text": "Shelf life in days on products and product groups",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Stock by Age report showing stock past or close to its shelf life",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Reason required when part of a delivery is rejected on arrival",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Temperature on arrival recorded on receipt lines",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Arrival Rejections report by supplier, product and month",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Settings screen, workspace and a health check",
+          "since": "0.1.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Claims on the supplier shown in the Arrival Rejections report",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Daily email and a count of stock past its shelf life",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Number of packages beside the weighed weight on sales and purchase lines",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Returnable crates and pallets tracked per customer and supplier",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Price sheet for setting the day's prices for a product group",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        }
+      ]
     },
     {
       "tag": "PULSE",
@@ -146,7 +827,39 @@
       "version_date": "2026-11-29",
       "next_version": "",
       "slices_delivered": 1,
-      "note": ""
+      "note": "",
+      "features": [
+        {
+          "text": "Any app can report its own health checks",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Checks run every five minutes, and one failing check does not affect the others",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Built-in checks for scheduled jobs, workers, outgoing email, backup age and disk space",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Read-only status for a status page, limited to one role",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Site Health screen and settings for managers",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        }
+      ]
     },
     {
       "tag": "SEED",
@@ -158,7 +871,33 @@
       "version_date": "2026-12-01",
       "next_version": "",
       "slices_delivered": 1,
-      "note": "Test data never goes to production, so the test system is its last stage."
+      "note": "Test data never goes to production, so the test system is its last stage.",
+      "features": [
+        {
+          "text": "Load and remove one set of test data with one command or one click",
+          "since": "0.0.1",
+          "state": "staging",
+          "lane": "shipped"
+        },
+        {
+          "text": "Test companies kept apart from the real companies and their ledgers",
+          "since": "0.0.1",
+          "state": "staging",
+          "lane": "shipped"
+        },
+        {
+          "text": "Trading history made through standard documents: imports, sales, transfers and write-offs",
+          "since": "0.0.1",
+          "state": "staging",
+          "lane": "shipped"
+        },
+        {
+          "text": "Refuses to install or load on a production site",
+          "since": "0.0.1",
+          "state": "staging",
+          "lane": "shipped"
+        }
+      ]
     },
     {
       "tag": "KIT",
@@ -170,7 +909,15 @@
       "version_date": "",
       "next_version": "",
       "slices_delivered": 1,
-      "note": "Not installed anywhere: it is a starting point, not an app."
+      "note": "Not installed anywhere: it is a starting point, not an app.",
+      "features": []
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-12-01",
+      "tag": "FRESH",
+      "text": "Added to this page"
     }
   ]
 }
