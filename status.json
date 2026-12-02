@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.4.3",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.5.3",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -437,7 +437,7 @@
       "last_stage": "production",
       "version": "0.12.1",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.13.1",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -671,7 +671,7 @@
       "last_stage": "production",
       "version": "0.5.2",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.5.3",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -757,7 +757,7 @@
       "last_stage": "production",
       "version": "0.4.2",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.6.0",
       "slices_delivered": 1,
       "note": "First slice. On the test system only; not in daily use yet.",
       "features": [
