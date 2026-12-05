@@ -139,9 +139,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.7.3",
-      "version_date": "2026-12-02",
-      "next_version": "0.7.4",
+      "version": "0.7.4",
+      "version_date": "2026-12-05",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -281,9 +281,9 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.0",
-      "version_date": "2026-12-02",
-      "next_version": "0.9.1",
+      "version": "0.9.1",
+      "version_date": "2026-12-05",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Eight slices are built. An item is found by any of its names, its Arabic name included; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet.",
       "features": [
@@ -435,9 +435,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.13.1",
-      "version_date": "2026-12-02",
-      "next_version": "0.13.3",
+      "version": "0.13.3",
+      "version_date": "2026-12-05",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -669,9 +669,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.5.3",
-      "version_date": "2026-12-02",
-      "next_version": "0.5.4",
+      "version": "0.5.4",
+      "version_date": "2026-12-05",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -926,6 +926,26 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-05",
+      "tag": "TANDEM",
+      "text": "Version 0.7.4 is in production"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "ALIAS",
+      "text": "Version 0.9.1 is in production"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "INTAKE",
+      "text": "Version 0.13.3 is in production"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "RAPID",
+      "text": "Version 0.5.4 is in production"
+    },
     {
       "date": "2026-12-05",
       "tag": "FRESH",
