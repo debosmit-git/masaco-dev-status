@@ -141,7 +141,7 @@
       "last_stage": "production",
       "version": "0.7.4",
       "version_date": "2026-12-05",
-      "next_version": "",
+      "next_version": "0.8.1",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -437,7 +437,7 @@
       "last_stage": "production",
       "version": "0.13.3",
       "version_date": "2026-12-05",
-      "next_version": "",
+      "next_version": "0.14.0",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -603,7 +603,7 @@
       "last_stage": "production",
       "version": "0.1.6",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.1.7",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
