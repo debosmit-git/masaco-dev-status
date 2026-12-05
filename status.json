@@ -533,9 +533,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.1",
-      "version_date": "2026-12-01",
-      "next_version": "0.5.0",
+      "version": "0.5.0",
+      "version_date": "2026-12-05",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -755,9 +755,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "version_date": "2026-12-05",
-      "next_version": "0.6.2",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice. On the test system only; not in daily use yet.",
       "features": [
@@ -926,6 +926,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-05",
+      "tag": "PARTNERS",
+      "text": "Version 0.5.0 is on the test system"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "FRESH",
+      "text": "Version 0.6.2 is on the test system"
+    },
     {
       "date": "2026-12-05",
       "tag": "TANDEM",
