@@ -139,9 +139,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.7.4",
+      "version": "0.8.1",
       "version_date": "2026-12-05",
-      "next_version": "0.8.1",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -435,9 +435,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.13.3",
+      "version": "0.14.0",
       "version_date": "2026-12-05",
-      "next_version": "0.14.0",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -601,9 +601,9 @@
       "description": "Chat assistant for work groups: answers questions from the ERP and passes documents to INTAKE.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.1.6",
-      "version_date": "2026-12-02",
-      "next_version": "0.1.7",
+      "version": "0.1.7",
+      "version_date": "2026-12-05",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
@@ -926,6 +926,21 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-05",
+      "tag": "TANDEM",
+      "text": "Version 0.8.1 is in production"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "INTAKE",
+      "text": "Version 0.14.0 is in production"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "RELAY",
+      "text": "Version 0.1.7 is in production"
+    },
     {
       "date": "2026-12-05",
       "tag": "TANDEM",
