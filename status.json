@@ -141,7 +141,7 @@
       "last_stage": "production",
       "version": "0.7.3",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.7.4",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -671,7 +671,7 @@
       "last_stage": "production",
       "version": "0.5.3",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.5.4",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -757,7 +757,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.6.1",
       "slices_delivered": 1,
       "note": "First slice. On the test system only; not in daily use yet.",
       "features": [
@@ -879,9 +879,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.4",
-      "version_date": "2026-12-02",
-      "next_version": "0.0.5",
+      "version": "0.0.5",
+      "version_date": "2026-12-05",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -926,6 +926,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-05",
+      "tag": "SEED",
+      "text": "Version 0.0.5 is on the test system"
+    },
     {
       "date": "2026-12-05",
       "tag": "OMAN",
