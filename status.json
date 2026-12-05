@@ -437,7 +437,7 @@
       "last_stage": "production",
       "version": "0.13.1",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.13.2",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -881,7 +881,7 @@
       "last_stage": "staging",
       "version": "0.0.4",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.0.5",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
