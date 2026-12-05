@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-02",
-  "checked": "2026-12-04",
+  "generated": "2026-12-05",
+  "checked": "2026-12-05",
   "stages": [
     {
       "key": "planned",
@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.4.3",
+      "version": "0.5.3",
       "version_date": "2026-12-02",
-      "next_version": "0.5.3",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -435,9 +435,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.1",
+      "version": "0.13.1",
       "version_date": "2026-12-02",
-      "next_version": "0.13.1",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -669,9 +669,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "version_date": "2026-12-02",
-      "next_version": "0.5.3",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -926,6 +926,21 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-05",
+      "tag": "OMAN",
+      "text": "Version 0.5.3 is in production"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "INTAKE",
+      "text": "Version 0.13.1 is in production"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "RAPID",
+      "text": "Version 0.5.3 is in production"
+    },
     {
       "date": "2026-12-02",
       "tag": "FRESH",
