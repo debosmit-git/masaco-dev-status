@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "checked": "2026-12-06",
   "stages": [
     {
@@ -223,7 +223,7 @@
       "tag": "HAUL",
       "group": "product",
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
-      "stage": "staging",
+      "stage": "production",
       "last_stage": "production",
       "version": "0.2.0",
       "version_date": "2026-12-02",
@@ -531,7 +531,7 @@
       "tag": "PARTNERS",
       "group": "product",
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
-      "stage": "staging",
+      "stage": "production",
       "last_stage": "production",
       "version": "0.5.0",
       "version_date": "2026-12-05",
@@ -542,38 +542,38 @@
         {
           "text": "Portal settings with an on and off switch and daily limits",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Page where a signed-in supplier hands in a PDF or picture",
           "since": "0.2.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "List of what a supplier handed in, each with its state",
           "since": "0.2.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Daily limits per portal user and per supplier",
           "since": "0.2.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Welcome text and sign-in button for visitors who are not signed in",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Note for visitors in the organisation's own words",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Home page for suppliers and buyers after sign-in",
@@ -753,7 +753,7 @@
       "tag": "FRESH",
       "group": "product",
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
-      "stage": "staging",
+      "stage": "production",
       "last_stage": "production",
       "version": "0.6.2",
       "version_date": "2026-12-05",
@@ -764,38 +764,38 @@
         {
           "text": "Shelf life in days on products and product groups",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Stock by Age report showing stock past or close to its shelf life",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Reason required when part of a delivery is rejected on arrival",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Temperature on arrival recorded on receipt lines",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Arrival Rejections report by supplier, product and month",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Settings screen, workspace and a health check",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Claims on the supplier shown in the Arrival Rejections report",
@@ -926,6 +926,81 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-06",
+      "tag": "HAUL",
+      "text": "Now in production, version 0.2.0"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "PARTNERS",
+      "text": "Now in production, version 0.5.0"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "PARTNERS",
+      "text": "Portal settings with an on and off switch and daily limits: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "PARTNERS",
+      "text": "Page where a signed-in supplier hands in a PDF or picture: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "PARTNERS",
+      "text": "List of what a supplier handed in, each with its state: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "PARTNERS",
+      "text": "Daily limits per portal user and per supplier: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "PARTNERS",
+      "text": "Welcome text and sign-in button for visitors who are not signed in: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "PARTNERS",
+      "text": "Note for visitors in the organisation's own words: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "FRESH",
+      "text": "Now in production, version 0.6.2"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "FRESH",
+      "text": "Shelf life in days on products and product groups: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "FRESH",
+      "text": "Stock by Age report showing stock past or close to its shelf life: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "FRESH",
+      "text": "Reason required when part of a delivery is rejected on arrival: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "FRESH",
+      "text": "Temperature on arrival recorded on receipt lines: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "FRESH",
+      "text": "Arrival Rejections report by supplier, product and month: now in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "FRESH",
+      "text": "Settings screen, workspace and a health check: now in production"
+    },
     {
       "date": "2026-12-05",
       "tag": "PARTNERS",
@@ -1150,46 +1225,6 @@
       "date": "2026-12-01",
       "tag": "ALIAS",
       "text": "New: Arabic names of the item, customer and company on the two prints (on the test system)"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "ALIAS",
-      "text": "Version 0.8.0 is on the test system"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "FRESH",
-      "text": "Version 0.4.1 is on the test system"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "ALIAS",
-      "text": "Version 0.7.1 is on the test system"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "PARTNERS",
-      "text": "Version 0.4.1 is on the test system"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "FRESH",
-      "text": "Version 0.4.0 is on the test system"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "HAUL",
-      "text": "Now on the test system, version 0.1.0"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "HAUL",
-      "text": "Now built, version 0.1.0"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "FRESH",
-      "text": "Added to this page"
     }
   ]
 }
