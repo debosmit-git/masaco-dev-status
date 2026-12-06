@@ -671,7 +671,7 @@
       "last_stage": "production",
       "version": "0.5.4",
       "version_date": "2026-12-05",
-      "next_version": "0.5.5",
+      "next_version": "0.6.0",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
