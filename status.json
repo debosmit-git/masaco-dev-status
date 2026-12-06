@@ -669,9 +669,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.5.4",
-      "version_date": "2026-12-05",
-      "next_version": "0.6.0",
+      "version": "0.6.0",
+      "version_date": "2026-12-06",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -926,6 +926,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-06",
+      "tag": "RAPID",
+      "text": "Version 0.6.0 is in production"
+    },
     {
       "date": "2026-12-06",
       "tag": "HAUL",
@@ -1220,11 +1225,6 @@
       "date": "2026-12-01",
       "tag": "ALIAS",
       "text": "New: Item search and matching find an item by its Arabic name (on the test system)"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "ALIAS",
-      "text": "New: Arabic names of the item, customer and company on the two prints (on the test system)"
     }
   ]
 }
