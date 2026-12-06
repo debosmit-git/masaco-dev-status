@@ -435,9 +435,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.14.0",
-      "version_date": "2026-12-05",
-      "next_version": "0.14.1",
+      "version": "0.14.1",
+      "version_date": "2026-12-07",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -669,9 +669,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.0",
-      "version_date": "2026-12-06",
-      "next_version": "0.7.0",
+      "version": "0.7.0",
+      "version_date": "2026-12-07",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -926,6 +926,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-06",
+      "tag": "INTAKE",
+      "text": "Version 0.14.1 is in production"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "RAPID",
+      "text": "Version 0.7.0 is in production"
+    },
     {
       "date": "2026-12-06",
       "tag": "RAPID",
@@ -1215,16 +1225,6 @@
       "date": "2026-12-01",
       "tag": "SEED",
       "text": "Version 0.0.4 is on the test system"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "HAUL",
-      "text": "Version 0.2.0 is on the test system"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "ALIAS",
-      "text": "New: Item search and matching find an item by its Arabic name (on the test system)"
     }
   ]
 }
