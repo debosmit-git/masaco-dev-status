@@ -435,7 +435,7 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.14.1",
+      "version": "0.14.2",
       "version_date": "2026-12-07",
       "next_version": "0.15.0",
       "slices_delivered": 8,
@@ -928,6 +928,11 @@
   "activity": [
     {
       "date": "2026-12-07",
+      "tag": "INTAKE",
+      "text": "Version 0.14.2 is in production"
+    },
+    {
+      "date": "2026-12-07",
       "tag": "OMAN",
       "text": "Version 0.6.0 is in production"
     },
@@ -1220,11 +1225,6 @@
       "date": "2026-12-02",
       "tag": "INTAKE",
       "text": "Customer order lines take the first choice that is in stock: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "INTAKE",
-      "text": "Documents emailed by known senders join the review queue: now in production"
     }
   ]
 }
