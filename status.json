@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.5.3",
       "version_date": "2026-12-02",
-      "next_version": "",
+      "next_version": "0.6.0",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -141,7 +141,7 @@
       "last_stage": "production",
       "version": "0.8.1",
       "version_date": "2026-12-05",
-      "next_version": "",
+      "next_version": "0.8.2",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -227,7 +227,7 @@
       "last_stage": "production",
       "version": "0.2.0",
       "version_date": "2026-12-02",
-      "next_version": "0.3.0",
+      "next_version": "0.3.1",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -671,7 +671,7 @@
       "last_stage": "production",
       "version": "0.7.0",
       "version_date": "2026-12-07",
-      "next_version": "",
+      "next_version": "0.7.1",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
