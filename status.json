@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-06",
-  "checked": "2026-12-06",
+  "generated": "2026-12-07",
+  "checked": "2026-12-07",
   "stages": [
     {
       "key": "planned",
@@ -881,7 +881,7 @@
       "last_stage": "staging",
       "version": "0.0.5",
       "version_date": "2026-12-05",
-      "next_version": "",
+      "next_version": "0.0.6",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
