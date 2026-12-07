@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.5.3",
-      "version_date": "2026-12-02",
-      "next_version": "0.6.0",
+      "version": "0.6.0",
+      "version_date": "2026-12-07",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -139,9 +139,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.1",
-      "version_date": "2026-12-05",
-      "next_version": "0.8.2",
+      "version": "0.8.2",
+      "version_date": "2026-12-07",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -225,9 +225,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.2.0",
-      "version_date": "2026-12-02",
-      "next_version": "0.3.1",
+      "version": "0.3.1",
+      "version_date": "2026-12-07",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -533,9 +533,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.5.0",
-      "version_date": "2026-12-05",
-      "next_version": "0.5.1",
+      "version": "0.5.1",
+      "version_date": "2026-12-07",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -669,9 +669,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "version_date": "2026-12-07",
-      "next_version": "0.7.1",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -926,6 +926,31 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-07",
+      "tag": "OMAN",
+      "text": "Version 0.6.0 is in production"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "TANDEM",
+      "text": "Version 0.8.2 is in production"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "HAUL",
+      "text": "Version 0.3.1 is in production"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "PARTNERS",
+      "text": "Version 0.5.1 is in production"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "RAPID",
+      "text": "Version 0.7.1 is in production"
+    },
     {
       "date": "2026-12-07",
       "tag": "SEED",
@@ -1200,31 +1225,6 @@
       "date": "2026-12-02",
       "tag": "INTAKE",
       "text": "Documents emailed by known senders join the review queue: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "RELAY",
-      "text": "Version 0.1.6 is in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "RAPID",
-      "text": "Version 0.5.2 is in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "RAPID",
-      "text": "Enter on a shared product name takes the first item in stock: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "PULSE",
-      "text": "Version 0.1.1 is in production"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "FRESH",
-      "text": "Version 0.4.2 is on the test system"
     }
   ]
 }
