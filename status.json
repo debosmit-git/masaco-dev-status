@@ -879,9 +879,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.5",
-      "version_date": "2026-12-05",
-      "next_version": "0.0.6",
+      "version": "0.0.6",
+      "version_date": "2026-12-07",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -926,6 +926,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-07",
+      "tag": "SEED",
+      "text": "Version 0.0.6 is on the test system"
+    },
     {
       "date": "2026-12-06",
       "tag": "INTAKE",
@@ -1220,11 +1225,6 @@
       "date": "2026-12-01",
       "tag": "FRESH",
       "text": "Version 0.4.2 is on the test system"
-    },
-    {
-      "date": "2026-12-01",
-      "tag": "SEED",
-      "text": "Version 0.0.4 is on the test system"
     }
   ]
 }
