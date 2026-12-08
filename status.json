@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "checked": "2026-12-08",
   "stages": [
     {
@@ -603,7 +603,7 @@
       "last_stage": "production",
       "version": "0.1.7",
       "version_date": "2026-12-05",
-      "next_version": "0.2.0",
+      "next_version": "0.2.1",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
