@@ -225,9 +225,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.3.1",
-      "version_date": "2026-12-07",
-      "next_version": "0.4.0",
+      "version": "0.4.0",
+      "version_date": "2026-12-09",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -435,9 +435,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.15.2",
-      "version_date": "2026-12-08",
-      "next_version": "0.15.3",
+      "version": "0.15.3",
+      "version_date": "2026-12-09",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -928,6 +928,16 @@
   "activity": [
     {
       "date": "2026-12-09",
+      "tag": "HAUL",
+      "text": "Version 0.4.0 is in production"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "INTAKE",
+      "text": "Version 0.15.3 is in production"
+    },
+    {
+      "date": "2026-12-09",
       "tag": "INTAKE",
       "text": "Version 0.15.2 is in production"
     },
@@ -1215,16 +1225,6 @@
       "date": "2026-12-02",
       "tag": "ALIAS",
       "text": "Item search and matching find an item by its Arabic name: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Arabic names of the item, customer and company on the two prints: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "FLASH",
-      "text": "Version 0.3.0 is in production"
     }
   ]
 }
