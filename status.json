@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.7.0",
       "version_date": "2026-12-09",
-      "next_version": "0.7.1",
+      "next_version": "0.8.0",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -527,7 +527,7 @@
       "last_stage": "production",
       "version": "0.15.3",
       "version_date": "2026-12-09",
-      "next_version": "0.18.0",
+      "next_version": "0.19.0",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -673,7 +673,7 @@
       "last_stage": "production",
       "version": "0.5.1",
       "version_date": "2026-12-07",
-      "next_version": "",
+      "next_version": "0.6.0",
       "slices_delivered": 3,
       "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -1139,7 +1139,7 @@
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-07",
-      "next_version": "0.3.0",
+      "next_version": "0.3.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1201,7 +1201,7 @@
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-09",
-      "next_version": "",
+      "next_version": "0.2.1",
       "slices_delivered": 1,
       "note": "First slice: balances and statements. Switched off until the link to the bank is ready for testing.",
       "features": [
