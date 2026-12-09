@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-07",
-      "next_version": "",
+      "next_version": "0.7.0",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -227,7 +227,7 @@
       "last_stage": "production",
       "version": "0.4.0",
       "version_date": "2026-12-09",
-      "next_version": "",
+      "next_version": "0.4.1",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
