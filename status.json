@@ -1194,6 +1194,62 @@
       ]
     },
     {
+      "tag": "BANKMCT",
+      "group": "product",
+      "description": "Connection to the company's bank: balances and statements in the ERP, payments later.",
+      "stage": "merged",
+      "last_stage": "production",
+      "version": "0.1.0",
+      "version_date": "2026-12-09",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "First slice: balances and statements. Switched off until the link to the bank is ready for testing.",
+      "features": [
+        {
+          "text": "Balances and statements read into the ERP's bank transactions",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Statement lines already in the ERP are never read in twice",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Nightly read, and reads during the day within a monthly allowance",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Log of every request, with a warning before the allowance runs out",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Settings, workspace and health checks, off until switched on",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Supplier payments sent from the ERP after a second person approves",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Payroll payments sent from the ERP after a second person approves",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        }
+      ]
+    },
+    {
       "tag": "PULSE",
       "group": "tool",
       "description": "Health checks: each app reports whether its own work is running.",
@@ -1296,6 +1352,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-09",
+      "tag": "BANKMCT",
+      "text": "Added to this page"
+    },
     {
       "date": "2026-12-09",
       "tag": "OMAN",
@@ -1590,11 +1651,6 @@
       "date": "2026-12-05",
       "tag": "INTAKE",
       "text": "Version 0.13.1 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "RAPID",
-      "text": "Version 0.5.3 is in production"
     }
   ]
 }
