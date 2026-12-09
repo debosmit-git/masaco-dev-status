@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.0",
-      "version_date": "2026-12-07",
-      "next_version": "0.7.0",
+      "version": "0.7.0",
+      "version_date": "2026-12-09",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -225,9 +225,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "version_date": "2026-12-09",
-      "next_version": "0.4.1",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -928,6 +928,16 @@
   "activity": [
     {
       "date": "2026-12-09",
+      "tag": "OMAN",
+      "text": "Version 0.7.0 is in production"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "HAUL",
+      "text": "Version 0.4.1 is in production"
+    },
+    {
+      "date": "2026-12-09",
       "tag": "HAUL",
       "text": "Version 0.4.0 is in production"
     },
@@ -1215,16 +1225,6 @@
       "date": "2026-12-02",
       "tag": "ALIAS",
       "text": "Matching takes the first choice that has enough stock: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Item search shows the stock of each choice on selling forms: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Item search and matching find an item by its Arabic name: now in production"
     }
   ]
 }
