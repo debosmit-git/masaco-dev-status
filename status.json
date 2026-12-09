@@ -146,13 +146,13 @@
         {
           "text": "Holiday list with two weekly days off",
           "since": "0.7.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Tax invoices emailed to every customer with an email address",
           "since": "0.7.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -642,13 +642,13 @@
         {
           "text": "Picture of several cheques becomes one entry per cheque",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Supplier bill not addressed to the company is flagged for review",
           "since": "0.18.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1182,13 +1182,13 @@
         {
           "text": "Register of cheques the company issues",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Cheques Given report of what falls due today, soon and later",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1197,7 +1197,7 @@
       "tag": "BANKMCT",
       "group": "product",
       "description": "Connection to the company's bank: balances and statements in the ERP, payments later.",
-      "stage": "merged",
+      "stage": "staging",
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-09",
@@ -1208,31 +1208,31 @@
         {
           "text": "Balances and statements read into the ERP's bank transactions",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Statement lines already in the ERP are never read in twice",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Nightly read, and reads during the day within a monthly allowance",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Log of every request, with a warning before the allowance runs out",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Settings, workspace and health checks, off until switched on",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1352,6 +1352,46 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-09",
+      "tag": "OMAN",
+      "text": "Holiday list with two weekly days off: now on the test system"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "OMAN",
+      "text": "Tax invoices emailed to every customer with an email address: now on the test system"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "INTAKE",
+      "text": "Picture of several cheques becomes one entry per cheque: now on the test system"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "INTAKE",
+      "text": "Supplier bill not addressed to the company is flagged for review: now on the test system"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "CHEQUE",
+      "text": "Register of cheques the company issues: now on the test system"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "CHEQUE",
+      "text": "Cheques Given report of what falls due today, soon and later: now on the test system"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "BANKMCT",
+      "text": "Now on the test system, version 0.1.0"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "BANKMCT",
+      "text": "5 features now on the test system"
+    },
     {
       "date": "2026-12-09",
       "tag": "BANKMCT",
@@ -1611,46 +1651,6 @@
       "date": "2026-12-05",
       "tag": "RELAY",
       "text": "Version 0.1.7 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "TANDEM",
-      "text": "Version 0.7.4 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "ALIAS",
-      "text": "Version 0.9.1 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "INTAKE",
-      "text": "Version 0.13.3 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "RAPID",
-      "text": "Version 0.5.4 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "FRESH",
-      "text": "Version 0.6.1 is on the test system"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "SEED",
-      "text": "Version 0.0.5 is on the test system"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "OMAN",
-      "text": "Version 0.5.3 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "INTAKE",
-      "text": "Version 0.13.1 is in production"
     }
   ]
 }
