@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "checked": "2026-12-09",
   "stages": [
     {
@@ -435,9 +435,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.14.2",
-      "version_date": "2026-12-07",
-      "next_version": "0.15.2",
+      "version": "0.15.2",
+      "version_date": "2026-12-08",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -601,9 +601,9 @@
       "description": "Chat assistant for work groups: answers questions from the ERP and passes documents to INTAKE.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.1.7",
-      "version_date": "2026-12-05",
-      "next_version": "0.2.1",
+      "version": "0.2.1",
+      "version_date": "2026-12-08",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
@@ -927,6 +927,16 @@
   ],
   "activity": [
     {
+      "date": "2026-12-09",
+      "tag": "INTAKE",
+      "text": "Version 0.15.2 is in production"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "RELAY",
+      "text": "Version 0.2.1 is in production"
+    },
+    {
       "date": "2026-12-07",
       "tag": "INTAKE",
       "text": "Version 0.14.2 is in production"
@@ -1215,16 +1225,6 @@
       "date": "2026-12-02",
       "tag": "FLASH",
       "text": "Version 0.3.0 is in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "INTAKE",
-      "text": "Version 0.12.1 is in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "INTAKE",
-      "text": "Customer order lines take the first choice that is in stock: now in production"
     }
   ]
 }
