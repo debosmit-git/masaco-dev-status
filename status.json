@@ -114,10 +114,46 @@
           "lane": "shipped"
         },
         {
-          "text": "Wage payment file for the bank",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
+          "text": "Customer IDs and activity codes that electronic invoices need",
+          "since": "0.5.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Readiness report of what each record still lacks for electronic invoices",
+          "since": "0.5.2",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Electronic invoice file for a tax invoice or credit note, checked first",
+          "since": "0.5.3",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Adjustment boxes of the VAT return filled from journal entries",
+          "since": "0.6.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Wage protection file for payroll, with every row checked first",
+          "since": "0.7.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Holiday list with two weekly days off",
+          "since": "0.7.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Tax invoices emailed to every customer with an email address",
+          "since": "0.7.1",
+          "state": "merged",
+          "lane": "now"
         },
         {
           "text": "Payroll rules for leave, overtime and working hours",
@@ -129,7 +165,7 @@
           "text": "Electronic invoicing once the rules are published",
           "since": "",
           "state": "planned",
-          "lane": "later"
+          "lane": "next"
         }
       ]
     },
@@ -216,6 +252,24 @@
           "since": "0.6.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Losses report shows goods turned away on receipt",
+          "since": "0.6.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Customer's reason recorded on every free replacement",
+          "since": "0.7.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Option to tie each customer to one company, with a report of exceptions",
+          "since": "0.8.0",
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -233,42 +287,72 @@
       "features": [
         {
           "text": "Truck and trailer details with search by plate or chassis number",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fridge units tracked apart from the truck, with their own service history",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Reminders before vehicle, driver and company papers fall due",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Fuel and trip expenses entered per vehicle with a photo of the receipt",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Workshop job cards with parts, mechanic hours and planned services",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Workshop view for workshop staff, without prices or accounts",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Cost per vehicle report built from purchase bills, claims and stock issues",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Workshop tools registered as assets, with service plans and condition",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Whole-fleet costs shared among vehicles in the cost report",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Fuel card statements imported per period and matched to vehicles",
           "since": "",
           "state": "planned",
           "lane": "next"
         },
         {
-          "text": "Reminders before vehicle, driver and company papers fall due",
+          "text": "Depreciation in the cost per vehicle report",
           "since": "",
           "state": "planned",
-          "lane": "later"
+          "lane": "next"
         },
         {
-          "text": "Fuel and trip expenses entered per vehicle with a photo of the receipt",
-          "since": "",
-          "state": "planned",
-          "lane": "later"
-        },
-        {
-          "text": "Workshop job cards with parts, mechanic hours and planned services",
-          "since": "",
-          "state": "planned",
-          "lane": "later"
-        },
-        {
-          "text": "Workshop view for workshop staff, without prices or accounts",
-          "since": "",
-          "state": "planned",
-          "lane": "later"
-        },
-        {
-          "text": "Cost per vehicle report built from purchase bills, claims and stock issues",
+          "text": "Fuel and trip receipts sent by drivers in chat, made into drafts",
           "since": "",
           "state": "planned",
           "lane": "later"
@@ -362,6 +446,12 @@
         {
           "text": "Arabic names of the item, customer and company on the two prints",
           "since": "0.8.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Matching says why each earlier choice in a list was passed over",
+          "since": "0.9.0",
           "state": "production",
           "lane": "shipped"
         },
@@ -514,6 +604,54 @@
           "lane": "shipped"
         },
         {
+          "text": "Order typed in the body of an email becomes a document",
+          "since": "0.12.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Delivery site read from a customer order and matched to its addresses",
+          "since": "0.13.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Each line says when stock decided which item it got",
+          "since": "0.13.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Documents filed under the company a supplier or customer belongs to",
+          "since": "0.14.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Customer cheque or payment voucher read, checked and recorded for review",
+          "since": "0.15.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Spreadsheets handed in like any other document, with no formulas run",
+          "since": "0.16.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Picture of several cheques becomes one entry per cheque",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Supplier bill not addressed to the company is flagged for review",
+          "since": "0.18.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
           "text": "Spreadsheet import where the AI model only maps the columns",
           "since": "",
           "state": "planned",
@@ -572,6 +710,12 @@
         {
           "text": "Note for visitors in the organisation's own words",
           "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Supplier's documents filed under the supplier's own company",
+          "since": "0.5.0",
           "state": "production",
           "lane": "shipped"
         },
@@ -654,6 +798,36 @@
           "since": "0.1.3",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Warning when nobody would be told about a problem",
+          "since": "0.1.6",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Partner groups with customers or suppliers, replies sent privately to staff",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Documents from a partner group proposed for that partner and branch",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Tick on a document taken in from a partner group",
+          "since": "0.2.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Spreadsheets accepted into the intake queue",
+          "since": "0.2.2",
+          "state": "staging",
+          "lane": "now"
         },
         {
           "text": "Connecting service running for the live system",
@@ -742,6 +916,42 @@
           "lane": "shipped"
         },
         {
+          "text": "Cursor goes to the field a refused save is about",
+          "since": "0.5.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Item name shown beside the code while the line is edited",
+          "since": "0.5.5",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Enter stops at required fields that are still empty",
+          "since": "0.6.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Keys leave the items table for the fields after it",
+          "since": "0.6.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Profile option to stop at every field the form lets you fill",
+          "since": "0.6.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "List of the customer's branches opens after the customer is chosen",
+          "since": "0.7.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
           "text": "Profile chooses which columns the items table shows",
           "since": "",
           "state": "planned",
@@ -798,34 +1008,188 @@
           "lane": "shipped"
         },
         {
-          "text": "Claims on the supplier shown in the Arrival Rejections report",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
+          "text": "Goods returned to the supplier shown in the Arrival Rejections report",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
         },
         {
-          "text": "Daily email and a count of stock past its shelf life",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
+          "text": "Count of stock past its shelf life on the workspace",
+          "since": "0.2.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Reason recorded when a customer returns goods",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Reason recorded for deductions customers make from payments",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Customer Rejections report of returns, free replacements and deductions",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Ripening rooms and loads with checks before release",
+          "since": "0.4.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Ripening Board and Ripening Yield reports",
+          "since": "0.4.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Morning email of stock by age to chosen people",
+          "since": "0.5.0",
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Number of packages beside the weighed weight on sales and purchase lines",
           "since": "",
           "state": "planned",
-          "lane": "later"
+          "lane": "next"
         },
         {
           "text": "Returnable crates and pallets tracked per customer and supplier",
           "since": "",
           "state": "planned",
-          "lane": "later"
+          "lane": "next"
         },
         {
           "text": "Price sheet for setting the day's prices for a product group",
           "since": "",
           "state": "planned",
           "lane": "later"
+        }
+      ]
+    },
+    {
+      "tag": "LOCATE",
+      "group": "product",
+      "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
+      "stage": "production",
+      "last_stage": "production",
+      "version": "0.1.0",
+      "version_date": "2026-12-07",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "",
+      "features": [
+        {
+          "text": "Branches of a customer kept as its delivery addresses",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Code and manager for each branch",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Branch required on quotations, orders, deliveries and invoices when there are several",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Sales by Location report per customer and branch",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Outstanding by Location report of unpaid invoices per branch",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Location Directory of each branch, its manager and its people",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Settings, workspace and a tile on the Apps page",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        }
+      ]
+    },
+    {
+      "tag": "CHEQUE",
+      "group": "product",
+      "description": "Cheques received and issued, tracked until paid, beside the accounts",
+      "stage": "production",
+      "last_stage": "production",
+      "version": "0.1.0",
+      "version_date": "2026-12-07",
+      "next_version": "0.3.0",
+      "slices_delivered": 1,
+      "note": "",
+      "features": [
+        {
+          "text": "One record for each cheque received from a customer",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Cheque states moved only by buttons, with the date of each move",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Deposit allowed only from the cheque date, overdue cheques flagged",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Draft payment made only once a cheque has been paid",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Cheques in Hand report, workspace counts and a morning reminder",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Cheques filled in from an uploaded picture by the intake app",
+          "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Register of cheques the company issues",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Cheques Given report of what falls due today, soon and later",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -868,6 +1232,12 @@
         {
           "text": "Site Health screen and settings for managers",
           "since": "0.1.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Site Health screen laid out clearly, also on a phone",
+          "since": "0.1.1",
           "state": "production",
           "lane": "shipped"
         }
@@ -926,6 +1296,81 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-09",
+      "tag": "OMAN",
+      "text": "7 features added to the list"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "TANDEM",
+      "text": "New: Losses report shows goods turned away on receipt (in production)"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "TANDEM",
+      "text": "New: Customer's reason recorded on every free replacement (in production)"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "TANDEM",
+      "text": "New: Option to tie each customer to one company, with a report of exceptions (in production)"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "HAUL",
+      "text": "5 features added to the list"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "HAUL",
+      "text": "7 features now in production"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "ALIAS",
+      "text": "New: Matching says why each earlier choice in a list was passed over (in production)"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "INTAKE",
+      "text": "8 features added to the list"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "PARTNERS",
+      "text": "New: Supplier's documents filed under the supplier's own company (in production)"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "RELAY",
+      "text": "5 features added to the list"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "RAPID",
+      "text": "6 features added to the list"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "FRESH",
+      "text": "8 features added to the list"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "LOCATE",
+      "text": "Added to this page"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "CHEQUE",
+      "text": "Added to this page"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "PULSE",
+      "text": "New: Site Health screen laid out clearly, also on a phone (in production)"
+    },
     {
       "date": "2026-12-09",
       "tag": "OMAN",
@@ -1150,81 +1595,6 @@
       "date": "2026-12-05",
       "tag": "RAPID",
       "text": "Version 0.5.3 is in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "FRESH",
-      "text": "Version 0.6.0 is on the test system"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "OMAN",
-      "text": "Version 0.4.3 is in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "TANDEM",
-      "text": "Version 0.7.3 is in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "TANDEM",
-      "text": "Losses by Product report with reasons for goods that spoil: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Now in production, version 0.8.0"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Other names and codes for an item, for everyone or one partner: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Item search on every form finds items by their other names: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Import of names from a file, with a check-only run: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Export of names to a file that can be imported again: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Partner's own item name chosen for use on documents: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Report of item names for one customer or supplier: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Purchase order and delivery note prints with the partner's item names: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Item search puts the names of the form's customer or supplier first: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "One name for several items, in an order of preference: now in production"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "ALIAS",
-      "text": "Matching takes the first choice that has enough stock: now in production"
     }
   ]
 }
