@@ -39,7 +39,7 @@
       "version_date": "2026-12-10",
       "next_version": "",
       "slices_delivered": 3,
-      "note": "Three slices are built. Setup is being tried on the test system.",
+      "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
         {
           "text": "Site and company setup for Oman that never overwrites a value a person chose",
@@ -152,6 +152,18 @@
         {
           "text": "Tax invoices emailed to every customer with an email address",
           "since": "0.7.1",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Payroll setup per company, with the components it needs proposed",
+          "since": "0.8.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Chosen documents submitted only by someone other than their preparer",
+          "since": "0.8.0",
           "state": "production",
           "lane": "shipped"
         },
@@ -652,6 +664,12 @@
           "lane": "shipped"
         },
         {
+          "text": "Supplier price list read into a price proposal, applied only once approved",
+          "since": "0.19.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
           "text": "Spreadsheet import where the AI model only maps the columns",
           "since": "",
           "state": "planned",
@@ -675,7 +693,7 @@
       "version_date": "2026-12-10",
       "next_version": "",
       "slices_delivered": 3,
-      "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned.",
+      "note": "Suppliers and buyers sign in, hand in documents and see where they stand; buyers can also place orders. A home page, notices and a list of required documents are planned.",
       "features": [
         {
           "text": "Portal settings with an on and off switch and daily limits",
@@ -716,6 +734,24 @@
         {
           "text": "Supplier's documents filed under the supplier's own company",
           "since": "0.5.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Buyers sign in and hand in documents, as suppliers do",
+          "since": "0.6.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Buyers place an order for a delivery site from items they bought before",
+          "since": "0.6.0",
+          "state": "production",
+          "lane": "shipped"
+        },
+        {
+          "text": "Supplier asks to change payment details, applied only after approval",
+          "since": "0.6.0",
           "state": "production",
           "lane": "shipped"
         },
@@ -1203,7 +1239,7 @@
       "version_date": "2026-12-10",
       "next_version": "",
       "slices_delivered": 1,
-      "note": "First slice: balances and statements. Switched off until the link to the bank is ready for testing.",
+      "note": "Balances and statements, supplier payments, bills and standing orders are built. Switched off until the link to the bank is ready for testing.",
       "features": [
         {
           "text": "Balances and statements read into the ERP's bank transactions",
@@ -1237,9 +1273,21 @@
         },
         {
           "text": "Supplier payments sent from the ERP after a second person approves",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
+          "since": "0.2.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Bills, tax payments and card payments sent the same way",
+          "since": "0.3.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "Standing orders and direct debits prepared and approved in the ERP",
+          "since": "0.4.0",
+          "state": "building",
+          "lane": "now"
         },
         {
           "text": "Payroll payments sent from the ERP after a second person approves",
@@ -1352,6 +1400,51 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "OMAN",
+      "text": "New: Payroll setup per company, with the components it needs proposed (in production)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "OMAN",
+      "text": "New: Chosen documents submitted only by someone other than their preparer (in production)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "INTAKE",
+      "text": "New: Supplier price list read into a price proposal, applied only once approved (in production)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "PARTNERS",
+      "text": "New: Buyers sign in and hand in documents, as suppliers do (in production)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "PARTNERS",
+      "text": "New: Buyers place an order for a delivery site from items they bought before (in production)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "PARTNERS",
+      "text": "New: Supplier asks to change payment details, applied only after approval (in production)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "New: Bills, tax payments and card payments sent the same way (being built)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "New: Standing orders and direct debits prepared and approved in the ERP (being built)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Supplier payments sent from the ERP after a second person approves: now on the test system"
+    },
     {
       "date": "2026-12-10",
       "tag": "OMAN",
@@ -1606,51 +1699,6 @@
       "date": "2026-12-07",
       "tag": "RAPID",
       "text": "Version 0.7.1 is in production"
-    },
-    {
-      "date": "2026-12-07",
-      "tag": "SEED",
-      "text": "Version 0.0.6 is on the test system"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "INTAKE",
-      "text": "Version 0.14.1 is in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "RAPID",
-      "text": "Version 0.7.0 is in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "RAPID",
-      "text": "Version 0.6.0 is in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "HAUL",
-      "text": "Now in production, version 0.2.0"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "PARTNERS",
-      "text": "Now in production, version 0.5.0"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "PARTNERS",
-      "text": "Portal settings with an on and off switch and daily limits: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "PARTNERS",
-      "text": "Page where a signed-in supplier hands in a PDF or picture: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "PARTNERS",
-      "text": "List of what a supplier handed in, each with its state: now in production"
     }
   ]
 }
