@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.9.0",
       "version_date": "2026-12-10",
-      "next_version": "0.10.0",
+      "next_version": "0.13.0",
       "slices_delivered": 3,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -189,7 +189,7 @@
       "last_stage": "production",
       "version": "0.8.4",
       "version_date": "2026-12-10",
-      "next_version": "0.10.0",
+      "next_version": "0.11.0",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -539,7 +539,7 @@
       "last_stage": "production",
       "version": "0.22.0",
       "version_date": "2026-12-10",
-      "next_version": "0.23.0",
+      "next_version": "0.23.1",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -691,7 +691,7 @@
       "last_stage": "production",
       "version": "0.7.1",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.8.0",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand; buyers can also place orders. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -783,7 +783,7 @@
       "last_stage": "production",
       "version": "0.2.3",
       "version_date": "2026-12-09",
-      "next_version": "",
+      "next_version": "0.2.4",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
@@ -1175,7 +1175,7 @@
       "last_stage": "production",
       "version": "0.5.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.6.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1237,7 +1237,7 @@
       "last_stage": "production",
       "version": "0.13.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.22.0",
       "slices_delivered": 18,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, bank fee reconciliation and cash management views are built, for both companies. Cheque matching and early-payment discounts moved to the cheque and Oman apps. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1352,31 +1352,31 @@
         {
           "text": "A failed standing-order payment reported the same day, to pay it another way",
           "since": "0.15.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "Daily cash position across accounts and companies",
           "since": "0.16.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "What paying all charges on overseas payments costs against sharing them, per supplier",
           "since": "0.17.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "Calls to the bank each month, against the cheaper subscription levels",
           "since": "0.18.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "What collecting by card, cash, cheque and payment request costs each month",
           "since": "0.19.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
@@ -1496,6 +1496,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "5 features now built"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1790,11 +1795,6 @@
       "date": "2026-12-10",
       "tag": "INTAKE",
       "text": "Picture of several cheques becomes one entry per cheque: now in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "INTAKE",
-      "text": "Supplier bill not addressed to the company is flagged for review: now in production"
     }
   ]
 }
