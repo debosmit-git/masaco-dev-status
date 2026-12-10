@@ -1235,9 +1235,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, payments later.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.2.1",
+      "version": "0.4.0",
       "version_date": "2026-12-10",
-      "next_version": "0.4.0",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Balances and statements, supplier payments, bills and standing orders are built. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1280,13 +1280,13 @@
         {
           "text": "Bills, tax payments and card payments sent the same way",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Standing orders and direct debits prepared and approved in the ERP",
           "since": "0.4.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1400,6 +1400,21 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Version 0.4.0 is on the test system"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Bills, tax payments and card payments sent the same way: now on the test system"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Standing orders and direct debits prepared and approved in the ERP: now on the test system"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1684,21 +1699,6 @@
       "date": "2026-12-07",
       "tag": "INTAKE",
       "text": "Version 0.14.2 is in production"
-    },
-    {
-      "date": "2026-12-07",
-      "tag": "OMAN",
-      "text": "Version 0.6.0 is in production"
-    },
-    {
-      "date": "2026-12-07",
-      "tag": "TANDEM",
-      "text": "Version 0.8.2 is in production"
-    },
-    {
-      "date": "2026-12-07",
-      "tag": "HAUL",
-      "text": "Version 0.3.1 is in production"
     }
   ]
 }
