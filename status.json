@@ -1235,9 +1235,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.6.1",
+      "version": "0.8.0",
       "version_date": "2026-12-10",
-      "next_version": "0.8.0",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, cheque matching and bank fee reconciliation are built, for both companies. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1316,19 +1316,19 @@
         {
           "text": "Payments to suppliers abroad sent from the ERP, through the same approvals",
           "since": "0.7.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Exchange rate of each overseas payment recorded and compared with a market reference",
           "since": "0.7.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Bank fees reconciled against the agreed fee schedule",
           "since": "0.8.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1484,6 +1484,26 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Version 0.8.0 is on the test system"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Payments to suppliers abroad sent from the ERP, through the same approvals: now on the test system"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Exchange rate of each overseas payment recorded and compared with a market reference: now on the test system"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Bank fees reconciled against the agreed fee schedule: now on the test system"
+    },
     {
       "date": "2026-12-10",
       "tag": "OMAN",
@@ -1763,26 +1783,6 @@
       "date": "2026-12-09",
       "tag": "CHEQUE",
       "text": "Cheques Given report of what falls due today, soon and later: now on the test system"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "BANKMCT",
-      "text": "Now on the test system, version 0.1.0"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "BANKMCT",
-      "text": "5 features now on the test system"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "BANKMCT",
-      "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "OMAN",
-      "text": "7 features added to the list"
     }
   ]
 }
