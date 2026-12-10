@@ -187,8 +187,8 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.2",
-      "version_date": "2026-12-07",
+      "version": "0.8.4",
+      "version_date": "2026-12-10",
       "next_version": "0.10.0",
       "slices_delivered": 3,
       "note": "Three slices are built.",
@@ -291,7 +291,7 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "version_date": "2026-12-10",
       "next_version": "0.8.0",
       "slices_delivered": 0,
@@ -537,7 +537,7 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.20.0",
+      "version": "0.22.0",
       "version_date": "2026-12-10",
       "next_version": "0.23.0",
       "slices_delivered": 8,
@@ -689,9 +689,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "version_date": "2026-12-10",
-      "next_version": "0.7.1",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand; buyers can also place orders. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -879,9 +879,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "version_date": "2026-12-10",
-      "next_version": "0.9.0",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -1001,9 +1001,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.2",
-      "version_date": "2026-12-05",
-      "next_version": "0.8.0",
+      "version": "0.8.0",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice. On the test system only; not in daily use yet.",
       "features": [
@@ -1117,9 +1117,9 @@
       "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.1.0",
-      "version_date": "2026-12-07",
-      "next_version": "0.2.0",
+      "version": "0.2.0",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1486,6 +1486,41 @@
   "activity": [
     {
       "date": "2026-12-10",
+      "tag": "TANDEM",
+      "text": "Version 0.8.4 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "HAUL",
+      "text": "Version 0.7.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "INTAKE",
+      "text": "Version 0.22.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "PARTNERS",
+      "text": "Version 0.7.1 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "RAPID",
+      "text": "Version 0.9.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "FRESH",
+      "text": "Version 0.8.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "LOCATE",
+      "text": "Version 0.2.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
       "tag": "BANKMCT",
       "text": "Version 0.8.0 is on the test system"
     },
@@ -1748,41 +1783,6 @@
       "date": "2026-12-10",
       "tag": "CHEQUE",
       "text": "Cheques Given report of what falls due today, soon and later: now in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Version 0.2.1 is on the test system"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "OMAN",
-      "text": "Holiday list with two weekly days off: now on the test system"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "OMAN",
-      "text": "Tax invoices emailed to every customer with an email address: now on the test system"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "INTAKE",
-      "text": "Picture of several cheques becomes one entry per cheque: now on the test system"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "INTAKE",
-      "text": "Supplier bill not addressed to the company is flagged for review: now on the test system"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "CHEQUE",
-      "text": "Register of cheques the company issues: now on the test system"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "CHEQUE",
-      "text": "Cheques Given report of what falls due today, soon and later: now on the test system"
     }
   ]
 }
