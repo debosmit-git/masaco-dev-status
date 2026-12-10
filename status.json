@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "version_date": "2026-12-10",
-      "next_version": "0.9.0",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -291,8 +291,8 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.5.0",
-      "version_date": "2026-12-09",
+      "version": "0.6.0",
+      "version_date": "2026-12-10",
       "next_version": "0.7.0",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
@@ -377,9 +377,9 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.9.1",
-      "version_date": "2026-12-05",
-      "next_version": "0.10.0",
+      "version": "0.10.0",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Eight slices are built. An item is found by any of its names, its Arabic name included; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet.",
       "features": [
@@ -537,7 +537,7 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.19.0",
+      "version": "0.20.0",
       "version_date": "2026-12-10",
       "next_version": "0.22.0",
       "slices_delivered": 8,
@@ -689,7 +689,7 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "version_date": "2026-12-10",
       "next_version": "0.7.1",
       "slices_delivered": 3,
@@ -879,8 +879,8 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.7.1",
-      "version_date": "2026-12-07",
+      "version": "0.8.0",
+      "version_date": "2026-12-10",
       "next_version": "0.9.0",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
@@ -1173,9 +1173,9 @@
       "description": "Cheques received and issued, tracked until paid, beside the accounts",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.3.1",
+      "version": "0.5.0",
       "version_date": "2026-12-10",
-      "next_version": "0.5.0",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1486,6 +1486,41 @@
   "activity": [
     {
       "date": "2026-12-10",
+      "tag": "OMAN",
+      "text": "Version 0.9.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "HAUL",
+      "text": "Version 0.6.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "ALIAS",
+      "text": "Version 0.10.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "INTAKE",
+      "text": "Version 0.20.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "PARTNERS",
+      "text": "Version 0.7.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "RAPID",
+      "text": "Version 0.8.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "CHEQUE",
+      "text": "Version 0.5.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
       "tag": "BANKMCT",
       "text": "Payments to suppliers abroad sent from the ERP, through the same approvals: now built"
     },
@@ -1748,41 +1783,6 @@
       "date": "2026-12-09",
       "tag": "OMAN",
       "text": "7 features added to the list"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "TANDEM",
-      "text": "New: Losses report shows goods turned away on receipt (in production)"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "TANDEM",
-      "text": "New: Customer's reason recorded on every free replacement (in production)"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "TANDEM",
-      "text": "New: Option to tie each customer to one company, with a report of exceptions (in production)"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "HAUL",
-      "text": "5 features added to the list"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "HAUL",
-      "text": "7 features now in production"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "ALIAS",
-      "text": "New: Matching says why each earlier choice in a list was passed over (in production)"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "INTAKE",
-      "text": "8 features added to the list"
     }
   ]
 }
