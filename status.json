@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.7.0",
-      "version_date": "2026-12-09",
-      "next_version": "0.8.0",
+      "version": "0.8.0",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Three slices are built. Setup is being tried on the test system.",
       "features": [
@@ -146,14 +146,14 @@
         {
           "text": "Holiday list with two weekly days off",
           "since": "0.7.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Tax invoices emailed to every customer with an email address",
           "since": "0.7.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Payroll rules for leave, overtime and working hours",
@@ -279,9 +279,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "version_date": "2026-12-09",
-      "next_version": "0.5.0",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -525,9 +525,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.15.3",
-      "version_date": "2026-12-09",
-      "next_version": "0.19.0",
+      "version": "0.19.0",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -636,20 +636,20 @@
         {
           "text": "Spreadsheets handed in like any other document, with no formulas run",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Picture of several cheques becomes one entry per cheque",
           "since": "0.17.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Supplier bill not addressed to the company is flagged for review",
           "since": "0.18.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Spreadsheet import where the AI model only maps the columns",
@@ -671,9 +671,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.5.1",
-      "version_date": "2026-12-07",
-      "next_version": "0.6.0",
+      "version": "0.6.0",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "A supplier can sign in, hand in a document and see where it stands. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -745,9 +745,9 @@
       "description": "Chat assistant for work groups: answers questions from the ERP and passes documents to INTAKE.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.2.1",
-      "version_date": "2026-12-08",
-      "next_version": "0.2.3",
+      "version": "0.2.3",
+      "version_date": "2026-12-09",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
@@ -826,8 +826,8 @@
         {
           "text": "Spreadsheets accepted into the intake queue",
           "since": "0.2.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Connecting service running for the live system",
@@ -1137,9 +1137,9 @@
       "description": "Cheques received and issued, tracked until paid, beside the accounts",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.1.0",
-      "version_date": "2026-12-07",
-      "next_version": "0.3.1",
+      "version": "0.3.1",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1182,14 +1182,14 @@
         {
           "text": "Register of cheques the company issues",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheques Given report of what falls due today, soon and later",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1352,6 +1352,76 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "OMAN",
+      "text": "Version 0.8.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "OMAN",
+      "text": "Holiday list with two weekly days off: now in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "OMAN",
+      "text": "Tax invoices emailed to every customer with an email address: now in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "HAUL",
+      "text": "Version 0.5.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "INTAKE",
+      "text": "Version 0.19.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "INTAKE",
+      "text": "Spreadsheets handed in like any other document, with no formulas run: now in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "INTAKE",
+      "text": "Picture of several cheques becomes one entry per cheque: now in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "INTAKE",
+      "text": "Supplier bill not addressed to the company is flagged for review: now in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "PARTNERS",
+      "text": "Version 0.6.0 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "RELAY",
+      "text": "Version 0.2.3 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "RELAY",
+      "text": "Spreadsheets accepted into the intake queue: now in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "CHEQUE",
+      "text": "Version 0.3.1 is in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "CHEQUE",
+      "text": "Register of cheques the company issues: now in production"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "CHEQUE",
+      "text": "Cheques Given report of what falls due today, soon and later: now in production"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1581,76 +1651,6 @@
       "date": "2026-12-06",
       "tag": "PARTNERS",
       "text": "List of what a supplier handed in, each with its state: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "PARTNERS",
-      "text": "Daily limits per portal user and per supplier: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "PARTNERS",
-      "text": "Welcome text and sign-in button for visitors who are not signed in: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "PARTNERS",
-      "text": "Note for visitors in the organisation's own words: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "FRESH",
-      "text": "Now in production, version 0.6.2"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "FRESH",
-      "text": "Shelf life in days on products and product groups: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "FRESH",
-      "text": "Stock by Age report showing stock past or close to its shelf life: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "FRESH",
-      "text": "Reason required when part of a delivery is rejected on arrival: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "FRESH",
-      "text": "Temperature on arrival recorded on receipt lines: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "FRESH",
-      "text": "Arrival Rejections report by supplier, product and month: now in production"
-    },
-    {
-      "date": "2026-12-06",
-      "tag": "FRESH",
-      "text": "Settings screen, workspace and a health check: now in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "PARTNERS",
-      "text": "Version 0.5.0 is on the test system"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "FRESH",
-      "text": "Version 0.6.2 is on the test system"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "TANDEM",
-      "text": "Version 0.8.1 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "INTAKE",
-      "text": "Version 0.14.0 is in production"
     }
   ]
 }
