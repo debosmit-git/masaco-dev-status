@@ -379,7 +379,7 @@
       "last_stage": "production",
       "version": "0.9.1",
       "version_date": "2026-12-05",
-      "next_version": "",
+      "next_version": "0.10.0",
       "slices_delivered": 8,
       "note": "Eight slices are built. An item is found by any of its names, its Arabic name included; the list of names is imported and exported; each customer and supplier has their own names, which can print on their documents and come first in the search. One name can offer several items in an order, and the first that is in stock is taken. Tried on the test system with test names. Not in daily use yet.",
       "features": [
@@ -691,7 +691,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-10",
-      "next_version": "0.6.1",
+      "next_version": "0.6.2",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand; buyers can also place orders. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -1237,7 +1237,7 @@
       "last_stage": "production",
       "version": "0.4.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.5.1",
       "slices_delivered": 5,
       "note": "Balances and statements, supplier payments, bills, standing orders and payment requests to customers are built, for both companies. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1292,13 +1292,13 @@
         {
           "text": "Payment requests to customers, with a draft receipt when the customer pays",
           "since": "0.5.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "Both companies on the bank link, each with its own accounts and approvals",
           "since": "0.5.1",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
@@ -1373,7 +1373,7 @@
       "last_stage": "staging",
       "version": "0.0.6",
       "version_date": "2026-12-07",
-      "next_version": "",
+      "next_version": "0.0.7",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -1418,6 +1418,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Payment requests to customers, with a draft receipt when the customer pays: now built"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Both companies on the bank link, each with its own accounts and approvals: now built"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1707,16 +1717,6 @@
       "date": "2026-12-09",
       "tag": "HAUL",
       "text": "Version 0.4.1 is in production"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "HAUL",
-      "text": "Version 0.4.0 is in production"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "INTAKE",
-      "text": "Version 0.15.3 is in production"
     }
   ]
 }
