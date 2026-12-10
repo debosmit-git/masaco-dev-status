@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.9.0",
       "slices_delivered": 3,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -293,7 +293,7 @@
       "last_stage": "production",
       "version": "0.5.0",
       "version_date": "2026-12-09",
-      "next_version": "",
+      "next_version": "0.6.0",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -539,7 +539,7 @@
       "last_stage": "production",
       "version": "0.19.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.20.0",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -691,7 +691,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-10",
-      "next_version": "0.6.2",
+      "next_version": "0.7.0",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand; buyers can also place orders. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -881,7 +881,7 @@
       "last_stage": "production",
       "version": "0.7.1",
       "version_date": "2026-12-07",
-      "next_version": "",
+      "next_version": "0.8.0",
       "slices_delivered": 1,
       "note": "First slice: less waiting per line. Its timing on the test system is not measured yet.",
       "features": [
@@ -1175,7 +1175,7 @@
       "last_stage": "production",
       "version": "0.3.1",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.5.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1237,7 +1237,7 @@
       "last_stage": "production",
       "version": "0.4.0",
       "version_date": "2026-12-10",
-      "next_version": "0.5.1",
+      "next_version": "0.6.1",
       "slices_delivered": 6,
       "note": "Balances and statements, supplier payments, bills, standing orders, payment requests to customers and cheques matched from statements are built, for both companies. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1304,7 +1304,7 @@
         {
           "text": "Deposited cheques marked paid, and cheques given marked cleared, from the bank statement",
           "since": "0.6.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
@@ -1379,7 +1379,7 @@
       "last_stage": "staging",
       "version": "0.0.6",
       "version_date": "2026-12-07",
-      "next_version": "0.0.7",
+      "next_version": "0.0.9",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -1424,6 +1424,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Deposited cheques marked paid, and cheques given marked cleared, from the bank statement: now built"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1718,11 +1723,6 @@
       "date": "2026-12-09",
       "tag": "PULSE",
       "text": "New: Site Health screen laid out clearly, also on a phone (in production)"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "OMAN",
-      "text": "Version 0.7.0 is in production"
     }
   ]
 }
