@@ -1232,14 +1232,14 @@
     {
       "tag": "BANKMCT",
       "group": "product",
-      "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it after approval.",
+      "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
       "version": "0.4.0",
       "version_date": "2026-12-10",
       "next_version": "0.6.1",
-      "slices_delivered": 6,
-      "note": "Balances and statements, supplier payments, bills, standing orders, payment requests to customers and cheques matched from statements are built, for both companies. Switched off until the link to the bank is ready for testing.",
+      "slices_delivered": 8,
+      "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, cheque matching and bank fee reconciliation are built, for both companies. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
       "features": [
         {
           "text": "Balances and statements read into the ERP's bank transactions",
@@ -1308,6 +1308,30 @@
           "lane": "now"
         },
         {
+          "text": "An owner also approves payments above each company's set limit",
+          "since": "0.6.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Payments to suppliers abroad sent from the ERP, through the same approvals",
+          "since": "0.7.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "Exchange rate of each overseas payment recorded and compared with a market reference",
+          "since": "0.7.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "Bank fees reconciled against the agreed fee schedule",
+          "since": "0.8.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
           "text": "Payroll payments sent from the ERP after a second person approves",
           "since": "",
           "state": "planned",
@@ -1318,6 +1342,42 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "Overdraft use and interest shown beside cash held in other accounts",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Reminder before a payment waiting for approval at the bank expires",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Daily cash position across accounts and companies",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Supplier early-payment discounts shown against available cash",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Time from invoice to payment per customer, by way of paying",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
+        },
+        {
+          "text": "Incoming payments not yet matched, listed for follow-up",
+          "since": "",
+          "state": "planned",
+          "lane": "later"
         }
       ]
     },
@@ -1424,6 +1484,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "10 features added to the list"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1718,11 +1783,6 @@
       "date": "2026-12-09",
       "tag": "CHEQUE",
       "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "PULSE",
-      "text": "New: Site Health screen laid out clearly, also on a phone (in production)"
     }
   ]
 }
