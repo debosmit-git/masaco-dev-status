@@ -1232,14 +1232,14 @@
     {
       "tag": "BANKMCT",
       "group": "product",
-      "description": "Connection to the company's bank: balances and statements in the ERP, payments later.",
+      "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it after approval.",
       "stage": "staging",
       "last_stage": "production",
       "version": "0.4.0",
       "version_date": "2026-12-10",
       "next_version": "",
-      "slices_delivered": 1,
-      "note": "Balances and statements, supplier payments, bills and standing orders are built. Switched off until the link to the bank is ready for testing.",
+      "slices_delivered": 5,
+      "note": "Balances and statements, supplier payments, bills, standing orders and payment requests to customers are built, for both companies. Switched off until the link to the bank is ready for testing.",
       "features": [
         {
           "text": "Balances and statements read into the ERP's bank transactions",
@@ -1290,7 +1290,25 @@
           "lane": "now"
         },
         {
+          "text": "Payment requests to customers, with a draft receipt when the customer pays",
+          "since": "0.5.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "Both companies on the bank link, each with its own accounts and approvals",
+          "since": "0.5.1",
+          "state": "building",
+          "lane": "now"
+        },
+        {
           "text": "Payroll payments sent from the ERP after a second person approves",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Supplier payments sent as one file a day",
           "since": "",
           "state": "planned",
           "lane": "next"
@@ -1400,6 +1418,21 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "New: Payment requests to customers, with a draft receipt when the customer pays (being built)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "New: Both companies on the bank link, each with its own accounts and approvals (being built)"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Planned: Supplier payments sent as one file a day (planned)"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1684,21 +1717,6 @@
       "date": "2026-12-09",
       "tag": "INTAKE",
       "text": "Version 0.15.3 is in production"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "INTAKE",
-      "text": "Version 0.15.2 is in production"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "RELAY",
-      "text": "Version 0.2.1 is in production"
-    },
-    {
-      "date": "2026-12-07",
-      "tag": "INTAKE",
-      "text": "Version 0.14.2 is in production"
     }
   ]
 }
