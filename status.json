@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.9.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.10.0",
       "slices_delivered": 3,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -189,7 +189,7 @@
       "last_stage": "production",
       "version": "0.8.2",
       "version_date": "2026-12-07",
-      "next_version": "0.8.4",
+      "next_version": "0.10.0",
       "slices_delivered": 3,
       "note": "Three slices are built.",
       "features": [
@@ -293,7 +293,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-10",
-      "next_version": "0.7.0",
+      "next_version": "0.8.0",
       "slices_delivered": 0,
       "note": "The design of the first slice is confirmed. Nothing is built yet.",
       "features": [
@@ -539,7 +539,7 @@
       "last_stage": "production",
       "version": "0.20.0",
       "version_date": "2026-12-10",
-      "next_version": "0.22.0",
+      "next_version": "0.23.0",
       "slices_delivered": 8,
       "note": "Supplier invoices and goods notes, and customers' orders and enquiries, reviewed beside the document, with a daily limit. A document that arrives from outside always waits for a member of staff. Installed, and not in daily use yet.",
       "features": [
@@ -1237,7 +1237,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.13.0",
       "slices_delivered": 8,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, cheque matching and bank fee reconciliation are built, for both companies. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
       "features": [
