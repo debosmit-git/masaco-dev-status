@@ -1238,8 +1238,8 @@
       "version": "0.13.0",
       "version_date": "2026-12-10",
       "next_version": "",
-      "slices_delivered": 13,
-      "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, cheque matching, bank fee reconciliation and cash management views are built, for both companies. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
+      "slices_delivered": 18,
+      "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, bank fee reconciliation and cash management views are built, for both companies. Cheque matching and early-payment discounts moved to the cheque and Oman apps. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
       "features": [
         {
           "text": "Balances and statements read into the ERP's bank transactions",
@@ -1302,12 +1302,6 @@
           "lane": "now"
         },
         {
-          "text": "Deposited cheques marked paid, and cheques given marked cleared, from the bank statement",
-          "since": "0.6.0",
-          "state": "staging",
-          "lane": "now"
-        },
-        {
           "text": "An owner also approves payments above each company's set limit",
           "since": "0.6.1",
           "state": "staging",
@@ -1344,12 +1338,6 @@
           "lane": "now"
         },
         {
-          "text": "Supplier early-payment discounts shown against available cash",
-          "since": "0.11.0",
-          "state": "staging",
-          "lane": "now"
-        },
-        {
           "text": "Incoming payments not yet matched, listed for follow-up",
           "since": "0.12.0",
           "state": "staging",
@@ -1359,6 +1347,36 @@
           "text": "Accounts with no recent activity listed for review",
           "since": "0.13.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "A failed standing-order payment reported the same day, to pay it another way",
+          "since": "0.15.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "Daily cash position across accounts and companies",
+          "since": "0.16.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "What paying all charges on overseas payments costs against sharing them, per supplier",
+          "since": "0.17.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "Calls to the bank each month, against the cheaper subscription levels",
+          "since": "0.18.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "What collecting by card, cash, cheque and payment request costs each month",
+          "since": "0.19.0",
+          "state": "building",
           "lane": "now"
         },
         {
@@ -1372,18 +1390,6 @@
           "since": "",
           "state": "planned",
           "lane": "next"
-        },
-        {
-          "text": "Daily cash position across accounts and companies",
-          "since": "",
-          "state": "planned",
-          "lane": "later"
-        },
-        {
-          "text": "Time from invoice to payment per customer, by way of paying",
-          "since": "",
-          "state": "planned",
-          "lane": "later"
         }
       ]
     },
@@ -1490,6 +1496,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "4 features added to the list"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Daily cash position across accounts and companies: now being built"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1779,16 +1795,6 @@
       "date": "2026-12-10",
       "tag": "INTAKE",
       "text": "Supplier bill not addressed to the company is flagged for review: now in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "PARTNERS",
-      "text": "Version 0.6.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "RELAY",
-      "text": "Version 0.2.3 is in production"
     }
   ]
 }
