@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-09",
-  "checked": "2026-12-09",
+  "generated": "2026-12-10",
+  "checked": "2026-12-10",
   "stages": [
     {
       "key": "planned",
@@ -1199,9 +1199,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, payments later.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.1.0",
-      "version_date": "2026-12-09",
-      "next_version": "0.2.1",
+      "version": "0.2.1",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First slice: balances and statements. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1352,6 +1352,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Version 0.2.1 is on the test system"
+    },
     {
       "date": "2026-12-09",
       "tag": "OMAN",
@@ -1646,11 +1651,6 @@
       "date": "2026-12-05",
       "tag": "INTAKE",
       "text": "Version 0.14.0 is in production"
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "RELAY",
-      "text": "Version 0.1.7 is in production"
     }
   ]
 }
