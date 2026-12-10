@@ -691,7 +691,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.6.1",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand; buyers can also place orders. A home page, notices and a list of required documents are planned.",
       "features": [
@@ -1237,7 +1237,7 @@
       "last_stage": "production",
       "version": "0.2.1",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.4.0",
       "slices_delivered": 1,
       "note": "Balances and statements, supplier payments, bills and standing orders are built. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1280,13 +1280,13 @@
         {
           "text": "Bills, tax payments and card payments sent the same way",
           "since": "0.3.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "Standing orders and direct debits prepared and approved in the ERP",
           "since": "0.4.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
@@ -1400,6 +1400,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Bills, tax payments and card payments sent the same way: now built"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Standing orders and direct debits prepared and approved in the ERP: now built"
+    },
     {
       "date": "2026-12-10",
       "tag": "OMAN",
@@ -1689,16 +1699,6 @@
       "date": "2026-12-07",
       "tag": "HAUL",
       "text": "Version 0.3.1 is in production"
-    },
-    {
-      "date": "2026-12-07",
-      "tag": "PARTNERS",
-      "text": "Version 0.5.1 is in production"
-    },
-    {
-      "date": "2026-12-07",
-      "tag": "RAPID",
-      "text": "Version 0.7.1 is in production"
     }
   ]
 }
