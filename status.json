@@ -1235,9 +1235,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.0",
+      "version": "0.6.1",
       "version_date": "2026-12-10",
-      "next_version": "0.6.1",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, cheque matching and bank fee reconciliation are built, for both companies. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1292,25 +1292,25 @@
         {
           "text": "Payment requests to customers, with a draft receipt when the customer pays",
           "since": "0.5.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Both companies on the bank link, each with its own accounts and approvals",
           "since": "0.5.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Deposited cheques marked paid, and cheques given marked cleared, from the bank statement",
           "since": "0.6.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "An owner also approves payments above each company's set limit",
           "since": "0.6.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1437,9 +1437,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.6",
-      "version_date": "2026-12-07",
-      "next_version": "0.0.9",
+      "version": "0.0.9",
+      "version_date": "2026-12-10",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -1484,6 +1484,21 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "Version 0.6.1 is on the test system"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "4 features now on the test system"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "SEED",
+      "text": "Version 0.0.9 is on the test system"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1768,21 +1783,6 @@
       "date": "2026-12-09",
       "tag": "RAPID",
       "text": "6 features added to the list"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "FRESH",
-      "text": "8 features added to the list"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "LOCATE",
-      "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "CHEQUE",
-      "text": "Added to this page"
     }
   ]
 }
