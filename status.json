@@ -1238,8 +1238,8 @@
       "version": "0.4.0",
       "version_date": "2026-12-10",
       "next_version": "0.5.1",
-      "slices_delivered": 5,
-      "note": "Balances and statements, supplier payments, bills, standing orders and payment requests to customers are built, for both companies. Switched off until the link to the bank is ready for testing.",
+      "slices_delivered": 6,
+      "note": "Balances and statements, supplier payments, bills, standing orders, payment requests to customers and cheques matched from statements are built, for both companies. Switched off until the link to the bank is ready for testing.",
       "features": [
         {
           "text": "Balances and statements read into the ERP's bank transactions",
@@ -1299,6 +1299,12 @@
           "text": "Both companies on the bank link, each with its own accounts and approvals",
           "since": "0.5.1",
           "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Deposited cheques marked paid, and cheques given marked cleared, from the bank statement",
+          "since": "0.6.0",
+          "state": "building",
           "lane": "now"
         },
         {
@@ -1418,6 +1424,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-10",
+      "tag": "BANKMCT",
+      "text": "New: Deposited cheques marked paid, and cheques given marked cleared, from the bank statement (being built)"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1712,11 +1723,6 @@
       "date": "2026-12-09",
       "tag": "OMAN",
       "text": "Version 0.7.0 is in production"
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "HAUL",
-      "text": "Version 0.4.1 is in production"
     }
   ]
 }
