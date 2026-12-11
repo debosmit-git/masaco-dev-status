@@ -200,13 +200,13 @@
         {
           "text": "Extra VAT rows refused on quotations, orders, delivery notes and receipts too",
           "since": "0.13.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A second person must submit payments, journal entries, supplier bills and payroll",
           "since": "0.14.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -352,7 +352,7 @@
         {
           "text": "A free replacement may be any product, not only one the customer bought",
           "since": "0.12.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -528,7 +528,7 @@
         {
           "text": "Missing papers report also checks each truck's Vehicle Operating Card",
           "since": "0.8.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -900,13 +900,13 @@
         {
           "text": "Report of supplier credit terms, days taken to pay and early-payment discounts lost",
           "since": "0.24.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Supplier invoice linked to the goods note it bills, with short deliveries flagged, once switched on",
           "since": "0.24.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1376,19 +1376,19 @@
         {
           "text": "Order Suggestions report: how much of each product to buy, from recent sales and losses",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Cold rooms with their size in pallets",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Cold Room Fill report showing how full each cold room was, day by day",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1589,9 +1589,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.22.0",
+      "version": "0.23.0",
       "version_date": "2026-12-11",
-      "next_version": "0.23.0",
+      "next_version": "",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, bank fee reconciliation and cash management views are built, for both companies. Cheque matching and early-payment discounts moved to the cheque and Oman apps. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1754,7 +1754,7 @@
         {
           "text": "Draft entry clearing the quarter's VAT once the bank has paid it, off until confirmed",
           "since": "0.23.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1876,7 +1876,7 @@
       "tag": "HELPLINK",
       "group": "product",
       "description": "A link from every ERP screen to its page in the staff manual.",
-      "stage": "merged",
+      "stage": "staging",
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-11",
@@ -1887,25 +1887,100 @@
         {
           "text": "The menu's Documentation item opens the screen's page in the staff manual",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A small question-mark icon beside the screen title opens the same page",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Screens without a page of their own open the manual's list of all tasks",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-11",
+      "tag": "OMAN",
+      "text": "Extra VAT rows refused on quotations, orders, delivery notes and receipts too: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "OMAN",
+      "text": "A second person must submit payments, journal entries, supplier bills and payroll: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "TANDEM",
+      "text": "A free replacement may be any product, not only one the customer bought: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "HAUL",
+      "text": "Missing papers report also checks each truck's Vehicle Operating Card: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "INTAKE",
+      "text": "Report of supplier credit terms, days taken to pay and early-payment discounts lost: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "INTAKE",
+      "text": "Supplier invoice linked to the goods note it bills, with short deliveries flagged, once switched on: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "FRESH",
+      "text": "Order Suggestions report: how much of each product to buy, from recent sales and losses: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "FRESH",
+      "text": "Cold rooms with their size in pallets: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "FRESH",
+      "text": "Cold Room Fill report showing how full each cold room was, day by day: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "BANKMCT",
+      "text": "Version 0.23.0 is on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "BANKMCT",
+      "text": "Draft entry clearing the quarter's VAT once the bank has paid it, off until confirmed: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "HELPLINK",
+      "text": "Now on the test system, version 0.1.0"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "HELPLINK",
+      "text": "The menu's Documentation item opens the screen's page in the staff manual: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "HELPLINK",
+      "text": "A small question-mark icon beside the screen title opens the same page: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "HELPLINK",
+      "text": "Screens without a page of their own open the manual's list of all tasks: now on the test system"
+    },
     {
       "date": "2026-12-11",
       "tag": "OMAN",
@@ -2130,81 +2205,6 @@
       "date": "2026-12-10",
       "tag": "BANKMCT",
       "text": "4 features now built"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "TANDEM",
-      "text": "Version 0.8.4 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "HAUL",
-      "text": "Version 0.7.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "INTAKE",
-      "text": "Version 0.22.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "PARTNERS",
-      "text": "Version 0.7.1 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "RAPID",
-      "text": "Version 0.9.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "FRESH",
-      "text": "Version 0.8.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "LOCATE",
-      "text": "Version 0.2.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Version 0.8.0 is on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Payments to suppliers abroad sent from the ERP, through the same approvals: now on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Exchange rate of each overseas payment recorded and compared with a market reference: now on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Bank fees reconciled against the agreed fee schedule: now on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "OMAN",
-      "text": "Version 0.9.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "HAUL",
-      "text": "Version 0.6.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "ALIAS",
-      "text": "Version 0.10.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "INTAKE",
-      "text": "Version 0.20.0 is in production"
     }
   ]
 }
