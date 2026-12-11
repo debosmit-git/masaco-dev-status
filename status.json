@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-10",
-  "checked": "2026-12-10",
+  "generated": "2026-12-11",
+  "checked": "2026-12-11",
   "stages": [
     {
       "key": "planned",
@@ -1235,9 +1235,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.13.0",
-      "version_date": "2026-12-10",
-      "next_version": "0.22.0",
+      "version": "0.22.0",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 18,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, bank fee reconciliation and cash management views are built, for both companies. Cheque matching and early-payment discounts moved to the cheque and Oman apps. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1352,31 +1352,31 @@
         {
           "text": "A failed standing-order payment reported the same day, to pay it another way",
           "since": "0.15.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Daily cash position across accounts and companies",
           "since": "0.16.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "What paying all charges on overseas payments costs against sharing them, per supplier",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Calls to the bank each month, against the cheaper subscription levels",
           "since": "0.18.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "What collecting by card, cash, cheque and payment request costs each month",
           "since": "0.19.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1496,6 +1496,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-11",
+      "tag": "BANKMCT",
+      "text": "Version 0.22.0 is on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "BANKMCT",
+      "text": "5 features now on the test system"
+    },
     {
       "date": "2026-12-10",
       "tag": "BANKMCT",
@@ -1785,16 +1795,6 @@
       "date": "2026-12-10",
       "tag": "INTAKE",
       "text": "Version 0.19.0 is in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "INTAKE",
-      "text": "Spreadsheets handed in like any other document, with no formulas run: now in production"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "INTAKE",
-      "text": "Picture of several cheques becomes one entry per cheque: now in production"
     }
   ]
 }
