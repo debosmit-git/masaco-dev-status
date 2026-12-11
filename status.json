@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.9.0",
-      "version_date": "2026-12-10",
-      "next_version": "0.13.0",
+      "version": "0.13.0",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -176,26 +176,26 @@
         {
           "text": "Input VAT Check report of purchase VAT that may still be recovered",
           "since": "0.10.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Early-payment discounts on supplier invoices, with a morning note before they end",
           "since": "0.11.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Days From Invoice to Cash report per customer and way of paying",
           "since": "0.11.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Possible Duplicate Parties report of customers or suppliers entered twice",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Payroll rules for leave, overtime and working hours",
@@ -217,9 +217,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.4",
-      "version_date": "2026-12-10",
-      "next_version": "0.11.0",
+      "version": "0.11.0",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -316,26 +316,26 @@
         {
           "text": "Customer Margin report per customer and month, lowest margin first",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Replacements by Customer report, grouped by the customer's reason",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Losses by Product report ranks the products that lost the most value",
           "since": "0.10.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Warning and report when stock is bought from outside the trading pair",
           "since": "0.10.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -345,9 +345,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "version_date": "2026-12-10",
-      "next_version": "0.8.0",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "The first version is built: vehicles, fridge units, papers due, trip expenses, the workshop, workshop tools and cost per vehicle. Not in daily use yet.",
       "features": [
@@ -597,9 +597,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.22.0",
-      "version_date": "2026-12-10",
-      "next_version": "0.23.1",
+      "version": "0.23.1",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -773,9 +773,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.7.1",
-      "version_date": "2026-12-10",
-      "next_version": "0.8.1",
+      "version": "0.8.1",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -848,20 +848,20 @@
         {
           "text": "One layout and menu on every page, also on a phone",
           "since": "0.8.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Home page for suppliers and buyers after sign-in",
           "since": "0.8.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Buyers open an earlier order and order it again",
           "since": "0.8.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Notices for suppliers, for buyers or for both",
@@ -883,9 +883,9 @@
       "description": "Chat assistant for work groups: answers questions from the ERP and passes documents to INTAKE.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.2.3",
-      "version_date": "2026-12-09",
-      "next_version": "0.2.4",
+      "version": "0.2.4",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
@@ -1317,9 +1317,9 @@
       "description": "Cheques received and issued, tracked until paid, beside the accounts",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.5.0",
-      "version_date": "2026-12-10",
-      "next_version": "0.6.0",
+      "version": "0.6.0",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1392,14 +1392,14 @@
         {
           "text": "Deposited and issued cheques matched to statement lines, unsure matches confirmed by a person",
           "since": "0.6.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Reports of deposited cheques not yet paid and clearing by customer",
           "since": "0.6.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1691,6 +1691,76 @@
     {
       "date": "2026-12-11",
       "tag": "OMAN",
+      "text": "Version 0.13.0 is in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "OMAN",
+      "text": "4 features now in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "TANDEM",
+      "text": "Version 0.11.0 is in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "TANDEM",
+      "text": "4 features now in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "HAUL",
+      "text": "Version 0.8.0 is in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "INTAKE",
+      "text": "Version 0.23.1 is in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "PARTNERS",
+      "text": "Version 0.8.1 is in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "PARTNERS",
+      "text": "One layout and menu on every page, also on a phone: now in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "PARTNERS",
+      "text": "Home page for suppliers and buyers after sign-in: now in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "PARTNERS",
+      "text": "Buyers open an earlier order and order it again: now in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "RELAY",
+      "text": "Version 0.2.4 is in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "CHEQUE",
+      "text": "Version 0.6.0 is in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "CHEQUE",
+      "text": "Deposited and issued cheques matched to statement lines, unsure matches confirmed by a person: now in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "CHEQUE",
+      "text": "Reports of deposited cheques not yet paid and clearing by customer: now in production"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "OMAN",
       "text": "5 features added to the list"
     },
     {
@@ -1917,76 +1987,6 @@
       "date": "2026-12-10",
       "tag": "BANKMCT",
       "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "SEED",
-      "text": "Version 0.0.9 is on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "10 features added to the list"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Deposited cheques marked paid, and cheques given marked cleared, from the bank statement: now built"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "New: Deposited cheques marked paid, and cheques given marked cleared, from the bank statement (being built)"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Payment requests to customers, with a draft receipt when the customer pays: now built"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Both companies on the bank link, each with its own accounts and approvals: now built"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "New: Payment requests to customers, with a draft receipt when the customer pays (being built)"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "New: Both companies on the bank link, each with its own accounts and approvals (being built)"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Planned: Supplier payments sent as one file a day (planned)"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Version 0.4.0 is on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Bills, tax payments and card payments sent the same way: now on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Standing orders and direct debits prepared and approved in the ERP: now on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Bills, tax payments and card payments sent the same way: now built"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Standing orders and direct debits prepared and approved in the ERP: now built"
     }
   ]
 }
