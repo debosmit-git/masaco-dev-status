@@ -924,13 +924,13 @@
         {
           "text": "Suppliers reminded by email before an order's required date, once switched on",
           "since": "0.25.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group",
           "since": "0.25.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1921,6 +1921,16 @@
     {
       "date": "2026-12-11",
       "tag": "INTAKE",
+      "text": "Suppliers reminded by email before an order's required date, once switched on: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "INTAKE",
+      "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group: now on the test system"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "INTAKE",
       "text": "New: Suppliers reminded by email before an order's required date, once switched on (built)"
     },
     {
@@ -2207,16 +2217,6 @@
       "date": "2026-12-10",
       "tag": "BANKMCT",
       "text": "Daily cash position across accounts and companies: now being built"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Version 0.13.0 is on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "5 features now on the test system"
     }
   ]
 }
