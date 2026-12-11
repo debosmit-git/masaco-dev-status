@@ -691,7 +691,7 @@
       "last_stage": "production",
       "version": "0.7.1",
       "version_date": "2026-12-10",
-      "next_version": "0.8.0",
+      "next_version": "0.8.1",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand; buyers can also place orders. A home page, notices and a list of required documents are planned.",
       "features": [
