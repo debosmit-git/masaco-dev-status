@@ -725,8 +725,8 @@
       "last_stage": "production",
       "version": "0.23.1",
       "version_date": "2026-12-11",
-      "next_version": "0.24.1",
-      "slices_delivered": 11,
+      "next_version": "0.25.0",
+      "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
         {
@@ -920,6 +920,18 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "Suppliers reminded by email before an order's required date, once switched on",
+          "since": "0.25.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group",
+          "since": "0.25.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1908,6 +1920,16 @@
   "activity": [
     {
       "date": "2026-12-11",
+      "tag": "INTAKE",
+      "text": "New: Suppliers reminded by email before an order's required date, once switched on (built)"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "INTAKE",
+      "text": "New: Late purchase orders listed for buyers each morning, by email and the buyers' group (built)"
+    },
+    {
+      "date": "2026-12-11",
       "tag": "OMAN",
       "text": "Extra VAT rows refused on quotations, orders, delivery notes and receipts too: now on the test system"
     },
@@ -2195,16 +2217,6 @@
       "date": "2026-12-10",
       "tag": "BANKMCT",
       "text": "5 features now on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "New: Accounts with no recent activity listed for review (built)"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "4 features now built"
     }
   ]
 }
