@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-11",
-  "checked": "2026-12-11",
+  "generated": "2026-12-12",
+  "checked": "2026-12-12",
   "stages": [
     {
       "key": "planned",
@@ -37,8 +37,8 @@
       "last_stage": "production",
       "version": "0.13.0",
       "version_date": "2026-12-11",
-      "next_version": "0.14.1",
-      "slices_delivered": 3,
+      "next_version": "0.15.0",
+      "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
         {
@@ -220,6 +220,18 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "Cash forecast of the next 13 weeks for each company, with weeks below a set level shown in red",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Payment reminders to customers by email before and after an invoice falls due, off until switched on",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -559,7 +571,7 @@
       "last_stage": "production",
       "version": "0.10.0",
       "version_date": "2026-12-10",
-      "next_version": "0.10.1",
+      "next_version": "0.10.2",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -1511,7 +1523,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-11",
-      "next_version": "0.6.2",
+      "next_version": "0.6.3",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1841,7 +1853,7 @@
       "last_stage": "staging",
       "version": "0.0.9",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.0.10",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -1918,6 +1930,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "New: Cash forecast of the next 13 weeks for each company, with weeks below a set level shown in red (built)"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "New: Payment reminders to customers by email before and after an invoice falls due, off until switched on (built)"
+    },
     {
       "date": "2026-12-11",
       "tag": "INTAKE",
@@ -2207,16 +2229,6 @@
       "date": "2026-12-10",
       "tag": "BANKMCT",
       "text": "5 features now built"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "Daily cash position across accounts and companies: now being built"
     }
   ]
 }
