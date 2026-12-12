@@ -224,13 +224,13 @@
         {
           "text": "Cash forecast of the next 13 weeks for each company, with weeks below a set level shown in red",
           "since": "0.15.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Payment reminders to customers by email before and after an invoice falls due, off until switched on",
           "since": "0.15.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1851,9 +1851,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.9",
-      "version_date": "2026-12-10",
-      "next_version": "0.0.10",
+      "version": "0.0.10",
+      "version_date": "2026-12-12",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -1930,6 +1930,21 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "Cash forecast of the next 13 weeks for each company, with weeks below a set level shown in red: now on the test system"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "Payment reminders to customers by email before and after an invoice falls due, off until switched on: now on the test system"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "SEED",
+      "text": "Version 0.0.10 is on the test system"
+    },
     {
       "date": "2026-12-12",
       "tag": "OMAN",
@@ -2214,21 +2229,6 @@
       "date": "2026-12-11",
       "tag": "BANKMCT",
       "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "BANKMCT",
-      "text": "Version 0.22.0 is on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "BANKMCT",
-      "text": "5 features now on the test system"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "BANKMCT",
-      "text": "5 features now built"
     }
   ]
 }
