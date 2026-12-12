@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.14.1",
-      "version_date": "2026-12-11",
-      "next_version": "0.15.1",
+      "version": "0.15.1",
+      "version_date": "2026-12-12",
+      "next_version": "",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -224,26 +224,26 @@
         {
           "text": "Cash forecast of the next 13 weeks for each company, with weeks below a set level shown in red",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Payment reminders to customers by email before and after an invoice falls due, off until switched on",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Opening invoices carried over from before go-live take no tax invoice number and are not emailed",
           "since": "0.15.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "An invoice with a standard-rated line and no VAT is refused, naming the line",
           "since": "0.15.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -581,9 +581,9 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.10.1",
-      "version_date": "2026-12-11",
-      "next_version": "0.10.2",
+      "version": "0.10.2",
+      "version_date": "2026-12-12",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -747,9 +747,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.24.1",
-      "version_date": "2026-12-11",
-      "next_version": "0.25.1",
+      "version": "0.25.1",
+      "version_date": "2026-12-12",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -948,14 +948,14 @@
         {
           "text": "Suppliers reminded by email before an order's required date, once switched on",
           "since": "0.25.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group",
           "since": "0.25.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1295,9 +1295,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.9.1",
-      "version_date": "2026-12-11",
-      "next_version": "0.9.2",
+      "version": "0.9.2",
+      "version_date": "2026-12-12",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1454,8 +1454,8 @@
         {
           "text": "Settings warn when a company has nobody for the morning email",
           "since": "0.9.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1539,9 +1539,9 @@
       "description": "Cheques received and issued, tracked until paid, beside the accounts",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.2",
-      "version_date": "2026-12-11",
-      "next_version": "0.6.3",
+      "version": "0.6.3",
+      "version_date": "2026-12-12",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1918,7 +1918,7 @@
       "tag": "HELPLINK",
       "group": "product",
       "description": "A link from every ERP screen to its page in the staff manual.",
-      "stage": "staging",
+      "stage": "production",
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-11",
@@ -1929,25 +1929,90 @@
         {
           "text": "The menu's Documentation item opens the screen's page in the staff manual",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A small question-mark icon beside the screen title opens the same page",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Screens without a page of their own open the manual's list of all tasks",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "Version 0.15.1 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "4 features now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "ALIAS",
+      "text": "Version 0.10.2 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "INTAKE",
+      "text": "Version 0.25.1 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "INTAKE",
+      "text": "Suppliers reminded by email before an order's required date, once switched on: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "INTAKE",
+      "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "FRESH",
+      "text": "Version 0.9.2 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "FRESH",
+      "text": "Settings warn when a company has nobody for the morning email: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "CHEQUE",
+      "text": "Version 0.6.3 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "HELPLINK",
+      "text": "Now in production, version 0.1.0"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "HELPLINK",
+      "text": "The menu's Documentation item opens the screen's page in the staff manual: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "HELPLINK",
+      "text": "A small question-mark icon beside the screen title opens the same page: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "HELPLINK",
+      "text": "Screens without a page of their own open the manual's list of all tasks: now in production"
+    },
     {
       "date": "2026-12-12",
       "tag": "OMAN",
@@ -2182,71 +2247,6 @@
       "date": "2026-12-11",
       "tag": "HELPLINK",
       "text": "Screens without a page of their own open the manual's list of all tasks: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "OMAN",
-      "text": "New: Extra VAT rows refused on quotations, orders, delivery notes and receipts too (built)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "OMAN",
-      "text": "New: A second person must submit payments, journal entries, supplier bills and payroll (built)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "TANDEM",
-      "text": "New: A free replacement may be any product, not only one the customer bought (built)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "HAUL",
-      "text": "18 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "5 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "FRESH",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "BANKMCT",
-      "text": "New: Draft entry clearing the quarter's VAT once the bank has paid it, off until confirmed (built)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "HELPLINK",
-      "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "OMAN",
-      "text": "Version 0.13.0 is in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "OMAN",
-      "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "TANDEM",
-      "text": "Version 0.11.0 is in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "TANDEM",
-      "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "HAUL",
-      "text": "Version 0.8.0 is in production"
     }
   ]
 }
