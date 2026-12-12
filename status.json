@@ -35,7 +35,7 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.13.0",
+      "version": "0.14.1",
       "version_date": "2026-12-11",
       "next_version": "0.15.0",
       "slices_delivered": 4,
@@ -200,14 +200,14 @@
         {
           "text": "Extra VAT rows refused on quotations, orders, delivery notes and receipts too",
           "since": "0.13.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A second person must submit payments, journal entries, supplier bills and payroll",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Payroll rules for leave, overtime and working hours",
@@ -241,9 +241,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "version_date": "2026-12-11",
-      "next_version": "0.12.0",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -364,8 +364,8 @@
         {
           "text": "A free replacement may be any product, not only one the customer bought",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -375,9 +375,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.0",
-      "version_date": "2026-12-10",
-      "next_version": "0.8.1",
+      "version": "0.8.1",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -540,8 +540,8 @@
         {
           "text": "Missing papers report also checks each truck's Vehicle Operating Card",
           "since": "0.8.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fuel card statements imported per period and matched to vehicles",
@@ -569,8 +569,8 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.10.0",
-      "version_date": "2026-12-10",
+      "version": "0.10.1",
+      "version_date": "2026-12-11",
       "next_version": "0.10.2",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
@@ -735,7 +735,7 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.23.1",
+      "version": "0.24.1",
       "version_date": "2026-12-11",
       "next_version": "0.25.0",
       "slices_delivered": 12,
@@ -912,14 +912,14 @@
         {
           "text": "Report of supplier credit terms, days taken to pay and early-payment discounts lost",
           "since": "0.24.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Supplier invoice linked to the goods note it bills, with short deliveries flagged, once switched on",
           "since": "0.24.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Spreadsheet import where the AI model only maps the columns",
@@ -953,9 +953,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.1",
+      "version": "0.8.3",
       "version_date": "2026-12-11",
-      "next_version": "0.8.3",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1283,9 +1283,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.0",
-      "version_date": "2026-12-10",
-      "next_version": "0.9.1",
+      "version": "0.9.1",
+      "version_date": "2026-12-11",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1400,20 +1400,20 @@
         {
           "text": "Order Suggestions report: how much of each product to buy, from recent sales and losses",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cold rooms with their size in pallets",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cold Room Fill report showing how full each cold room was, day by day",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Number of packages beside the weighed weight on sales and purchase lines",
@@ -1521,7 +1521,7 @@
       "description": "Cheques received and issued, tracked until paid, beside the accounts",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.0",
+      "version": "0.6.2",
       "version_date": "2026-12-11",
       "next_version": "0.6.3",
       "slices_delivered": 1,
@@ -1802,7 +1802,7 @@
       "stage": "production",
       "last_stage": "production",
       "version": "0.1.1",
-      "version_date": "2026-12-02",
+      "version_date": "2026-12-11",
       "next_version": "",
       "slices_delivered": 1,
       "note": "",
@@ -1930,6 +1930,91 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "Version 0.14.1 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "Extra VAT rows refused on quotations, orders, delivery notes and receipts too: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "A second person must submit payments, journal entries, supplier bills and payroll: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "TANDEM",
+      "text": "Version 0.12.0 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "TANDEM",
+      "text": "A free replacement may be any product, not only one the customer bought: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "HAUL",
+      "text": "Version 0.8.1 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "HAUL",
+      "text": "Missing papers report also checks each truck's Vehicle Operating Card: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "ALIAS",
+      "text": "Version 0.10.1 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "INTAKE",
+      "text": "Version 0.24.1 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "INTAKE",
+      "text": "Report of supplier credit terms, days taken to pay and early-payment discounts lost: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "INTAKE",
+      "text": "Supplier invoice linked to the goods note it bills, with short deliveries flagged, once switched on: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "PARTNERS",
+      "text": "Version 0.8.3 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "FRESH",
+      "text": "Version 0.9.1 is in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "FRESH",
+      "text": "Order Suggestions report: how much of each product to buy, from recent sales and losses: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "FRESH",
+      "text": "Cold rooms with their size in pallets: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "FRESH",
+      "text": "Cold Room Fill report showing how full each cold room was, day by day: now in production"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "CHEQUE",
+      "text": "Version 0.6.2 is in production"
+    },
     {
       "date": "2026-12-12",
       "tag": "OMAN",
@@ -2144,91 +2229,6 @@
       "date": "2026-12-11",
       "tag": "RELAY",
       "text": "Version 0.2.4 is in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "CHEQUE",
-      "text": "Version 0.6.0 is in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "CHEQUE",
-      "text": "Deposited and issued cheques matched to statement lines, unsure matches confirmed by a person: now in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "CHEQUE",
-      "text": "Reports of deposited cheques not yet paid and clearing by customer: now in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "OMAN",
-      "text": "5 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "TANDEM",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "ALIAS",
-      "text": "New: Quotations, orders, receipts and invoices print with the partner's item names (in production)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "PARTNERS",
-      "text": "New: Buyers order from the whole product list or in their own words (in production)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "PARTNERS",
-      "text": "New: One layout and menu on every page, also on a phone (on the test system)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "PARTNERS",
-      "text": "New: Buyers open an earlier order and order it again (on the test system)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "PARTNERS",
-      "text": "Home page for suppliers and buyers after sign-in: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "FRESH",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "LOCATE",
-      "text": "New: Map pin on every address, dated whenever it changes (in production)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "LOCATE",
-      "text": "New: Address opens in a map, and a pasted map location fills the pin (in production)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "LOCATE",
-      "text": "New: Location Directory shows each pin and filters locations with no pin (in production)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "CHEQUE",
-      "text": "5 features added to the list"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "BANKMCT",
-      "text": "4 features added to the list"
     }
   ]
 }
