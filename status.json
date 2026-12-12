@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.14.1",
       "version_date": "2026-12-11",
-      "next_version": "0.15.0",
+      "next_version": "0.15.1",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -231,6 +231,18 @@
           "text": "Payment reminders to customers by email before and after an invoice falls due, off until switched on",
           "since": "0.15.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Opening invoices carried over from before go-live take no tax invoice number and are not emailed",
+          "since": "0.15.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "An invoice with a standard-rated line and no VAT is refused, naming the line",
+          "since": "0.15.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1285,7 +1297,7 @@
       "last_stage": "production",
       "version": "0.9.1",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.9.2",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1438,6 +1450,12 @@
           "since": "",
           "state": "planned",
           "lane": "later"
+        },
+        {
+          "text": "Settings warn when a company has nobody for the morning email",
+          "since": "0.9.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1933,6 +1951,21 @@
     {
       "date": "2026-12-12",
       "tag": "OMAN",
+      "text": "New: Opening invoices carried over from before go-live take no tax invoice number and are not emailed (built)"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "New: An invoice with a standard-rated line and no VAT is refused, naming the line (built)"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "FRESH",
+      "text": "New: Settings warn when a company has nobody for the morning email (built)"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
       "text": "Version 0.14.1 is in production"
     },
     {
@@ -2214,21 +2247,6 @@
       "date": "2026-12-11",
       "tag": "PARTNERS",
       "text": "One layout and menu on every page, also on a phone: now in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "PARTNERS",
-      "text": "Home page for suppliers and buyers after sign-in: now in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "PARTNERS",
-      "text": "Buyers open an earlier order and order it again: now in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "RELAY",
-      "text": "Version 0.2.4 is in production"
     }
   ]
 }
