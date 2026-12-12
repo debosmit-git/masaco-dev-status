@@ -737,7 +737,7 @@
       "last_stage": "production",
       "version": "0.24.1",
       "version_date": "2026-12-11",
-      "next_version": "0.25.0",
+      "next_version": "0.25.1",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
