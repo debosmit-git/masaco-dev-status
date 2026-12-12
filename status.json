@@ -236,13 +236,13 @@
         {
           "text": "Opening invoices carried over from before go-live take no tax invoice number and are not emailed",
           "since": "0.15.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "An invoice with a standard-rated line and no VAT is refused, naming the line",
           "since": "0.15.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1454,7 +1454,7 @@
         {
           "text": "Settings warn when a company has nobody for the morning email",
           "since": "0.9.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1951,6 +1951,21 @@
     {
       "date": "2026-12-12",
       "tag": "OMAN",
+      "text": "Opening invoices carried over from before go-live take no tax invoice number and are not emailed: now on the test system"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
+      "text": "An invoice with a standard-rated line and no VAT is refused, naming the line: now on the test system"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "FRESH",
+      "text": "Settings warn when a company has nobody for the morning email: now on the test system"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "OMAN",
       "text": "New: Opening invoices carried over from before go-live take no tax invoice number and are not emailed (built)"
     },
     {
@@ -2232,21 +2247,6 @@
       "date": "2026-12-11",
       "tag": "HAUL",
       "text": "Version 0.8.0 is in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "Version 0.23.1 is in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "PARTNERS",
-      "text": "Version 0.8.1 is in production"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "PARTNERS",
-      "text": "One layout and menu on every page, also on a phone: now in production"
     }
   ]
 }
