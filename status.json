@@ -254,7 +254,7 @@
         {
           "text": "A role for marking everyone's attendance in both companies, with no access to pay",
           "since": "0.15.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -588,13 +588,13 @@
         {
           "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1496,7 +1496,7 @@
         {
           "text": "A sale larger than its label takes the oldest labels by itself",
           "since": "0.10.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1999,6 +1999,26 @@
     {
       "date": "2026-12-13",
       "tag": "OMAN",
+      "text": "A role for marking everyone's attendance in both companies, with no access to pay: now on the test system"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "HAUL",
+      "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved: now on the test system"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "HAUL",
+      "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips: now on the test system"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "FRESH",
+      "text": "A sale larger than its label takes the oldest labels by itself: now on the test system"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "OMAN",
       "text": "New: A role for marking everyone's attendance in both companies, with no access to pay (built)"
     },
     {
@@ -2275,26 +2295,6 @@
       "date": "2026-12-11",
       "tag": "INTAKE",
       "text": "New: Suppliers reminded by email before an order's required date, once switched on (built)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "New: Late purchase orders listed for buyers each morning, by email and the buyers' group (built)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "OMAN",
-      "text": "Extra VAT rows refused on quotations, orders, delivery notes and receipts too: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "OMAN",
-      "text": "A second person must submit payments, journal entries, supplier bills and payroll: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "TANDEM",
-      "text": "A free replacement may be any product, not only one the customer bought: now on the test system"
     }
   ]
 }
