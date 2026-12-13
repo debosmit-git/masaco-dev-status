@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "checked": "2026-12-13",
   "stages": [
     {
@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.1",
       "version_date": "2026-12-12",
-      "next_version": "",
+      "next_version": "0.15.2",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -244,6 +244,12 @@
           "since": "0.15.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "A second person submits a supplier bill or payment even when it is made and submitted in one step",
+          "since": "0.15.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -749,7 +755,7 @@
       "last_stage": "production",
       "version": "0.25.1",
       "version_date": "2026-12-12",
-      "next_version": "",
+      "next_version": "0.26.0",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -956,6 +962,12 @@
           "since": "0.25.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "A handed-in invoice's review time ends at Approve where a second person submits it",
+          "since": "0.26.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1175,7 +1187,7 @@
       "last_stage": "production",
       "version": "0.9.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.10.0",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1286,6 +1298,12 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "Ctrl+Enter only saves what a second person must submit",
+          "since": "0.10.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1467,7 +1485,7 @@
       "last_stage": "production",
       "version": "0.2.0",
       "version_date": "2026-12-10",
-      "next_version": "",
+      "next_version": "0.2.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1530,6 +1548,12 @@
           "since": "0.2.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Each address keeps a change history, so an earlier map pin stays visible",
+          "since": "0.2.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1949,6 +1973,26 @@
   ],
   "activity": [
     {
+      "date": "2026-12-13",
+      "tag": "OMAN",
+      "text": "New: A second person submits a supplier bill or payment even when it is made and submitted in one step (built)"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "INTAKE",
+      "text": "New: A handed-in invoice's review time ends at Approve where a second person submits it (built)"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "RAPID",
+      "text": "New: Ctrl+Enter only saves what a second person must submit (built)"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "LOCATE",
+      "text": "New: Each address keeps a change history, so an earlier map pin stays visible (built)"
+    },
+    {
       "date": "2026-12-12",
       "tag": "OMAN",
       "text": "Version 0.15.1 is in production"
@@ -2227,26 +2271,6 @@
       "date": "2026-12-11",
       "tag": "BANKMCT",
       "text": "Draft entry clearing the quarter's VAT once the bank has paid it, off until confirmed: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "HELPLINK",
-      "text": "Now on the test system, version 0.1.0"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "HELPLINK",
-      "text": "The menu's Documentation item opens the screen's page in the staff manual: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "HELPLINK",
-      "text": "A small question-mark icon beside the screen title opens the same page: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "HELPLINK",
-      "text": "Screens without a page of their own open the manual's list of all tasks: now on the test system"
     }
   ]
 }
