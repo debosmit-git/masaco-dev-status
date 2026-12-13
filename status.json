@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.1",
       "version_date": "2026-12-12",
-      "next_version": "0.15.2",
+      "next_version": "0.15.3",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -250,6 +250,12 @@
           "since": "0.15.2",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "A role for marking everyone's attendance in both companies, with no access to pay",
+          "since": "0.15.3",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -395,7 +401,7 @@
       "last_stage": "production",
       "version": "0.8.1",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.9.0",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -578,6 +584,18 @@
           "since": "",
           "state": "planned",
           "lane": "later"
+        },
+        {
+          "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1315,7 +1333,7 @@
       "last_stage": "production",
       "version": "0.9.2",
       "version_date": "2026-12-12",
-      "next_version": "",
+      "next_version": "0.10.1",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1474,6 +1492,12 @@
           "since": "0.9.2",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "A sale larger than its label takes the oldest labels by itself",
+          "since": "0.10.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1975,6 +1999,26 @@
     {
       "date": "2026-12-13",
       "tag": "OMAN",
+      "text": "New: A role for marking everyone's attendance in both companies, with no access to pay (built)"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "HAUL",
+      "text": "New: Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved (built)"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "HAUL",
+      "text": "New: A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips (built)"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "FRESH",
+      "text": "New: A sale larger than its label takes the oldest labels by itself (built)"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "OMAN",
       "text": "A second person submits a supplier bill or payment even when it is made and submitted in one step: now on the test system"
     },
     {
@@ -2251,26 +2295,6 @@
       "date": "2026-12-11",
       "tag": "TANDEM",
       "text": "A free replacement may be any product, not only one the customer bought: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "HAUL",
-      "text": "Missing papers report also checks each truck's Vehicle Operating Card: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "Report of supplier credit terms, days taken to pay and early-payment discounts lost: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "Supplier invoice linked to the goods note it bills, with short deliveries flagged, once switched on: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "FRESH",
-      "text": "Order Suggestions report: how much of each product to buy, from recent sales and losses: now on the test system"
     }
   ]
 }
