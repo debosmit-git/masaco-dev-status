@@ -1205,7 +1205,7 @@
       "last_stage": "production",
       "version": "0.10.0",
       "version_date": "2026-12-13",
-      "next_version": "",
+      "next_version": "0.11.0",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1322,6 +1322,12 @@
           "since": "0.10.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "TallyPrime's keys; Ctrl+A accepts, Ctrl+Enter opens a filled party or item",
+          "since": "0.11.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1998,6 +2004,11 @@
   "activity": [
     {
       "date": "2026-12-14",
+      "tag": "RAPID",
+      "text": "New: TallyPrime's keys; Ctrl+A accepts, Ctrl+Enter opens a filled party or item (built)"
+    },
+    {
+      "date": "2026-12-14",
       "tag": "OMAN",
       "text": "Version 0.15.3 is in production"
     },
@@ -2290,11 +2301,6 @@
       "date": "2026-12-12",
       "tag": "INTAKE",
       "text": "Report of supplier credit terms, days taken to pay and early-payment discounts lost: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "INTAKE",
-      "text": "Supplier invoice linked to the goods note it bills, with short deliveries flagged, once switched on: now in production"
     }
   ]
 }
