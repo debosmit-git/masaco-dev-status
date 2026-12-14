@@ -2028,7 +2028,7 @@
       "tag": "FAWTARA",
       "group": "product",
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
-      "stage": "merged",
+      "stage": "staging",
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-14",
@@ -2039,25 +2039,45 @@
         {
           "text": "Fawtara: sales invoices and credit notes queue for the e-invoicing provider, never sent twice",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fawtara: a refused e-invoice shows its reasons on the invoice, ready to fix and send again",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fawtara: a morning list of e-invoices refused or not accepted in time",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-14",
+      "tag": "FAWTARA",
+      "text": "Now on the test system, version 0.1.0"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "FAWTARA",
+      "text": "Fawtara: sales invoices and credit notes queue for the e-invoicing provider, never sent twice: now on the test system"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "FAWTARA",
+      "text": "Fawtara: a refused e-invoice shows its reasons on the invoice, ready to fix and send again: now on the test system"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "FAWTARA",
+      "text": "Fawtara: a morning list of e-invoices refused or not accepted in time: now on the test system"
+    },
     {
       "date": "2026-12-14",
       "tag": "OMAN",
@@ -2337,26 +2357,6 @@
       "date": "2026-12-12",
       "tag": "ALIAS",
       "text": "Version 0.10.2 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "INTAKE",
-      "text": "Version 0.25.1 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "INTAKE",
-      "text": "Suppliers reminded by email before an order's required date, once switched on: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "INTAKE",
-      "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "FRESH",
-      "text": "Version 0.9.2 is in production"
     }
   ]
 }
