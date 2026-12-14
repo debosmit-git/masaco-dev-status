@@ -1326,7 +1326,7 @@
         {
           "text": "TallyPrime's keys; Ctrl+A accepts, Ctrl+Enter opens a filled party or item",
           "since": "0.11.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2005,6 +2005,11 @@
     {
       "date": "2026-12-14",
       "tag": "RAPID",
+      "text": "TallyPrime's keys; Ctrl+A accepts, Ctrl+Enter opens a filled party or item: now on the test system"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "RAPID",
       "text": "New: TallyPrime's keys; Ctrl+A accepts, Ctrl+Enter opens a filled party or item (built)"
     },
     {
@@ -2296,11 +2301,6 @@
       "date": "2026-12-12",
       "tag": "INTAKE",
       "text": "Version 0.24.1 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "INTAKE",
-      "text": "Report of supplier credit terms, days taken to pay and early-payment discounts lost: now in production"
     }
   ]
 }
