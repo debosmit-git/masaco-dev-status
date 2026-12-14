@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-13",
-  "checked": "2026-12-13",
+  "generated": "2026-12-14",
+  "checked": "2026-12-14",
   "stages": [
     {
       "key": "planned",
@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.15.1",
-      "version_date": "2026-12-12",
-      "next_version": "0.15.3",
+      "version": "0.15.3",
+      "version_date": "2026-12-13",
+      "next_version": "",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -248,14 +248,14 @@
         {
           "text": "A second person submits a supplier bill or payment even when it is made and submitted in one step",
           "since": "0.15.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A role for marking everyone's attendance in both companies, with no access to pay",
           "since": "0.15.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -399,9 +399,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.1",
-      "version_date": "2026-12-11",
-      "next_version": "0.9.0",
+      "version": "0.9.0",
+      "version_date": "2026-12-13",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -588,14 +588,14 @@
         {
           "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -771,9 +771,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.25.1",
-      "version_date": "2026-12-12",
-      "next_version": "0.26.0",
+      "version": "0.26.0",
+      "version_date": "2026-12-13",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -984,8 +984,8 @@
         {
           "text": "A handed-in invoice's review time ends at Approve where a second person submits it",
           "since": "0.26.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1203,9 +1203,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.9.0",
-      "version_date": "2026-12-10",
-      "next_version": "0.10.0",
+      "version": "0.10.0",
+      "version_date": "2026-12-13",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1320,8 +1320,8 @@
         {
           "text": "Ctrl+Enter only saves what a second person must submit",
           "since": "0.10.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1331,9 +1331,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.9.2",
-      "version_date": "2026-12-12",
-      "next_version": "0.10.1",
+      "version": "0.10.1",
+      "version_date": "2026-12-13",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1496,8 +1496,8 @@
         {
           "text": "A sale larger than its label takes the oldest labels by itself",
           "since": "0.10.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1507,9 +1507,9 @@
       "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.2.0",
-      "version_date": "2026-12-10",
-      "next_version": "0.2.1",
+      "version": "0.2.1",
+      "version_date": "2026-12-13",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1576,8 +1576,8 @@
         {
           "text": "Each address keeps a change history, so an earlier map pin stays visible",
           "since": "0.2.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1997,6 +1997,76 @@
   ],
   "activity": [
     {
+      "date": "2026-12-14",
+      "tag": "OMAN",
+      "text": "Version 0.15.3 is in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "OMAN",
+      "text": "A second person submits a supplier bill or payment even when it is made and submitted in one step: now in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "OMAN",
+      "text": "A role for marking everyone's attendance in both companies, with no access to pay: now in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "HAUL",
+      "text": "Version 0.9.0 is in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "HAUL",
+      "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved: now in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "HAUL",
+      "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips: now in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "INTAKE",
+      "text": "Version 0.26.0 is in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "INTAKE",
+      "text": "A handed-in invoice's review time ends at Approve where a second person submits it: now in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "RAPID",
+      "text": "Version 0.10.0 is in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "RAPID",
+      "text": "Ctrl+Enter only saves what a second person must submit: now in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "FRESH",
+      "text": "Version 0.10.1 is in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "FRESH",
+      "text": "A sale larger than its label takes the oldest labels by itself: now in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "LOCATE",
+      "text": "Version 0.2.1 is in production"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "LOCATE",
+      "text": "Each address keeps a change history, so an earlier map pin stays visible: now in production"
+    },
+    {
       "date": "2026-12-13",
       "tag": "OMAN",
       "text": "A role for marking everyone's attendance in both companies, with no access to pay: now on the test system"
@@ -2225,76 +2295,6 @@
       "date": "2026-12-12",
       "tag": "INTAKE",
       "text": "Supplier invoice linked to the goods note it bills, with short deliveries flagged, once switched on: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "PARTNERS",
-      "text": "Version 0.8.3 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "FRESH",
-      "text": "Version 0.9.1 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "FRESH",
-      "text": "Order Suggestions report: how much of each product to buy, from recent sales and losses: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "FRESH",
-      "text": "Cold rooms with their size in pallets: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "FRESH",
-      "text": "Cold Room Fill report showing how full each cold room was, day by day: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "CHEQUE",
-      "text": "Version 0.6.2 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "Cash forecast of the next 13 weeks for each company, with weeks below a set level shown in red: now on the test system"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "Payment reminders to customers by email before and after an invoice falls due, off until switched on: now on the test system"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "SEED",
-      "text": "Version 0.0.10 is on the test system"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "New: Cash forecast of the next 13 weeks for each company, with weeks below a set level shown in red (built)"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "New: Payment reminders to customers by email before and after an invoice falls due, off until switched on (built)"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "Suppliers reminded by email before an order's required date, once switched on: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group: now on the test system"
-    },
-    {
-      "date": "2026-12-11",
-      "tag": "INTAKE",
-      "text": "New: Suppliers reminded by email before an order's required date, once switched on (built)"
     }
   ]
 }
