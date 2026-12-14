@@ -1689,7 +1689,7 @@
       "version_date": "2026-12-11",
       "next_version": "",
       "slices_delivered": 19,
-      "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, bank fee reconciliation and cash management views are built, for both companies. Cheque matching and early-payment discounts moved to the cheque and Oman apps. Every payment is approved in the ERP and again in the bank's own online banking. Switched off until the link to the bank is ready for testing.",
+      "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
         {
           "text": "Balances and statements read into the ERP's bank transactions",
@@ -1764,19 +1764,19 @@
           "lane": "now"
         },
         {
-          "text": "Exchange rate of each overseas payment recorded and compared with a market reference",
+          "text": "Exchange rate and charges of each overseas payment recorded for the accounts",
           "since": "0.7.0",
           "state": "staging",
           "lane": "now"
         },
         {
-          "text": "Bank fees reconciled against the agreed fee schedule",
+          "text": "Bank fees checked against the agreed fee schedule",
           "since": "0.8.0",
           "state": "staging",
           "lane": "now"
         },
         {
-          "text": "Overdraft use and interest shown beside cash held in other accounts",
+          "text": "Overdraft use and interest shown each day, with each company's cash position",
           "since": "0.9.0",
           "state": "staging",
           "lane": "now"
@@ -1794,7 +1794,7 @@
           "lane": "now"
         },
         {
-          "text": "Accounts with no recent activity listed for review",
+          "text": "Accounts with no recent activity listed, with their fees",
           "since": "0.13.0",
           "state": "staging",
           "lane": "now"
@@ -1812,19 +1812,19 @@
           "lane": "now"
         },
         {
-          "text": "What paying all charges on overseas payments costs against sharing them, per supplier",
+          "text": "Charges on overseas payments shown per supplier, by who pays them",
           "since": "0.17.0",
           "state": "staging",
           "lane": "now"
         },
         {
-          "text": "Calls to the bank each month, against the cheaper subscription levels",
+          "text": "Calls to the bank each month, to choose the right subscription level",
           "since": "0.18.0",
           "state": "staging",
           "lane": "now"
         },
         {
-          "text": "What collecting by card, cash, cheque and payment request costs each month",
+          "text": "Monthly cost of each way customers pay: card, cash, cheque and payment request",
           "since": "0.19.0",
           "state": "staging",
           "lane": "now"
@@ -1848,7 +1848,7 @@
           "lane": "now"
         },
         {
-          "text": "Draft entry clearing the quarter's VAT once the bank has paid it, off until confirmed",
+          "text": "Draft entry clearing the quarter's VAT once the bank has paid it, once the bank link is live",
           "since": "0.23.0",
           "state": "staging",
           "lane": "now"
@@ -2002,6 +2002,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-14",
+      "tag": "BANKMCT",
+      "text": "8 features added to the list"
+    },
     {
       "date": "2026-12-14",
       "tag": "RAPID",
@@ -2296,11 +2301,6 @@
       "date": "2026-12-12",
       "tag": "ALIAS",
       "text": "Version 0.10.1 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "INTAKE",
-      "text": "Version 0.24.1 is in production"
     }
   ]
 }
