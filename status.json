@@ -260,7 +260,7 @@
         {
           "text": "The e-invoice readiness report also flags a company without its Arabic name",
           "since": "0.15.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -716,7 +716,7 @@
         {
           "text": "Of several products for one name, the one with the oldest stock is taken",
           "since": "0.11.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1002,7 +1002,7 @@
         {
           "text": "Why This Item names the oldest stock and its date where the oldest stock decided the item",
           "since": "0.27.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1703,9 +1703,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.23.0",
-      "version_date": "2026-12-11",
-      "next_version": "0.24.2",
+      "version": "0.24.2",
+      "version_date": "2026-12-14",
+      "next_version": "",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1886,7 +1886,7 @@
         {
           "text": "App icon shows the Bank Muscat emblem in its corner",
           "since": "0.24.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1947,9 +1947,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.10",
-      "version_date": "2026-12-12",
-      "next_version": "0.0.11",
+      "version": "0.0.11",
+      "version_date": "2026-12-14",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -2026,6 +2026,36 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-14",
+      "tag": "OMAN",
+      "text": "The e-invoice readiness report also flags a company without its Arabic name: now on the test system"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "ALIAS",
+      "text": "Of several products for one name, the one with the oldest stock is taken: now on the test system"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "INTAKE",
+      "text": "Why This Item names the oldest stock and its date where the oldest stock decided the item: now on the test system"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "BANKMCT",
+      "text": "Version 0.24.2 is on the test system"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "BANKMCT",
+      "text": "App icon shows the Bank Muscat emblem in its corner: now on the test system"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "SEED",
+      "text": "Version 0.0.11 is on the test system"
+    },
     {
       "date": "2026-12-14",
       "tag": "OMAN",
@@ -2295,36 +2325,6 @@
       "date": "2026-12-12",
       "tag": "OMAN",
       "text": "New: Opening invoices carried over from before go-live take no tax invoice number and are not emailed (built)"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "New: An invoice with a standard-rated line and no VAT is refused, naming the line (built)"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "FRESH",
-      "text": "New: Settings warn when a company has nobody for the morning email (built)"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "Version 0.14.1 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "Extra VAT rows refused on quotations, orders, delivery notes and receipts too: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "A second person must submit payments, journal entries, supplier bills and payroll: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "TANDEM",
-      "text": "Version 0.12.0 is in production"
     }
   ]
 }
