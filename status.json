@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.3",
       "version_date": "2026-12-13",
-      "next_version": "",
+      "next_version": "0.15.5",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -256,6 +256,12 @@
           "since": "0.15.3",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "The e-invoice readiness report also flags a company without its Arabic name",
+          "since": "0.15.4",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -267,7 +273,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.12.1",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -607,7 +613,7 @@
       "last_stage": "production",
       "version": "0.10.2",
       "version_date": "2026-12-12",
-      "next_version": "",
+      "next_version": "0.11.0",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -706,6 +712,12 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "Of several products for one name, the one with the oldest stock is taken",
+          "since": "0.11.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -773,7 +785,7 @@
       "last_stage": "production",
       "version": "0.26.0",
       "version_date": "2026-12-13",
-      "next_version": "",
+      "next_version": "0.27.0",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -986,6 +998,12 @@
           "since": "0.26.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Why This Item names the oldest stock and its date where the oldest stock decided the item",
+          "since": "0.27.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1687,7 +1705,7 @@
       "last_stage": "production",
       "version": "0.23.0",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.24.2",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1864,6 +1882,12 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "App icon shows the Bank Muscat emblem in its corner",
+          "since": "0.24.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1925,7 +1949,7 @@
       "last_stage": "staging",
       "version": "0.0.10",
       "version_date": "2026-12-12",
-      "next_version": "",
+      "next_version": "0.0.11",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -2002,6 +2026,26 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-14",
+      "tag": "OMAN",
+      "text": "New: The e-invoice readiness report also flags a company without its Arabic name (built)"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "ALIAS",
+      "text": "New: Of several products for one name, the one with the oldest stock is taken (built)"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "INTAKE",
+      "text": "New: Why This Item names the oldest stock and its date where the oldest stock decided the item (built)"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "BANKMCT",
+      "text": "New: App icon shows the Bank Muscat emblem in its corner (built)"
+    },
     {
       "date": "2026-12-14",
       "tag": "BANKMCT",
@@ -2281,26 +2325,6 @@
       "date": "2026-12-12",
       "tag": "TANDEM",
       "text": "Version 0.12.0 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "TANDEM",
-      "text": "A free replacement may be any product, not only one the customer bought: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "HAUL",
-      "text": "Version 0.8.1 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "HAUL",
-      "text": "Missing papers report also checks each truck's Vehicle Operating Card: now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "ALIAS",
-      "text": "Version 0.10.1 is in production"
     }
   ]
 }
