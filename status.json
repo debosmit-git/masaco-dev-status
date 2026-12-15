@@ -1888,6 +1888,18 @@
           "since": "0.24.2",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Statements also read from the bank's daily MT940 file",
+          "since": "0.25.0",
+          "state": "building",
+          "lane": "now"
+        },
+        {
+          "text": "Receiver for notifications from the bank, ready but switched off",
+          "since": "0.25.0",
+          "state": "building",
+          "lane": "now"
         }
       ]
     },
@@ -2058,6 +2070,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-15",
+      "tag": "BANKMCT",
+      "text": "New: Statements also read from the bank's daily MT940 file (being built)"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "BANKMCT",
+      "text": "New: Receiver for notifications from the bank, ready but switched off (being built)"
+    },
     {
       "date": "2026-12-15",
       "tag": "TANDEM",
@@ -2347,16 +2369,6 @@
       "date": "2026-12-13",
       "tag": "OMAN",
       "text": "New: A second person submits a supplier bill or payment even when it is made and submitted in one step (built)"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "INTAKE",
-      "text": "New: A handed-in invoice's review time ends at Approve where a second person submits it (built)"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "RAPID",
-      "text": "New: Ctrl+Enter only saves what a second person must submit (built)"
     }
   ]
 }
