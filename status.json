@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-14",
-  "checked": "2026-12-14",
+  "generated": "2026-12-15",
+  "checked": "2026-12-15",
   "stages": [
     {
       "key": "planned",
@@ -273,7 +273,7 @@
       "last_stage": "production",
       "version": "0.12.1",
       "version_date": "2026-12-14",
-      "next_version": "",
+      "next_version": "0.12.2",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -1613,7 +1613,7 @@
       "last_stage": "production",
       "version": "0.6.3",
       "version_date": "2026-12-12",
-      "next_version": "",
+      "next_version": "0.6.4",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1705,7 +1705,7 @@
       "last_stage": "production",
       "version": "0.24.2",
       "version_date": "2026-12-14",
-      "next_version": "",
+      "next_version": "0.24.3",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -2032,7 +2032,7 @@
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-14",
-      "next_version": "",
+      "next_version": "0.1.1",
       "slices_delivered": 1,
       "note": "The link to the e-invoicing provider waits for its API documents; until then nothing is sent",
       "features": [
