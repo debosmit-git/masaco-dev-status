@@ -1703,9 +1703,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.24.2",
-      "version_date": "2026-12-14",
-      "next_version": "0.24.3",
+      "version": "0.24.3",
+      "version_date": "2026-12-15",
+      "next_version": "",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -2030,9 +2030,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.1.0",
-      "version_date": "2026-12-14",
-      "next_version": "0.1.1",
+      "version": "0.1.1",
+      "version_date": "2026-12-15",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "The link to the e-invoicing provider waits for its API documents; until then nothing is sent",
       "features": [
@@ -2058,6 +2058,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-15",
+      "tag": "BANKMCT",
+      "text": "Version 0.24.3 is on the test system"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "FAWTARA",
+      "text": "Version 0.1.1 is on the test system"
+    },
     {
       "date": "2026-12-14",
       "tag": "FAWTARA",
@@ -2347,16 +2357,6 @@
       "date": "2026-12-12",
       "tag": "OMAN",
       "text": "Version 0.15.1 is in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "ALIAS",
-      "text": "Version 0.10.2 is in production"
     }
   ]
 }
