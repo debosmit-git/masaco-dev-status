@@ -2042,9 +2042,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.1.1",
-      "version_date": "2026-12-15",
-      "next_version": "0.2.0",
+      "version": "0.2.0",
+      "version_date": "2026-12-16",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2069,25 +2069,45 @@
         {
           "text": "Fawtara: each invoice goes to the e-invoicing provider with its buyer, and is filed only once",
           "since": "0.2.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fawtara: the provider's totals are checked against the invoice; a difference stops it for a person",
           "since": "0.2.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fawtara: the Tax Authority's answer is read back, by asking and by signed messages",
           "since": "0.2.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-15",
+      "tag": "FAWTARA",
+      "text": "Version 0.2.0 is on the test system"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "FAWTARA",
+      "text": "Fawtara: each invoice goes to the e-invoicing provider with its buyer, and is filed only once: now on the test system"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "FAWTARA",
+      "text": "Fawtara: the provider's totals are checked against the invoice; a difference stops it for a person: now on the test system"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "FAWTARA",
+      "text": "Fawtara: the Tax Authority's answer is read back, by asking and by signed messages: now on the test system"
+    },
     {
       "date": "2026-12-15",
       "tag": "BANKMCT",
@@ -2367,26 +2387,6 @@
       "date": "2026-12-13",
       "tag": "HAUL",
       "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips: now on the test system"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "FRESH",
-      "text": "A sale larger than its label takes the oldest labels by itself: now on the test system"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "OMAN",
-      "text": "New: A role for marking everyone's attendance in both companies, with no access to pay (built)"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "HAUL",
-      "text": "New: Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved (built)"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "HAUL",
-      "text": "New: A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips (built)"
     }
   ]
 }
