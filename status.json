@@ -271,9 +271,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.1",
-      "version_date": "2026-12-14",
-      "next_version": "0.12.2",
+      "version": "0.12.2",
+      "version_date": "2026-12-15",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -1611,9 +1611,9 @@
       "description": "Cheques received and issued, tracked until paid, beside the accounts",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.3",
-      "version_date": "2026-12-12",
-      "next_version": "0.6.4",
+      "version": "0.6.4",
+      "version_date": "2026-12-15",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2060,6 +2060,16 @@
   "activity": [
     {
       "date": "2026-12-15",
+      "tag": "TANDEM",
+      "text": "Version 0.12.2 is in production"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "CHEQUE",
+      "text": "Version 0.6.4 is in production"
+    },
+    {
+      "date": "2026-12-15",
       "tag": "BANKMCT",
       "text": "Version 0.24.3 is on the test system"
     },
@@ -2347,16 +2357,6 @@
       "date": "2026-12-13",
       "tag": "RAPID",
       "text": "New: Ctrl+Enter only saves what a second person must submit (built)"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "LOCATE",
-      "text": "New: Each address keeps a change history, so an earlier map pin stays visible (built)"
-    },
-    {
-      "date": "2026-12-12",
-      "tag": "OMAN",
-      "text": "Version 0.15.1 is in production"
     }
   ]
 }
