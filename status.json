@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.5",
       "version_date": "2026-12-14",
-      "next_version": "",
+      "next_version": "0.15.6",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -1703,8 +1703,8 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.25.0",
+      "version_date": "2026-12-15",
       "next_version": "",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
@@ -1712,163 +1712,163 @@
         {
           "text": "Balances and statements read into the ERP's bank transactions",
           "since": "0.1.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Statement lines already in the ERP are never read in twice",
           "since": "0.1.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Nightly read, and reads during the day within a monthly allowance",
           "since": "0.1.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Log of every request, with a warning before the allowance runs out",
           "since": "0.1.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Settings, workspace and health checks, off until switched on",
           "since": "0.1.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Supplier payments sent from the ERP after a second person approves",
           "since": "0.2.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Bills, tax payments and card payments sent the same way",
           "since": "0.3.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Standing orders and direct debits prepared and approved in the ERP",
           "since": "0.4.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Payment requests to customers, with a draft receipt when the customer pays",
           "since": "0.5.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Both companies on the bank link, each with its own accounts and approvals",
           "since": "0.5.1",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "An owner also approves payments above each company's set limit",
           "since": "0.6.1",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Payments to suppliers abroad sent from the ERP, through the same approvals",
           "since": "0.7.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Exchange rate and charges of each overseas payment recorded for the accounts",
           "since": "0.7.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Bank fees checked against the agreed fee schedule",
           "since": "0.8.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Overdraft use and interest shown each day, with each company's cash position",
           "since": "0.9.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Reminder before a payment waiting for approval at the bank expires",
           "since": "0.10.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Incoming payments not yet matched, listed for follow-up",
           "since": "0.12.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Accounts with no recent activity listed, with their fees",
           "since": "0.13.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A failed standing-order payment reported the same day, to pay it another way",
           "since": "0.15.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Daily cash position across accounts and companies",
           "since": "0.16.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Charges on overseas payments shown per supplier, by who pays them",
           "since": "0.17.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Calls to the bank each month, to choose the right subscription level",
           "since": "0.18.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Monthly cost of each way customers pay: card, cash, cheque and payment request",
           "since": "0.19.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Payment between the two companies for each period invoice, with a draft receipt",
           "since": "0.20.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Quarterly VAT payment drafted from the VAT return, through the same approvals",
           "since": "0.21.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Alerts also posted to an internal chat group, with a link to the record",
           "since": "0.22.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Draft entry clearing the quarter's VAT once the bank has paid it, once the bank link is live",
           "since": "0.23.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
@@ -1886,19 +1886,19 @@
         {
           "text": "App icon shows the Bank Muscat emblem in its corner",
           "since": "0.24.2",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Statements also read from the bank's daily MT940 file",
           "since": "0.25.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Receiver for notifications from the bank, ready but switched off",
           "since": "0.25.0",
-          "state": "building",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2044,9 +2044,9 @@
       "last_stage": "production",
       "version": "0.1.1",
       "version_date": "2026-12-15",
-      "next_version": "",
-      "slices_delivered": 1,
-      "note": "The link to the e-invoicing provider waits for its API documents; until then nothing is sent",
+      "next_version": "0.2.0",
+      "slices_delivered": 2,
+      "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
         {
           "text": "Fawtara: sales invoices and credit notes queue for the e-invoicing provider, never sent twice",
@@ -2065,11 +2065,54 @@
           "since": "0.1.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Fawtara: each invoice goes to the e-invoicing provider with its buyer, and is filed only once",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fawtara: the provider's totals are checked against the invoice; a difference stops it for a person",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fawtara: the Tax Authority's answer is read back, by asking and by signed messages",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-15",
+      "tag": "BANKMCT",
+      "text": "Version 0.25.0 is on the test system"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "BANKMCT",
+      "text": "30 features now on the test system"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "FAWTARA",
+      "text": "New: Fawtara: each invoice goes to the e-invoicing provider with its buyer, and is filed only once (built)"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "FAWTARA",
+      "text": "New: Fawtara: the provider's totals are checked against the invoice; a difference stops it for a person (built)"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "FAWTARA",
+      "text": "New: Fawtara: the Tax Authority's answer is read back, by asking and by signed messages (built)"
+    },
     {
       "date": "2026-12-15",
       "tag": "BANKMCT",
@@ -2344,31 +2387,6 @@
       "date": "2026-12-13",
       "tag": "HAUL",
       "text": "New: A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips (built)"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "FRESH",
-      "text": "New: A sale larger than its label takes the oldest labels by itself (built)"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "OMAN",
-      "text": "A second person submits a supplier bill or payment even when it is made and submitted in one step: now on the test system"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "INTAKE",
-      "text": "A handed-in invoice's review time ends at Approve where a second person submits it: now on the test system"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "RAPID",
-      "text": "Ctrl+Enter only saves what a second person must submit: now on the test system"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "LOCATE",
-      "text": "Each address keeps a change history, so an earlier map pin stays visible: now on the test system"
     }
   ]
 }
