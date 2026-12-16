@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.5",
       "version_date": "2026-12-14",
-      "next_version": "0.15.6",
+      "next_version": "0.15.7",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -262,6 +262,12 @@
           "since": "0.15.4",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "The e-invoice readiness report also flags items the e-invoice cannot send with no VAT",
+          "since": "0.15.7",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2090,6 +2096,11 @@
   "activity": [
     {
       "date": "2026-12-16",
+      "tag": "OMAN",
+      "text": "New: The e-invoice readiness report also flags items the e-invoice cannot send with no VAT (built)"
+    },
+    {
+      "date": "2026-12-16",
       "tag": "FAWTARA",
       "text": "Version 0.2.1 is on the test system"
     },
@@ -2382,11 +2393,6 @@
       "date": "2026-12-13",
       "tag": "OMAN",
       "text": "A role for marking everyone's attendance in both companies, with no access to pay: now on the test system"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "HAUL",
-      "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved: now on the test system"
     }
   ]
 }
