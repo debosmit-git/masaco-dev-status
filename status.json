@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-15",
-  "checked": "2026-12-15",
+  "generated": "2026-12-16",
+  "checked": "2026-12-16",
   "stages": [
     {
       "key": "planned",
@@ -2042,9 +2042,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "version_date": "2026-12-16",
-      "next_version": "0.2.1",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2088,6 +2088,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-16",
+      "tag": "FAWTARA",
+      "text": "Version 0.2.1 is on the test system"
+    },
     {
       "date": "2026-12-15",
       "tag": "FAWTARA",
@@ -2382,11 +2387,6 @@
       "date": "2026-12-13",
       "tag": "HAUL",
       "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved: now on the test system"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "HAUL",
-      "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips: now on the test system"
     }
   ]
 }
