@@ -2106,7 +2106,7 @@
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-17",
-      "next_version": "0.1.1",
+      "next_version": "0.1.2",
       "slices_delivered": 1,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
