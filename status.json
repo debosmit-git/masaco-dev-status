@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "checked": "2026-12-17",
   "stages": [
     {
@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.15.5",
-      "version_date": "2026-12-14",
-      "next_version": "0.15.7",
+      "version": "0.15.7",
+      "version_date": "2026-12-16",
+      "next_version": "",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -266,8 +266,8 @@
         {
           "text": "The e-invoice readiness report also flags items the e-invoice cannot send with no VAT",
           "since": "0.15.7",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2095,6 +2095,16 @@
   ],
   "activity": [
     {
+      "date": "2026-12-17",
+      "tag": "OMAN",
+      "text": "Version 0.15.7 is in production"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "OMAN",
+      "text": "The e-invoice readiness report also flags items the e-invoice cannot send with no VAT: now in production"
+    },
+    {
       "date": "2026-12-16",
       "tag": "OMAN",
       "text": "The e-invoice readiness report also flags items the e-invoice cannot send with no VAT: now on the test system"
@@ -2383,16 +2393,6 @@
       "date": "2026-12-14",
       "tag": "FRESH",
       "text": "A sale larger than its label takes the oldest labels by itself: now in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "LOCATE",
-      "text": "Version 0.2.1 is in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "LOCATE",
-      "text": "Each address keeps a change history, so an earlier map pin stays visible: now in production"
     }
   ]
 }
