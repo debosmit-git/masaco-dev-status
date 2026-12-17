@@ -279,7 +279,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-15",
-      "next_version": "",
+      "next_version": "0.13.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -402,6 +402,12 @@
           "since": "0.12.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Losses by product: goods written off at hypermarket counters count too, each under its reason",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2100,7 +2106,7 @@
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-17",
-      "next_version": "",
+      "next_version": "0.1.1",
       "slices_delivered": 1,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2132,6 +2138,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-17",
+      "tag": "TANDEM",
+      "text": "New: Losses by product: goods written off at hypermarket counters count too, each under its reason (built)"
+    },
     {
       "date": "2026-12-17",
       "tag": "COUNTER",
@@ -2426,11 +2437,6 @@
       "date": "2026-12-14",
       "tag": "INTAKE",
       "text": "A handed-in invoice's review time ends at Approve where a second person submits it: now in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "RAPID",
-      "text": "Version 0.10.0 is in production"
     }
   ]
 }
