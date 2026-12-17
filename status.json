@@ -2096,7 +2096,7 @@
       "tag": "COUNTER",
       "group": "product",
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
-      "stage": "merged",
+      "stage": "staging",
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-17",
@@ -2107,31 +2107,41 @@
         {
           "text": "Counters: each hypermarket branch gets its own store place for the goods kept on its counter",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Counters: a hypermarket's sales report becomes a draft sales invoice from that counter's stock",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Counters: goods thrown away at a counter are written off with a reason",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Counters: a settlement view puts goods sent, sold and the share beside the hypermarket's statement",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-17",
+      "tag": "COUNTER",
+      "text": "Now on the test system, version 0.1.0"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "COUNTER",
+      "text": "4 features now on the test system"
+    },
     {
       "date": "2026-12-17",
       "tag": "COUNTER",
@@ -2421,16 +2431,6 @@
       "date": "2026-12-14",
       "tag": "RAPID",
       "text": "Version 0.10.0 is in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "RAPID",
-      "text": "Ctrl+Enter only saves what a second person must submit: now in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "FRESH",
-      "text": "Version 0.10.1 is in production"
     }
   ]
 }
