@@ -406,7 +406,7 @@
         {
           "text": "Losses by product: goods written off at hypermarket counters count too, each under its reason",
           "since": "0.13.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2104,9 +2104,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.1.0",
-      "version_date": "2026-12-17",
-      "next_version": "0.1.2",
+      "version": "0.1.2",
+      "version_date": "2026-12-18",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2138,6 +2138,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-17",
+      "tag": "TANDEM",
+      "text": "Losses by product: goods written off at hypermarket counters count too, each under its reason: now on the test system"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "COUNTER",
+      "text": "Version 0.1.2 is on the test system"
+    },
     {
       "date": "2026-12-17",
       "tag": "TANDEM",
@@ -2427,16 +2437,6 @@
       "date": "2026-12-14",
       "tag": "HAUL",
       "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips: now in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "INTAKE",
-      "text": "Version 0.26.0 is in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "INTAKE",
-      "text": "A handed-in invoice's review time ends at Approve where a second person submits it: now in production"
     }
   ]
 }
