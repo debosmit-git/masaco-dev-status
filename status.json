@@ -797,7 +797,7 @@
       "last_stage": "production",
       "version": "0.27.1",
       "version_date": "2026-12-14",
-      "next_version": "",
+      "next_version": "0.28.0",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1016,6 +1016,12 @@
           "since": "0.27.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Doc Intake: reads a hypermarket's sales report and drafts a Counter Sales Report to check",
+          "since": "0.28.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2056,7 +2062,7 @@
       "last_stage": "production",
       "version": "0.2.1",
       "version_date": "2026-12-16",
-      "next_version": "",
+      "next_version": "0.2.2",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2106,7 +2112,7 @@
       "last_stage": "production",
       "version": "0.2.0",
       "version_date": "2026-12-18",
-      "next_version": "",
+      "next_version": "0.3.0",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2145,11 +2151,27 @@
           "since": "0.2.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Counter Sales: Doc Intake can draft a hypermarket's sales report for a branch and period",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-18",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake: reads a hypermarket's sales report and drafts a Counter Sales Report to check (built)"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "New: Counter Sales: Doc Intake can draft a hypermarket's sales report for a branch and period (built)"
+    },
     {
       "date": "2026-12-18",
       "tag": "COUNTER",
@@ -2439,16 +2461,6 @@
       "date": "2026-12-14",
       "tag": "RAPID",
       "text": "TallyPrime's keys; Ctrl+A accepts, Ctrl+Enter opens a filled party or item: now on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "RAPID",
-      "text": "New: TallyPrime's keys; Ctrl+A accepts, Ctrl+Enter opens a filled party or item (built)"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "OMAN",
-      "text": "Version 0.15.3 is in production"
     }
   ]
 }
