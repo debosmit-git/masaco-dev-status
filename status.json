@@ -2110,9 +2110,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.1",
-      "version_date": "2026-12-18",
-      "next_version": "0.5.0",
+      "version": "0.5.0",
+      "version_date": "2026-12-19",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2185,13 +2185,23 @@
         {
           "text": "Counter Restock: what to send to each hypermarket counter, with draft transfers",
           "since": "0.5.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "Version 0.5.0 is on the test system"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "Counter Restock: what to send to each hypermarket counter, with draft transfers: now on the test system"
+    },
     {
       "date": "2026-12-18",
       "tag": "COUNTER",
@@ -2481,16 +2491,6 @@
       "date": "2026-12-14",
       "tag": "ALIAS",
       "text": "Of several products for one name, the one with the oldest stock is taken: now on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "INTAKE",
-      "text": "Why This Item names the oldest stock and its date where the oldest stock decided the item: now on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "BANKMCT",
-      "text": "Version 0.24.2 is on the test system"
     }
   ]
 }
