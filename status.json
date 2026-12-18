@@ -2112,7 +2112,7 @@
       "last_stage": "production",
       "version": "0.3.0",
       "version_date": "2026-12-18",
-      "next_version": "",
+      "next_version": "0.4.1",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2157,11 +2157,40 @@
           "since": "0.3.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Counter Count: Get Items shows as soon as a branch is chosen on a new count",
+          "since": "0.3.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Counters to Follow Up: a report of overdue sales reports and counts, drafts and stock on each counter",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A weekly email of Counters to Follow Up per company, off by default",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Counter sales reports are invoiced at the hypermarket's reported price; the price list fills a missing price",
+          "since": "0.4.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "4 features added to the list"
+    },
     {
       "date": "2026-12-18",
       "tag": "INTAKE",
@@ -2456,11 +2485,6 @@
       "date": "2026-12-14",
       "tag": "OMAN",
       "text": "New: The e-invoice readiness report also flags a company without its Arabic name (built)"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "ALIAS",
-      "text": "New: Of several products for one name, the one with the oldest stock is taken (built)"
     }
   ]
 }
