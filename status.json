@@ -2110,9 +2110,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.3.0",
+      "version": "0.4.1",
       "version_date": "2026-12-18",
-      "next_version": "0.4.1",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2161,31 +2161,41 @@
         {
           "text": "Counter Count: Get Items shows as soon as a branch is chosen on a new count",
           "since": "0.3.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Counters to Follow Up: a report of overdue sales reports and counts, drafts and stock on each counter",
           "since": "0.4.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A weekly email of Counters to Follow Up per company, off by default",
           "since": "0.4.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Counter sales reports are invoiced at the hypermarket's reported price; the price list fills a missing price",
           "since": "0.4.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "Version 0.4.1 is on the test system"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "4 features now on the test system"
+    },
     {
       "date": "2026-12-18",
       "tag": "COUNTER",
@@ -2475,16 +2485,6 @@
       "date": "2026-12-14",
       "tag": "BANKMCT",
       "text": "App icon shows the Bank Muscat emblem in its corner: now on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "SEED",
-      "text": "Version 0.0.11 is on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "OMAN",
-      "text": "New: The e-invoice readiness report also flags a company without its Arabic name (built)"
     }
   ]
 }
