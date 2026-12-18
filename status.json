@@ -1020,7 +1020,7 @@
         {
           "text": "Doc Intake: reads a hypermarket's sales report and drafts a Counter Sales Report to check",
           "since": "0.28.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2060,9 +2060,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.2.1",
-      "version_date": "2026-12-16",
-      "next_version": "0.2.2",
+      "version": "0.2.2",
+      "version_date": "2026-12-18",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2110,9 +2110,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "version_date": "2026-12-18",
-      "next_version": "0.3.0",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2155,13 +2155,33 @@
         {
           "text": "Counter Sales: Doc Intake can draft a hypermarket's sales report for a branch and period",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-18",
+      "tag": "INTAKE",
+      "text": "Doc Intake: reads a hypermarket's sales report and drafts a Counter Sales Report to check: now on the test system"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "FAWTARA",
+      "text": "Version 0.2.2 is on the test system"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "Version 0.3.0 is on the test system"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "Counter Sales: Doc Intake can draft a hypermarket's sales report for a branch and period: now on the test system"
+    },
     {
       "date": "2026-12-18",
       "tag": "INTAKE",
@@ -2441,26 +2461,6 @@
       "date": "2026-12-14",
       "tag": "ALIAS",
       "text": "New: Of several products for one name, the one with the oldest stock is taken (built)"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "INTAKE",
-      "text": "New: Why This Item names the oldest stock and its date where the oldest stock decided the item (built)"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "BANKMCT",
-      "text": "New: App icon shows the Bank Muscat emblem in its corner (built)"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "BANKMCT",
-      "text": "8 features added to the list"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "RAPID",
-      "text": "TallyPrime's keys; Ctrl+A accepts, Ctrl+Enter opens a filled party or item: now on the test system"
     }
   ]
 }
