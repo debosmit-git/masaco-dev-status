@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "checked": "2026-12-18",
   "stages": [
     {
@@ -2106,8 +2106,8 @@
       "last_stage": "production",
       "version": "0.1.2",
       "version_date": "2026-12-18",
-      "next_version": "",
-      "slices_delivered": 1,
+      "next_version": "0.2.0",
+      "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
         {
@@ -2133,11 +2133,33 @@
           "since": "0.1.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Counters: a count of the counter writes off what is short, with a reason, and takes in what is found",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Counters: a warning when a counter is counted before its sales are reported",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "New: Counters: a count of the counter writes off what is short, with a reason, and takes in what is found (built)"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "New: Counters: a warning when a counter is counted before its sales are reported (built)"
+    },
     {
       "date": "2026-12-17",
       "tag": "TANDEM",
@@ -2427,16 +2449,6 @@
       "date": "2026-12-14",
       "tag": "HAUL",
       "text": "Version 0.9.0 is in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "HAUL",
-      "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved: now in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "HAUL",
-      "text": "A submitted delivery trip keeps its stops' positions and depot, so moved pins don't change past trips: now in production"
     }
   ]
 }
