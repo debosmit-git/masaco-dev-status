@@ -2104,9 +2104,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "version_date": "2026-12-18",
-      "next_version": "0.2.0",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2137,19 +2137,34 @@
         {
           "text": "Counters: a count of the counter writes off what is short, with a reason, and takes in what is found",
           "since": "0.2.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Counters: a warning when a counter is counted before its sales are reported",
           "since": "0.2.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "Version 0.2.0 is on the test system"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "Counters: a count of the counter writes off what is short, with a reason, and takes in what is found: now on the test system"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "COUNTER",
+      "text": "Counters: a warning when a counter is counted before its sales are reported: now on the test system"
+    },
     {
       "date": "2026-12-18",
       "tag": "COUNTER",
@@ -2434,21 +2449,6 @@
       "date": "2026-12-14",
       "tag": "OMAN",
       "text": "Version 0.15.3 is in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "OMAN",
-      "text": "A second person submits a supplier bill or payment even when it is made and submitted in one step: now in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "OMAN",
-      "text": "A role for marking everyone's attendance in both companies, with no access to pay: now in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "HAUL",
-      "text": "Version 0.9.0 is in production"
     }
   ]
 }
