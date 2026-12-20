@@ -1723,7 +1723,7 @@
       "last_stage": "production",
       "version": "0.26.0",
       "version_date": "2026-12-20",
-      "next_version": "",
+      "next_version": "0.27.0",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1942,6 +1942,24 @@
           "since": "0.26.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Bank Muscat: the menu is in groups (Pay, Collect, Accounts, Reports) with short names",
+          "since": "0.27.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank Muscat: the home page shows payments and mandates waiting for a person, then balances",
+          "since": "0.27.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank Muscat: each status shows in a colour: red problem, orange waiting, green done",
+          "since": "0.27.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2086,7 +2104,7 @@
       "last_stage": "production",
       "version": "0.2.3",
       "version_date": "2026-12-20",
-      "next_version": "",
+      "next_version": "0.2.4",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2125,6 +2143,24 @@
           "since": "0.2.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "E-invoices: an invoice cancelled in the ERP is withdrawn at the provider too, so it can't be sent later",
+          "since": "0.2.4",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: after the provider refuses to file an invoice, staff can send the same invoice again",
+          "since": "0.2.4",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: a refusal shows the rule it broke, such as PINT-OM-05",
+          "since": "0.2.4",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2136,7 +2172,7 @@
       "last_stage": "production",
       "version": "0.6.0",
       "version_date": "2026-12-20",
-      "next_version": "",
+      "next_version": "0.9.1",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2217,11 +2253,74 @@
           "since": "0.6.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: goods on a draft invoice are no longer counted as stock or written off twice",
+          "since": "0.7.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Counter Delivery Note: a paper to sign for goods sent to a hypermarket counter or taken back",
+          "since": "0.8.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: load a sales report or a count from an Excel or CSV file, with a preview first",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-20",
+      "tag": "BANKMCT",
+      "text": "New: Bank Muscat: the menu is in groups (Pay, Collect, Accounts, Reports) with short names (built)"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "BANKMCT",
+      "text": "New: Bank Muscat: the home page shows payments and mandates waiting for a person, then balances (built)"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "BANKMCT",
+      "text": "New: Bank Muscat: each status shows in a colour: red problem, orange waiting, green done (built)"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: an invoice cancelled in the ERP is withdrawn at the provider too, so it can't be sent later (built)"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: after the provider refuses to file an invoice, staff can send the same invoice again (built)"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: a refusal shows the rule it broke, such as PINT-OM-05 (built)"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: goods on a draft invoice are no longer counted as stock or written off twice (built)"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "COUNTER",
+      "text": "New: Counter Delivery Note: a paper to sign for goods sent to a hypermarket counter or taken back (built)"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: load a sales report or a count from an Excel or CSV file, with a preview first (built)"
+    },
     {
       "date": "2026-12-20",
       "tag": "BANKMCT",
@@ -2476,51 +2575,6 @@
       "date": "2026-12-15",
       "tag": "FAWTARA",
       "text": "Version 0.1.1 is on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "FAWTARA",
-      "text": "Now on the test system, version 0.1.0"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "FAWTARA",
-      "text": "Fawtara: sales invoices and credit notes queue for the e-invoicing provider, never sent twice: now on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "FAWTARA",
-      "text": "Fawtara: a refused e-invoice shows its reasons on the invoice, ready to fix and send again: now on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "FAWTARA",
-      "text": "Fawtara: a morning list of e-invoices refused or not accepted in time: now on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "OMAN",
-      "text": "Version 0.15.5 is in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "OMAN",
-      "text": "The e-invoice readiness report also flags a company without its Arabic name: now in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "TANDEM",
-      "text": "Version 0.12.1 is in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "ALIAS",
-      "text": "Version 0.11.0 is in production"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "ALIAS",
-      "text": "Of several products for one name, the one with the oldest stock is taken: now in production"
     }
   ]
 }
