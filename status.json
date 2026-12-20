@@ -2102,9 +2102,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "version_date": "2026-12-21",
-      "next_version": "0.2.5",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2165,7 +2165,7 @@
         {
           "text": "E-invoicing: messages from the provider are now accepted on servers whose clock runs on UTC",
           "since": "0.2.5",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2282,6 +2282,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-20",
+      "tag": "FAWTARA",
+      "text": "Version 0.2.5 is on the test system"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "FAWTARA",
+      "text": "E-invoicing: messages from the provider are now accepted on servers whose clock runs on UTC: now on the test system"
+    },
     {
       "date": "2026-12-20",
       "tag": "FAWTARA",
@@ -2571,16 +2581,6 @@
       "date": "2026-12-15",
       "tag": "FAWTARA",
       "text": "Version 0.2.0 is on the test system"
-    },
-    {
-      "date": "2026-12-15",
-      "tag": "FAWTARA",
-      "text": "Fawtara: each invoice goes to the e-invoicing provider with its buyer, and is filed only once: now on the test system"
-    },
-    {
-      "date": "2026-12-15",
-      "tag": "FAWTARA",
-      "text": "Fawtara: the provider's totals are checked against the invoice; a difference stops it for a person: now on the test system"
     }
   ]
 }
