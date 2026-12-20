@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "checked": "2026-12-20",
   "stages": [
     {
@@ -1723,7 +1723,7 @@
       "last_stage": "production",
       "version": "0.25.0",
       "version_date": "2026-12-15",
-      "next_version": "",
+      "next_version": "0.26.0",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -1918,6 +1918,30 @@
           "since": "0.25.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Approved supplier payments go to the bank from 2 PM by default, after the branches close",
+          "since": "0.26.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The account balance is checked before payments go out; if it falls short, they wait and managers are told",
+          "since": "0.26.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Payments already sent but not yet paid are counted, so two batches cannot rely on the same money",
+          "since": "0.26.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Held payments are checked again every hour from the sending time, or a manager can send them anyway",
+          "since": "0.26.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2062,7 +2086,7 @@
       "last_stage": "production",
       "version": "0.2.2",
       "version_date": "2026-12-18",
-      "next_version": "",
+      "next_version": "0.2.3",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2112,7 +2136,7 @@
       "last_stage": "production",
       "version": "0.5.0",
       "version_date": "2026-12-19",
-      "next_version": "",
+      "next_version": "0.6.0",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2187,11 +2211,27 @@
           "since": "0.5.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Counter Profit: what each product earns on each hypermarket counter, after the share and losses",
+          "since": "0.6.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-20",
+      "tag": "BANKMCT",
+      "text": "4 features added to the list"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "COUNTER",
+      "text": "New: Counter Profit: what each product earns on each hypermarket counter, after the share and losses (built)"
+    },
     {
       "date": "2026-12-18",
       "tag": "COUNTER",
@@ -2481,16 +2521,6 @@
       "date": "2026-12-14",
       "tag": "FAWTARA",
       "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "OMAN",
-      "text": "The e-invoice readiness report also flags a company without its Arabic name: now on the test system"
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "ALIAS",
-      "text": "Of several products for one name, the one with the oldest stock is taken: now on the test system"
     }
   ]
 }
