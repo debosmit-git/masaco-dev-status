@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.7",
       "version_date": "2026-12-16",
-      "next_version": "",
+      "next_version": "0.16.0",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -268,6 +268,12 @@
           "since": "0.15.7",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Oman Base's menu is in groups with short names, and its home page starts with work to do",
+          "since": "0.16.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -279,7 +285,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-15",
-      "next_version": "0.13.0",
+      "next_version": "0.14.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -408,6 +414,12 @@
           "since": "0.13.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Tandem Trade: grouped menu with short names, and a home page of the work waiting to be confirmed",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -419,7 +431,7 @@
       "last_stage": "production",
       "version": "0.9.0",
       "version_date": "2026-12-13",
-      "next_version": "0.9.1",
+      "next_version": "0.10.0",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -620,6 +632,12 @@
           "since": "0.9.1",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Haul Fleet: menu in five groups, and a home page that starts with waiting work",
+          "since": "0.10.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -631,7 +649,7 @@
       "last_stage": "production",
       "version": "0.11.0",
       "version_date": "2026-12-14",
-      "next_version": "0.11.1",
+      "next_version": "0.12.0",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -742,6 +760,12 @@
           "since": "0.11.1",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -809,7 +833,7 @@
       "last_stage": "production",
       "version": "0.27.1",
       "version_date": "2026-12-14",
-      "next_version": "0.28.0",
+      "next_version": "0.29.0",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1034,6 +1058,12 @@
           "since": "0.28.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "The home page starts with the documents, drafts, mails and prices that wait for a person",
+          "since": "0.29.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1045,7 +1075,7 @@
       "last_stage": "production",
       "version": "0.8.3",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.9.0",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1144,6 +1174,12 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "Partner Portal: a home page that counts what waits for a person, and shorter menu names",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1393,7 +1429,7 @@
       "last_stage": "production",
       "version": "0.10.1",
       "version_date": "2026-12-13",
-      "next_version": "",
+      "next_version": "0.11.0",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1558,6 +1594,18 @@
           "since": "0.10.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age",
+          "since": "0.10.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Menu in groups, and a home page that starts with stock past or near its shelf life and loads ready",
+          "since": "0.11.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1655,7 +1703,7 @@
       "last_stage": "production",
       "version": "0.6.4",
       "version_date": "2026-12-15",
-      "next_version": "",
+      "next_version": "0.7.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1736,6 +1784,12 @@
           "since": "0.6.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Cheque Register: a grouped menu with short names, and a home page that starts with the work that waits",
+          "since": "0.7.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2134,7 +2188,7 @@
       "last_stage": "production",
       "version": "0.2.5",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.3.0",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2197,6 +2251,24 @@
           "since": "0.2.5",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "E-invoices: the menu uses short names, such as E-invoices, Companies and Calls to Provider",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: the home page counts refused, late and not yet accepted invoices, and each number opens its list",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: the same status colours as the other apps; red means someone must fix it",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2208,7 +2280,7 @@
       "last_stage": "production",
       "version": "0.9.2",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.10.0",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2313,11 +2385,82 @@
           "since": "0.9.2",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: a shorter, grouped menu, and a home page that starts with the work that waits",
+          "since": "0.10.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-21",
+      "tag": "OMAN",
+      "text": "New: Oman Base's menu is in groups with short names, and its home page starts with work to do (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "TANDEM",
+      "text": "New: Tandem Trade: grouped menu with short names, and a home page of the work waiting to be confirmed (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "HAUL",
+      "text": "New: Haul Fleet: menu in five groups, and a home page that starts with waiting work (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "ALIAS",
+      "text": "New: Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "INTAKE",
+      "text": "New: The home page starts with the documents, drafts, mails and prices that wait for a person (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: a home page that counts what waits for a person, and shorter menu names (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FRESH",
+      "text": "New: Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FRESH",
+      "text": "New: Menu in groups, and a home page that starts with stock past or near its shelf life and loads ready (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: a grouped menu with short names, and a home page that starts with the work that waits (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: the menu uses short names, such as E-invoices, Companies and Calls to Provider (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: the home page counts refused, late and not yet accepted invoices, and each number opens its list (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: the same status colours as the other apps; red means someone must fix it (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: a shorter, grouped menu, and a home page that starts with the work that waits (built)"
+    },
     {
       "date": "2026-12-21",
       "tag": "HAUL",
@@ -2552,71 +2695,6 @@
       "date": "2026-12-18",
       "tag": "COUNTER",
       "text": "New: Counter Restock: what to send to each hypermarket counter, with draft transfers (built)"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "Version 0.4.1 is on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "INTAKE",
-      "text": "Doc Intake: reads a hypermarket's sales report and drafts a Counter Sales Report to check: now on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "FAWTARA",
-      "text": "Version 0.2.2 is on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "Version 0.3.0 is on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "Counter Sales: Doc Intake can draft a hypermarket's sales report for a branch and period: now on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake: reads a hypermarket's sales report and drafts a Counter Sales Report to check (built)"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "New: Counter Sales: Doc Intake can draft a hypermarket's sales report for a branch and period (built)"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "Version 0.2.0 is on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "Counters: a count of the counter writes off what is short, with a reason, and takes in what is found: now on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "Counters: a warning when a counter is counted before its sales are reported: now on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "New: Counters: a count of the counter writes off what is short, with a reason, and takes in what is found (built)"
     }
   ]
 }
