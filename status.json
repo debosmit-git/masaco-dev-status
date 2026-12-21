@@ -424,7 +424,7 @@
         {
           "text": "Tandem home page: each number opens its report with the pair and dates filled in",
           "since": "0.14.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2312,9 +2312,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "version_date": "2026-12-21",
-      "next_version": "0.4.0",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2399,19 +2399,19 @@
         {
           "text": "A refused e-invoice says in plain words what to fix, with links to the records",
           "since": "0.4.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "An e-invoice waiting for an answer or a retry shows in blue on the invoice, not orange",
           "since": "0.4.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The list of calls to the provider shows each outcome once",
           "since": "0.4.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2422,9 +2422,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "version_date": "2026-12-21",
-      "next_version": "0.11.0",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2539,13 +2539,48 @@
         {
           "text": "Hypermarket counters: the home page names its company, and a second person can confirm write-offs",
           "since": "0.11.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-21",
+      "tag": "TANDEM",
+      "text": "Tandem home page: each number opens its report with the pair and dates filled in: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "Version 0.4.0 is on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "A refused e-invoice says in plain words what to fix, with links to the records: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "An e-invoice waiting for an answer or a retry shows in blue on the invoice, not orange: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "The list of calls to the provider shows each outcome once: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "COUNTER",
+      "text": "Version 0.11.0 is on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "COUNTER",
+      "text": "Hypermarket counters: the home page names its company, and a second person can confirm write-offs: now on the test system"
+    },
     {
       "date": "2026-12-21",
       "tag": "TANDEM",
@@ -2810,41 +2845,6 @@
       "date": "2026-12-21",
       "tag": "ALIAS",
       "text": "New: Oldest stock first picks the right product after an opening count or a stock count (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: shorter names in the side menu (Profiles, Settings, Entry Times) (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "LOCATE",
-      "text": "New: Customer Locations: the home page counts branches with no pin, code or manager; shorter menu names (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "HELPLINK",
-      "text": "New: Help links: the hypermarket counter screens open their own page in the staff manual (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: counts include opening stock and wait for sales reports still in draft (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "Version 0.2.5 is on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "E-invoicing: messages from the provider are now accepted on servers whose clock runs on UTC: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "New: E-invoicing: messages from the provider are now accepted on servers whose clock runs on UTC (built)"
     }
   ]
 }
