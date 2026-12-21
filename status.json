@@ -1818,7 +1818,7 @@
         {
           "text": "Cheque Register: the Due Soon numbers open their list with the right dates",
           "since": "0.7.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2428,9 +2428,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.11.0",
+      "version": "0.11.1",
       "version_date": "2026-12-21",
-      "next_version": "0.11.1",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2552,6 +2552,16 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-21",
+      "tag": "CHEQUE",
+      "text": "Cheque Register: the Due Soon numbers open their list with the right dates: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "COUNTER",
+      "text": "Version 0.11.1 is on the test system"
+    },
     {
       "date": "2026-12-21",
       "tag": "CHEQUE",
@@ -2841,16 +2851,6 @@
       "date": "2026-12-21",
       "tag": "COUNTER",
       "text": "Version 0.9.2 is on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: counts include opening stock and wait for sales reports still in draft: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "HAUL",
-      "text": "New: Spare Parts on Hand counts opening stock and stock counts (built)"
     }
   ]
 }
