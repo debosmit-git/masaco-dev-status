@@ -1610,13 +1610,13 @@
         {
           "text": "Labels for goods kept long print from a delivery or a stock count, with a code to scan",
           "since": "0.12.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The home page says which company's stock its numbers count",
           "since": "0.12.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1708,7 +1708,7 @@
         {
           "text": "Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off",
           "since": "0.3.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1806,7 +1806,7 @@
         {
           "text": "Cheque Register: a grouped menu, a home page that starts with waiting work, and late given cheques counted",
           "since": "0.7.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2519,6 +2519,26 @@
     {
       "date": "2026-12-21",
       "tag": "FRESH",
+      "text": "Labels for goods kept long print from a delivery or a stock count, with a code to scan: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FRESH",
+      "text": "The home page says which company's stock its numbers count: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "LOCATE",
+      "text": "Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "CHEQUE",
+      "text": "Cheque Register: a grouped menu, a home page that starts with waiting work, and late given cheques counted: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FRESH",
       "text": "New: Labels for goods kept long print from a delivery or a stock count, with a code to scan (built)"
     },
     {
@@ -2795,26 +2815,6 @@
       "date": "2026-12-20",
       "tag": "FAWTARA",
       "text": "Version 0.2.4 is on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "E-invoices: an invoice cancelled in the ERP is withdrawn at the provider too, so it can't be sent later: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "E-invoices: after the provider refuses to file an invoice, staff can send the same invoice again: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "E-invoices: a refusal shows the rule it broke, such as PINT-OM-05: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "Version 0.9.1 is on the test system"
     }
   ]
 }
