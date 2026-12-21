@@ -1429,7 +1429,7 @@
       "last_stage": "production",
       "version": "0.10.1",
       "version_date": "2026-12-13",
-      "next_version": "0.11.0",
+      "next_version": "0.12.0",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1606,6 +1606,18 @@
           "since": "0.11.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Labels for goods kept long print from a delivery or a stock count, with a code to scan",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The home page says which company's stock its numbers count",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1617,7 +1629,7 @@
       "last_stage": "production",
       "version": "0.2.1",
       "version_date": "2026-12-13",
-      "next_version": "0.3.0",
+      "next_version": "0.3.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1692,6 +1704,12 @@
           "since": "0.3.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off",
+          "since": "0.3.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1703,7 +1721,7 @@
       "last_stage": "production",
       "version": "0.6.4",
       "version_date": "2026-12-15",
-      "next_version": "0.7.0",
+      "next_version": "0.7.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1786,9 +1804,9 @@
           "lane": "shipped"
         },
         {
-          "text": "Cheque Register: a grouped menu with short names, and a home page that starts with the work that waits",
-          "since": "0.7.0",
-          "state": "staging",
+          "text": "Cheque Register: a grouped menu, a home page that starts with waiting work, and late given cheques counted",
+          "since": "0.7.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2500,6 +2518,26 @@
   "activity": [
     {
       "date": "2026-12-21",
+      "tag": "FRESH",
+      "text": "New: Labels for goods kept long print from a delivery or a stock count, with a code to scan (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FRESH",
+      "text": "New: The home page says which company's stock its numbers count (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "LOCATE",
+      "text": "New: Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: a grouped menu, a home page that starts with waiting work, and late given cheques counted (built)"
+    },
+    {
+      "date": "2026-12-21",
       "tag": "OMAN",
       "text": "Oman Base's menu is in groups with short names, and its home page starts with work to do: now on the test system"
     },
@@ -2777,26 +2815,6 @@
       "date": "2026-12-20",
       "tag": "COUNTER",
       "text": "Version 0.9.1 is on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: goods on a draft invoice are no longer counted as stock or written off twice: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "Counter Delivery Note: a paper to sign for goods sent to a hypermarket counter or taken back: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: load a sales report or a count from an Excel or CSV file, with a preview first: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "New: Bank Muscat: the menu is in groups (Pay, Collect, Accounts, Reports) with short names (built)"
     }
   ]
 }
