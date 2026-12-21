@@ -2042,6 +2042,108 @@
       ]
     },
     {
+      "tag": "TRADE",
+      "group": "product",
+      "description": "Compares the landed cost of goods from different markets.",
+      "stage": "merged",
+      "last_stage": "production",
+      "version": "",
+      "version_date": "",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "First version built. Not in a release yet.",
+      "features": [
+        {
+          "text": "Landed cost of a product worked out step by step, beside the price paid",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Prices read in from public sources or entered by hand",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Routes and duty rates kept for the comparison",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Reading of prices stays off until an administrator switches it on",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        }
+      ]
+    },
+    {
+      "tag": "MARGIN",
+      "group": "product",
+      "description": "Checks on order margins, price reviews and buying.",
+      "stage": "merged",
+      "last_stage": "production",
+      "version": "",
+      "version_date": "",
+      "next_version": "",
+      "slices_delivered": 1,
+      "note": "First version built. Not in a release yet.",
+      "features": [
+        {
+          "text": "Sales order lines checked against a lowest margin, with a notice or an approval",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Price agreements with a review date, and a count of reviews due",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Purchases marked as cash buys and listed in a report",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Demand forecast by product from past sales and open orders",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        }
+      ]
+    },
+    {
+      "tag": "FACILITY",
+      "group": "product",
+      "description": "Limits and due dates of finance arrangements in one place.",
+      "stage": "building",
+      "last_stage": "production",
+      "version": "",
+      "version_date": "",
+      "next_version": "",
+      "slices_delivered": 0,
+      "note": "The first version is being built.",
+      "features": [
+        {
+          "text": "Report of each arrangement's limit, what is used and what is free",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        },
+        {
+          "text": "Report of what falls due in the coming days, with a morning reminder",
+          "since": "",
+          "state": "planned",
+          "lane": "next"
+        }
+      ]
+    },
+    {
       "tag": "PULSE",
       "group": "tool",
       "description": "Health checks: each app reports whether its own work is running.",
@@ -2398,6 +2500,21 @@
   "activity": [
     {
       "date": "2026-12-21",
+      "tag": "TRADE",
+      "text": "Added to this page"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "MARGIN",
+      "text": "Added to this page"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FACILITY",
+      "text": "Added to this page"
+    },
+    {
+      "date": "2026-12-21",
       "tag": "OMAN",
       "text": "New: Oman Base's menu is in groups with short names, and its home page starts with work to do (built)"
     },
@@ -2680,21 +2797,6 @@
       "date": "2026-12-20",
       "tag": "COUNTER",
       "text": "New: Counter Profit: what each product earns on each hypermarket counter, after the share and losses (built)"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "Version 0.5.0 is on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "Counter Restock: what to send to each hypermarket counter, with draft transfers: now on the test system"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "COUNTER",
-      "text": "New: Counter Restock: what to send to each hypermarket counter, with draft transfers (built)"
     }
   ]
 }
