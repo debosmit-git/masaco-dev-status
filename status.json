@@ -285,7 +285,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-15",
-      "next_version": "0.14.1",
+      "next_version": "0.14.2",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -425,6 +425,12 @@
           "text": "Tandem home page: each number opens its report with the pair and dates filled in",
           "since": "0.14.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Opening balances of customers no longer count as sales in the trading pair numbers and customer reports",
+          "since": "0.14.2",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2554,6 +2560,11 @@
   "activity": [
     {
       "date": "2026-12-21",
+      "tag": "TANDEM",
+      "text": "New: Opening balances of customers no longer count as sales in the trading pair numbers and customer reports (built)"
+    },
+    {
+      "date": "2026-12-21",
       "tag": "CHEQUE",
       "text": "Cheque Register: the Due Soon numbers open their list with the right dates: now on the test system"
     },
@@ -2846,11 +2857,6 @@
       "date": "2026-12-21",
       "tag": "HELPLINK",
       "text": "Help links: the hypermarket counter screens open their own page in the staff manual: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "COUNTER",
-      "text": "Version 0.9.2 is on the test system"
     }
   ]
 }
