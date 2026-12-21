@@ -655,7 +655,7 @@
       "last_stage": "production",
       "version": "0.11.0",
       "version_date": "2026-12-14",
-      "next_version": "0.12.0",
+      "next_version": "0.12.1",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -1727,7 +1727,7 @@
       "last_stage": "production",
       "version": "0.6.4",
       "version_date": "2026-12-15",
-      "next_version": "0.7.1",
+      "next_version": "0.7.3",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1813,6 +1813,12 @@
           "text": "Cheque Register: a grouped menu, a home page that starts with waiting work, and late given cheques counted",
           "since": "0.7.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque Register: the Due Soon numbers open their list with the right dates",
+          "since": "0.7.3",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2424,7 +2430,7 @@
       "last_stage": "production",
       "version": "0.11.0",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.11.1",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2546,6 +2552,11 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-21",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: the Due Soon numbers open their list with the right dates (built)"
+    },
     {
       "date": "2026-12-21",
       "tag": "TANDEM",
@@ -2840,11 +2851,6 @@
       "date": "2026-12-21",
       "tag": "HAUL",
       "text": "New: Spare Parts on Hand counts opening stock and stock counts (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "ALIAS",
-      "text": "New: Oldest stock first picks the right product after an opening count or a stock count (built)"
     }
   ]
 }
