@@ -430,7 +430,7 @@
         {
           "text": "Opening balances of customers no longer count as sales in the trading pair numbers and customer reports",
           "since": "0.14.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2561,6 +2561,11 @@
     {
       "date": "2026-12-21",
       "tag": "TANDEM",
+      "text": "Opening balances of customers no longer count as sales in the trading pair numbers and customer reports: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "TANDEM",
       "text": "New: Opening balances of customers no longer count as sales in the trading pair numbers and customer reports (built)"
     },
     {
@@ -2852,11 +2857,6 @@
       "date": "2026-12-21",
       "tag": "LOCATE",
       "text": "Customer Locations: the home page counts branches with no pin, code or manager; shorter menu names: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "HELPLINK",
-      "text": "Help links: the hypermarket counter screens open their own page in the staff manual: now on the test system"
     }
   ]
 }
