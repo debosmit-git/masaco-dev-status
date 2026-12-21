@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "checked": "2026-12-21",
   "stages": [
     {
@@ -419,7 +419,7 @@
       "last_stage": "production",
       "version": "0.9.0",
       "version_date": "2026-12-13",
-      "next_version": "",
+      "next_version": "0.9.1",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -614,6 +614,12 @@
           "since": "0.9.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Spare Parts on Hand counts opening stock and stock counts",
+          "since": "0.9.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -625,7 +631,7 @@
       "last_stage": "production",
       "version": "0.11.0",
       "version_date": "2026-12-14",
-      "next_version": "",
+      "next_version": "0.11.1",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -730,6 +736,12 @@
           "since": "0.11.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Oldest stock first picks the right product after an opening count or a stock count",
+          "since": "0.11.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1241,7 +1253,7 @@
       "last_stage": "production",
       "version": "0.11.0",
       "version_date": "2026-12-14",
-      "next_version": "",
+      "next_version": "0.11.1",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1364,6 +1376,12 @@
           "since": "0.11.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Rapid Entry: shorter names in the side menu (Profiles, Settings, Entry Times)",
+          "since": "0.11.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1551,7 +1569,7 @@
       "last_stage": "production",
       "version": "0.2.1",
       "version_date": "2026-12-13",
-      "next_version": "",
+      "next_version": "0.3.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1620,6 +1638,12 @@
           "since": "0.2.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Customer Locations: the home page counts branches with no pin, code or manager; shorter menu names",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2072,7 +2096,7 @@
       "last_stage": "production",
       "version": "0.1.0",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.1.1",
       "slices_delivered": 1,
       "note": "Built and on the test system only; not in daily use yet.",
       "features": [
@@ -2093,6 +2117,12 @@
           "since": "0.1.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Help links: the hypermarket counter screens open their own page in the staff manual",
+          "since": "0.1.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2178,7 +2208,7 @@
       "last_stage": "production",
       "version": "0.9.1",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.9.2",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2277,11 +2307,47 @@
           "since": "0.9.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: counts include opening stock and wait for sales reports still in draft",
+          "since": "0.9.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-21",
+      "tag": "HAUL",
+      "text": "New: Spare Parts on Hand counts opening stock and stock counts (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "ALIAS",
+      "text": "New: Oldest stock first picks the right product after an opening count or a stock count (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: shorter names in the side menu (Profiles, Settings, Entry Times) (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "LOCATE",
+      "text": "New: Customer Locations: the home page counts branches with no pin, code or manager; shorter menu names (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "HELPLINK",
+      "text": "New: Help links: the hypermarket counter screens open their own page in the staff manual (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: counts include opening stock and wait for sales reports still in draft (built)"
+    },
     {
       "date": "2026-12-20",
       "tag": "FAWTARA",
@@ -2551,36 +2617,6 @@
       "date": "2026-12-17",
       "tag": "COUNTER",
       "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "OMAN",
-      "text": "Version 0.15.7 is in production"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "OMAN",
-      "text": "The e-invoice readiness report also flags items the e-invoice cannot send with no VAT: now in production"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "OMAN",
-      "text": "The e-invoice readiness report also flags items the e-invoice cannot send with no VAT: now on the test system"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "OMAN",
-      "text": "New: The e-invoice readiness report also flags items the e-invoice cannot send with no VAT (built)"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "FAWTARA",
-      "text": "Version 0.2.1 is on the test system"
-    },
-    {
-      "date": "2026-12-15",
-      "tag": "FAWTARA",
-      "text": "Version 0.2.0 is on the test system"
     }
   ]
 }
