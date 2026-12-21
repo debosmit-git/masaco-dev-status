@@ -272,7 +272,7 @@
         {
           "text": "Oman Base's menu is in groups with short names, and its home page starts with work to do",
           "since": "0.16.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -418,7 +418,7 @@
         {
           "text": "Tandem Trade: grouped menu with short names, and a home page of the work waiting to be confirmed",
           "since": "0.14.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -636,7 +636,7 @@
         {
           "text": "Haul Fleet: menu in five groups, and a home page that starts with waiting work",
           "since": "0.10.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -764,7 +764,7 @@
         {
           "text": "Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person",
           "since": "0.12.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1062,7 +1062,7 @@
         {
           "text": "The home page starts with the documents, drafts, mails and prices that wait for a person",
           "since": "0.29.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1178,7 +1178,7 @@
         {
           "text": "Partner Portal: a home page that counts what waits for a person, and shorter menu names",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1598,13 +1598,13 @@
         {
           "text": "Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age",
           "since": "0.10.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Menu in groups, and a home page that starts with stock past or near its shelf life and loads ready",
           "since": "0.11.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1788,7 +1788,7 @@
         {
           "text": "Cheque Register: a grouped menu with short names, and a home page that starts with the work that waits",
           "since": "0.7.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2288,9 +2288,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.2.5",
+      "version": "0.3.0",
       "version_date": "2026-12-21",
-      "next_version": "0.3.0",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2357,19 +2357,19 @@
         {
           "text": "E-invoices: the menu uses short names, such as E-invoices, Companies and Calls to Provider",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "E-invoices: the home page counts refused, late and not yet accepted invoices, and each number opens its list",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "E-invoices: the same status colours as the other apps; red means someone must fix it",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2380,9 +2380,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.9.2",
+      "version": "0.10.0",
       "version_date": "2026-12-21",
-      "next_version": "0.10.0",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2491,13 +2491,88 @@
         {
           "text": "Hypermarket counters: a shorter, grouped menu, and a home page that starts with the work that waits",
           "since": "0.10.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-21",
+      "tag": "OMAN",
+      "text": "Oman Base's menu is in groups with short names, and its home page starts with work to do: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "TANDEM",
+      "text": "Tandem Trade: grouped menu with short names, and a home page of the work waiting to be confirmed: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "HAUL",
+      "text": "Haul Fleet: menu in five groups, and a home page that starts with waiting work: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "ALIAS",
+      "text": "Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "INTAKE",
+      "text": "The home page starts with the documents, drafts, mails and prices that wait for a person: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "PARTNERS",
+      "text": "Partner Portal: a home page that counts what waits for a person, and shorter menu names: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FRESH",
+      "text": "Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FRESH",
+      "text": "Menu in groups, and a home page that starts with stock past or near its shelf life and loads ready: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "CHEQUE",
+      "text": "Cheque Register: a grouped menu with short names, and a home page that starts with the work that waits: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "Version 0.3.0 is on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "E-invoices: the menu uses short names, such as E-invoices, Companies and Calls to Provider: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "E-invoices: the home page counts refused, late and not yet accepted invoices, and each number opens its list: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "E-invoices: the same status colours as the other apps; red means someone must fix it: now on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "COUNTER",
+      "text": "Version 0.10.0 is on the test system"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "COUNTER",
+      "text": "Hypermarket counters: a shorter, grouped menu, and a home page that starts with the work that waits: now on the test system"
+    },
     {
       "date": "2026-12-21",
       "tag": "TRADE",
@@ -2722,81 +2797,6 @@
       "date": "2026-12-20",
       "tag": "BANKMCT",
       "text": "New: Bank Muscat: the menu is in groups (Pay, Collect, Accounts, Reports) with short names (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "New: Bank Muscat: the home page shows payments and mandates waiting for a person, then balances (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "New: Bank Muscat: each status shows in a colour: red problem, orange waiting, green done (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "New: E-invoices: an invoice cancelled in the ERP is withdrawn at the provider too, so it can't be sent later (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "New: E-invoices: after the provider refuses to file an invoice, staff can send the same invoice again (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "New: E-invoices: a refusal shows the rule it broke, such as PINT-OM-05 (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: goods on a draft invoice are no longer counted as stock or written off twice (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "New: Counter Delivery Note: a paper to sign for goods sent to a hypermarket counter or taken back (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: load a sales report or a count from an Excel or CSV file, with a preview first (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "Version 0.26.0 is on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "Version 0.2.3 is on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "Version 0.6.0 is on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "Counter Profit: what each product earns on each hypermarket counter, after the share and losses: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "COUNTER",
-      "text": "New: Counter Profit: what each product earns on each hypermarket counter, after the share and losses (built)"
     }
   ]
 }
