@@ -285,7 +285,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-15",
-      "next_version": "0.14.0",
+      "next_version": "0.14.1",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -419,6 +419,12 @@
           "text": "Tandem Trade: grouped menu with short names, and a home page of the work waiting to be confirmed",
           "since": "0.14.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Tandem home page: each number opens its report with the pair and dates filled in",
+          "since": "0.14.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2308,7 +2314,7 @@
       "last_stage": "production",
       "version": "0.3.0",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.4.0",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2389,6 +2395,24 @@
           "since": "0.3.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "A refused e-invoice says in plain words what to fix, with links to the records",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "An e-invoice waiting for an answer or a retry shows in blue on the invoice, not orange",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The list of calls to the provider shows each outcome once",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2400,7 +2424,7 @@
       "last_stage": "production",
       "version": "0.10.0",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.11.0",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2511,11 +2535,42 @@
           "since": "0.10.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: the home page names its company, and a second person can confirm write-offs",
+          "since": "0.11.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-21",
+      "tag": "TANDEM",
+      "text": "New: Tandem home page: each number opens its report with the pair and dates filled in (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "New: A refused e-invoice says in plain words what to fix, with links to the records (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "New: An e-invoice waiting for an answer or a retry shows in blue on the invoice, not orange (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "FAWTARA",
+      "text": "New: The list of calls to the provider shows each outcome once (built)"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: the home page names its company, and a second person can confirm write-offs (built)"
+    },
     {
       "date": "2026-12-21",
       "tag": "FRESH",
@@ -2790,31 +2845,6 @@
       "date": "2026-12-20",
       "tag": "FAWTARA",
       "text": "New: E-invoicing: messages from the provider are now accepted on servers whose clock runs on UTC (built)"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "Version 0.27.0 is on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "Bank Muscat: the menu is in groups (Pay, Collect, Accounts, Reports) with short names: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "Bank Muscat: the home page shows payments and mandates waiting for a person, then balances: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "BANKMCT",
-      "text": "Bank Muscat: each status shows in a colour: red problem, orange waiting, green done: now on the test system"
-    },
-    {
-      "date": "2026-12-20",
-      "tag": "FAWTARA",
-      "text": "Version 0.2.4 is on the test system"
     }
   ]
 }
