@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.7",
       "version_date": "2026-12-16",
-      "next_version": "0.20.0",
+      "next_version": "0.20.1",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -316,6 +316,12 @@
           "since": "0.20.0",
           "state": "merged",
           "lane": "now"
+        },
+        {
+          "text": "Input VAT Check counts the three years to claim from the end of the bill's quarter (Oman Base 0.20.1)",
+          "since": "0.20.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -327,7 +333,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-15",
-      "next_version": "0.14.2",
+      "next_version": "0.16.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -473,6 +479,18 @@
           "text": "Opening balances of customers no longer count as sales in the trading pair numbers and customer reports",
           "since": "0.14.2",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Customer Margin takes off each customer's delivery cost and the cost of slow payment",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A stock note line can name the label of the goods that leave, and a label that holds too little is refused",
+          "since": "0.16.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1293,7 +1311,7 @@
       "last_stage": "production",
       "version": "0.2.4",
       "version_date": "2026-12-11",
-      "next_version": "0.4.1",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
@@ -1380,12 +1398,6 @@
           "since": "",
           "state": "planned",
           "lane": "next"
-        },
-        {
-          "text": "RELAY: private messages to the number and chat groups made from Relay Group; all off until switched on",
-          "since": "0.4.1",
-          "state": "merged",
-          "lane": "now"
         }
       ]
     },
@@ -2741,6 +2753,21 @@
     {
       "date": "2026-12-22",
       "tag": "OMAN",
+      "text": "New: Input VAT Check counts the three years to claim from the end of the bill's quarter (Oman Base 0.20.1) (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "TANDEM",
+      "text": "New: Customer Margin takes off each customer's delivery cost and the cost of slow payment (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "TANDEM",
+      "text": "New: A stock note line can name the label of the goods that leave, and a label that holds too little is refused (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "OMAN",
       "text": "7 features added to the list"
     },
     {
@@ -3022,21 +3049,6 @@
       "date": "2026-12-21",
       "tag": "ALIAS",
       "text": "Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "INTAKE",
-      "text": "The home page starts with the documents, drafts, mails and prices that wait for a person: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "PARTNERS",
-      "text": "Partner Portal: a home page that counts what waits for a person, and shorter menu names: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FRESH",
-      "text": "Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age: now on the test system"
     }
   ]
 }
