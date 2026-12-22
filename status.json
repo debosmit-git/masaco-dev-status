@@ -1108,18 +1108,6 @@
           "lane": "shipped"
         },
         {
-          "text": "Spreadsheet import where the AI model only maps the columns",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
-        {
-          "text": "Fuel receipts from drivers prepared as draft expense entries",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
-        {
           "text": "Suppliers reminded by email before an order's required date, once switched on",
           "since": "0.25.0",
           "state": "production",
@@ -2337,10 +2325,10 @@
       "tag": "FACILITY",
       "group": "product",
       "description": "Limits and due dates of finance arrangements in one place.",
-      "stage": "merged",
+      "stage": "building",
       "last_stage": "production",
-      "version": "0.3.2",
-      "version_date": "2026-12-22",
+      "version": "",
+      "version_date": "",
       "next_version": "",
       "slices_delivered": 0,
       "note": "The first version is being built.",
@@ -2360,25 +2348,25 @@
         {
           "text": "Bank facilities: each line's limit and what is used, each drawing, and what is due to the banks.",
           "since": "0.1.0",
-          "state": "merged",
+          "state": "building",
           "lane": "now"
         },
         {
           "text": "Bank facilities: a morning email of repayments that are overdue, due today and due in the coming days.",
           "since": "0.2.0",
-          "state": "merged",
+          "state": "building",
           "lane": "now"
         },
         {
           "text": "Bank facilities: a facility lists the security cheques given to the bank for it.",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "building",
           "lane": "now"
         },
         {
           "text": "Finance Facilities: an owner who only views now sees the security cheques a bank holds",
           "since": "0.3.1",
-          "state": "merged",
+          "state": "building",
           "lane": "now"
         }
       ]
@@ -2782,6 +2770,16 @@
   "activity": [
     {
       "date": "2026-12-22",
+      "tag": "FACILITY",
+      "text": "Now being built"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FACILITY",
+      "text": "4 features now being built"
+    },
+    {
+      "date": "2026-12-22",
       "tag": "OMAN",
       "text": "New: Emails about a user's own account go out without the accounts reply address (Oman Base 0.21.0) (built)"
     },
@@ -3069,16 +3067,6 @@
       "date": "2026-12-21",
       "tag": "FRESH",
       "text": "Labels for goods kept long print from a delivery or a stock count, with a code to scan: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FRESH",
-      "text": "The home page says which company's stock its numbers count: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "LOCATE",
-      "text": "Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off: now on the test system"
     }
   ]
 }
