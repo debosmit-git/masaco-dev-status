@@ -1080,13 +1080,13 @@
         {
           "text": "Prices to Approve on the Doc Intake home page opens the draft prices only",
           "since": "0.29.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Make Draft is offered on a retailer's sales report that waits for its branch or period",
           "since": "0.29.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2573,6 +2573,16 @@
     {
       "date": "2026-12-22",
       "tag": "INTAKE",
+      "text": "Prices to Approve on the Doc Intake home page opens the draft prices only: now on the test system"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "INTAKE",
+      "text": "Make Draft is offered on a retailer's sales report that waits for its branch or period: now on the test system"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "INTAKE",
       "text": "New: Prices to Approve on the Doc Intake home page opens the draft prices only (built)"
     },
     {
@@ -2859,16 +2869,6 @@
       "date": "2026-12-21",
       "tag": "COUNTER",
       "text": "New: Hypermarket counters: a shorter, grouped menu, and a home page that starts with the work that waits (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "HAUL",
-      "text": "Spare Parts on Hand counts opening stock and stock counts: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "ALIAS",
-      "text": "Oldest stock first picks the right product after an opening count or a stock count: now on the test system"
     }
   ]
 }
