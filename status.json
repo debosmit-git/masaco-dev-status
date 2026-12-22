@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.7",
       "version_date": "2026-12-16",
-      "next_version": "0.20.1",
+      "next_version": "0.21.0",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -320,6 +320,12 @@
         {
           "text": "Input VAT Check counts the three years to claim from the end of the bill's quarter (Oman Base 0.20.1)",
           "since": "0.20.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Emails about a user's own account go out without the accounts reply address (Oman Base 0.21.0)",
+          "since": "0.21.0",
           "state": "merged",
           "lane": "now"
         }
@@ -1311,7 +1317,7 @@
       "last_stage": "production",
       "version": "0.2.4",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.4.3",
       "slices_delivered": 1,
       "note": "Running for the live system in work groups.",
       "features": [
@@ -1402,13 +1408,19 @@
         {
           "text": "Private chats with staff allowed to write privately: questions answered, documents taken in",
           "since": "0.3.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "Work groups created, and staff added or removed, by a manager from the ERP",
           "since": "0.4.0",
-          "state": "building",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A new contact takes its phone number from the user's record",
+          "since": "0.4.3",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2327,7 +2339,7 @@
       "description": "Limits and due dates of finance arrangements in one place.",
       "stage": "merged",
       "last_stage": "production",
-      "version": "0.3.0",
+      "version": "0.3.2",
       "version_date": "2026-12-22",
       "next_version": "",
       "slices_delivered": 0,
@@ -2360,6 +2372,12 @@
         {
           "text": "Bank facilities: a facility lists the security cheques given to the bank for it.",
           "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Finance Facilities: an owner who only views now sees the security cheques a bank holds",
+          "since": "0.3.1",
           "state": "merged",
           "lane": "now"
         }
@@ -2764,6 +2782,36 @@
   "activity": [
     {
       "date": "2026-12-22",
+      "tag": "OMAN",
+      "text": "New: Emails about a user's own account go out without the accounts reply address (Oman Base 0.21.0) (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "RELAY",
+      "text": "New: A new contact takes its phone number from the user's record (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "RELAY",
+      "text": "Private chats with staff allowed to write privately: questions answered, documents taken in: now built"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "RELAY",
+      "text": "Work groups created, and staff added or removed, by a manager from the ERP: now built"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FACILITY",
+      "text": "Version 0.3.2 is built"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FACILITY",
+      "text": "New: Finance Facilities: an owner who only views now sees the security cheques a bank holds (built)"
+    },
+    {
+      "date": "2026-12-22",
       "tag": "RELAY",
       "text": "New: Other apps post their alerts to an internal work group (in production)"
     },
@@ -3031,36 +3079,6 @@
       "date": "2026-12-21",
       "tag": "LOCATE",
       "text": "Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "CHEQUE",
-      "text": "Cheque Register: a grouped menu, a home page that starts with waiting work, and late given cheques counted: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FRESH",
-      "text": "New: Labels for goods kept long print from a delivery or a stock count, with a code to scan (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FRESH",
-      "text": "New: The home page says which company's stock its numbers count (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "LOCATE",
-      "text": "New: Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: a grouped menu, a home page that starts with waiting work, and late given cheques counted (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "OMAN",
-      "text": "Oman Base's menu is in groups with short names, and its home page starts with work to do: now on the test system"
     }
   ]
 }
