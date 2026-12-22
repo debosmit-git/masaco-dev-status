@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.15.7",
       "version_date": "2026-12-16",
-      "next_version": "0.16.0",
+      "next_version": "0.20.0",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -274,6 +274,48 @@
           "since": "0.16.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "VAT return drafts the quarter's clearing entry; days to pay suppliers per supplier (Oman Base 0.17.0)",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Cash forecast kept each month and set beside actual cash; bank repayments in it (Oman Base 0.17.0)",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Monthly pack for the bank: one PDF of a company's figures, made from the reports (Oman Base 0.18.0)",
+          "since": "0.18.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The Omani rial sign shows on screens, charts and prints (Oman Base 0.19.0)",
+          "since": "0.19.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Payment reminder emails write the currency code instead of the rial sign (Oman Base 0.19.1)",
+          "since": "0.19.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Cash forecast leaves out cheques given to a bank as security, from Cheque Register 0.8.0 (Oman Base 0.19.2)",
+          "since": "0.19.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Omanisation report: the Omani share of each company beside its required share (Oman Base 0.20.0)",
+          "since": "0.20.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -443,7 +485,7 @@
       "last_stage": "production",
       "version": "0.9.0",
       "version_date": "2026-12-13",
-      "next_version": "0.10.0",
+      "next_version": "0.12.0",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -650,6 +692,18 @@
           "since": "0.10.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Fuel and roadside receipts handed in through Doc Intake become draft trip expenses",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The Jobs to Open and Jobs in Work counts open exactly the jobs they count",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -845,7 +899,7 @@
       "last_stage": "production",
       "version": "0.27.1",
       "version_date": "2026-12-14",
-      "next_version": "0.29.4",
+      "next_version": "0.30.1",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1088,6 +1142,24 @@
           "since": "0.29.4",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "A driver's fuel or roadside receipt becomes a draft trip expense in Haul Fleet",
+          "since": "0.30.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Approve no longer logs an error for a cheque or other record without a total",
+          "since": "0.30.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A sales report that shows only its own date waits for a person to enter the days it covers",
+          "since": "0.30.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1099,7 +1171,7 @@
       "last_stage": "production",
       "version": "0.8.3",
       "version_date": "2026-12-11",
-      "next_version": "0.9.0",
+      "next_version": "0.10.0",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1204,6 +1276,12 @@
           "since": "0.9.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Partner Portal: suppliers see when each invoice is due and when it was paid, with its reference",
+          "since": "0.10.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1215,7 +1293,7 @@
       "last_stage": "production",
       "version": "0.2.4",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.4.1",
       "slices_delivered": 1,
       "note": "The app is installed. The service that connects it to chat is built and not deployed yet.",
       "features": [
@@ -1302,6 +1380,12 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "RELAY: private messages to the number and chat groups made from Relay Group; all off until switched on",
+          "since": "0.4.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1313,7 +1397,7 @@
       "last_stage": "production",
       "version": "0.11.0",
       "version_date": "2026-12-14",
-      "next_version": "0.11.1",
+      "next_version": "0.12.0",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1442,6 +1526,12 @@
           "since": "0.11.1",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: keys typed while a new form opens are kept; deleting an invoice deletes its time record",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1453,7 +1543,7 @@
       "last_stage": "production",
       "version": "0.10.1",
       "version_date": "2026-12-13",
-      "next_version": "0.12.0",
+      "next_version": "0.13.0",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1642,6 +1732,18 @@
           "since": "0.12.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "The morning email writes amounts with the currency code, which every phone and computer can show",
+          "since": "0.12.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A ripening load says what to do next; settings in tabs with a list of what is still to set up",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1745,7 +1847,7 @@
       "last_stage": "production",
       "version": "0.6.4",
       "version_date": "2026-12-15",
-      "next_version": "0.7.3",
+      "next_version": "0.8.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1838,6 +1940,18 @@
           "since": "0.7.3",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Cheque Register: the morning reminder email writes amounts with the currency code in place of the sign",
+          "since": "0.7.4",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque Register: cheques given to a bank as security, never counted as due, linked to their facility",
+          "since": "0.8.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1849,7 +1963,7 @@
       "last_stage": "production",
       "version": "0.27.0",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.29.0",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -2086,6 +2200,12 @@
           "since": "0.27.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Recurring supplier payments: rent and contracts drafted into batches 5 days ahead, each still approved",
+          "since": "0.29.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2095,8 +2215,8 @@
       "description": "Compares the landed cost of goods from different markets.",
       "stage": "merged",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.2.0",
+      "version_date": "2026-12-22",
       "next_version": "",
       "slices_delivered": 1,
       "note": "First version built. Not in a release yet.",
@@ -2122,6 +2242,18 @@
         {
           "text": "Reading of prices stays off until an administrator switches it on",
           "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: supplier quotations show as offers in the landed cost comparison",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: FAOSTAT yearly farm-gate prices as a source, off until switched on",
+          "since": "0.2.0",
           "state": "merged",
           "lane": "now"
         }
@@ -2169,10 +2301,10 @@
       "tag": "FACILITY",
       "group": "product",
       "description": "Limits and due dates of finance arrangements in one place.",
-      "stage": "building",
+      "stage": "merged",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.3.0",
+      "version_date": "2026-12-22",
       "next_version": "",
       "slices_delivered": 0,
       "note": "The first version is being built.",
@@ -2188,6 +2320,24 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "Bank facilities: each line's limit and what is used, each drawing, and what is due to the banks.",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank facilities: a morning email of repayments that are overdue, due today and due in the coming days.",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank facilities: a facility lists the security cheques given to the bank for it.",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2249,7 +2399,7 @@
       "last_stage": "staging",
       "version": "0.0.11",
       "version_date": "2026-12-14",
-      "next_version": "",
+      "next_version": "0.0.13",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -2338,7 +2488,7 @@
       "last_stage": "production",
       "version": "0.4.0",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.4.1",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2437,6 +2587,12 @@
           "since": "0.4.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "E-invoices: a refusal for a missing registration now says where to register the company.",
+          "since": "0.4.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2448,7 +2604,7 @@
       "last_stage": "production",
       "version": "0.11.1",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.12.0",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -2565,11 +2721,143 @@
           "since": "0.11.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Counter Sales: the weekly email writes amounts with the currency code, which every phone can show.",
+          "since": "0.11.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Counter Sales: a report, Counter Prices, sets the hypermarket's price beside the price list.",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-22",
+      "tag": "OMAN",
+      "text": "7 features added to the list"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "HAUL",
+      "text": "New: Fuel and roadside receipts handed in through Doc Intake become draft trip expenses (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "HAUL",
+      "text": "New: The Jobs to Open and Jobs in Work counts open exactly the jobs they count (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "INTAKE",
+      "text": "New: A driver's fuel or roadside receipt becomes a draft trip expense in Haul Fleet (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "INTAKE",
+      "text": "New: Approve no longer logs an error for a cheque or other record without a total (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "INTAKE",
+      "text": "New: A sales report that shows only its own date waits for a person to enter the days it covers (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: suppliers see when each invoice is due and when it was paid, with its reference (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "RELAY",
+      "text": "New: RELAY: private messages to the number and chat groups made from Relay Group; all off until switched on (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: keys typed while a new form opens are kept; deleting an invoice deletes its time record (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FRESH",
+      "text": "New: The morning email writes amounts with the currency code, which every phone and computer can show (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FRESH",
+      "text": "New: A ripening load says what to do next; settings in tabs with a list of what is still to set up (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: the morning reminder email writes amounts with the currency code in place of the sign (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: cheques given to a bank as security, never counted as due, linked to their facility (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "BANKMCT",
+      "text": "New: Recurring supplier payments: rent and contracts drafted into batches 5 days ahead, each still approved (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "TRADE",
+      "text": "Version 0.2.0 is built"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "TRADE",
+      "text": "New: Trade Intel: supplier quotations show as offers in the landed cost comparison (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "TRADE",
+      "text": "New: Trade Intel: FAOSTAT yearly farm-gate prices as a source, off until switched on (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FACILITY",
+      "text": "Now built, version 0.3.0"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FACILITY",
+      "text": "New: Bank facilities: each line's limit and what is used, each drawing, and what is due to the banks. (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FACILITY",
+      "text": "New: Bank facilities: a morning email of repayments that are overdue, due today and due in the coming days. (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FACILITY",
+      "text": "New: Bank facilities: a facility lists the security cheques given to the bank for it. (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: a refusal for a missing registration now says where to register the company. (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "COUNTER",
+      "text": "New: Counter Sales: the weekly email writes amounts with the currency code, which every phone can show. (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "COUNTER",
+      "text": "New: Counter Sales: a report, Counter Prices, sets the hypermarket's price beside the price list. (built)"
+    },
     {
       "date": "2026-12-22",
       "tag": "INTAKE",
@@ -2749,126 +3037,6 @@
       "date": "2026-12-21",
       "tag": "FRESH",
       "text": "Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FRESH",
-      "text": "Menu in groups, and a home page that starts with stock past or near its shelf life and loads ready: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "CHEQUE",
-      "text": "Cheque Register: a grouped menu with short names, and a home page that starts with the work that waits: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FAWTARA",
-      "text": "Version 0.3.0 is on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FAWTARA",
-      "text": "E-invoices: the menu uses short names, such as E-invoices, Companies and Calls to Provider: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FAWTARA",
-      "text": "E-invoices: the home page counts refused, late and not yet accepted invoices, and each number opens its list: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FAWTARA",
-      "text": "E-invoices: the same status colours as the other apps; red means someone must fix it: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "COUNTER",
-      "text": "Version 0.10.0 is on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: a shorter, grouped menu, and a home page that starts with the work that waits: now on the test system"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "TRADE",
-      "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "MARGIN",
-      "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FACILITY",
-      "text": "Added to this page"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "OMAN",
-      "text": "New: Oman Base's menu is in groups with short names, and its home page starts with work to do (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "TANDEM",
-      "text": "New: Tandem Trade: grouped menu with short names, and a home page of the work waiting to be confirmed (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "HAUL",
-      "text": "New: Haul Fleet: menu in five groups, and a home page that starts with waiting work (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "ALIAS",
-      "text": "New: Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "INTAKE",
-      "text": "New: The home page starts with the documents, drafts, mails and prices that wait for a person (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "PARTNERS",
-      "text": "New: Partner Portal: a home page that counts what waits for a person, and shorter menu names (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FRESH",
-      "text": "New: Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FRESH",
-      "text": "New: Menu in groups, and a home page that starts with stock past or near its shelf life and loads ready (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: a grouped menu with short names, and a home page that starts with the work that waits (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FAWTARA",
-      "text": "New: E-invoices: the menu uses short names, such as E-invoices, Companies and Calls to Provider (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FAWTARA",
-      "text": "New: E-invoices: the home page counts refused, late and not yet accepted invoices, and each number opens its list (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FAWTARA",
-      "text": "New: E-invoices: the same status colours as the other apps; red means someone must fix it (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: a shorter, grouped menu, and a home page that starts with the work that waits (built)"
     }
   ]
 }
