@@ -1305,7 +1305,7 @@
       "last_stage": "production",
       "version": "0.2.4",
       "version_date": "2026-12-11",
-      "next_version": "0.4.3",
+      "next_version": "0.5.2",
       "slices_delivered": 1,
       "note": "Running for the live system in work groups.",
       "features": [
@@ -1408,6 +1408,12 @@
         {
           "text": "A new contact takes its phone number from the user's record",
           "since": "0.4.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Chat Relay 0.5.2: group admins, renaming and reading members (need bridge 0.6.0); FLASH copy fix",
+          "since": "0.5.2",
           "state": "merged",
           "lane": "now"
         }
@@ -1567,7 +1573,7 @@
       "last_stage": "production",
       "version": "0.10.1",
       "version_date": "2026-12-13",
-      "next_version": "0.13.0",
+      "next_version": "0.13.1",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1766,6 +1772,12 @@
         {
           "text": "A ripening load says what to do next; settings in tabs with a list of what is still to set up",
           "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Goods keep their age in Stock by Age when moved to another room or into the ripening room",
+          "since": "0.13.1",
           "state": "merged",
           "lane": "now"
         }
@@ -2429,7 +2441,7 @@
       "last_stage": "staging",
       "version": "0.0.11",
       "version_date": "2026-12-14",
-      "next_version": "0.0.13",
+      "next_version": "0.0.14",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -2770,6 +2782,16 @@
   "activity": [
     {
       "date": "2026-12-22",
+      "tag": "RELAY",
+      "text": "New: Chat Relay 0.5.2: group admins, renaming and reading members (need bridge 0.6.0); FLASH copy fix (built)"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "FRESH",
+      "text": "New: Goods keep their age in Stock by Age when moved to another room or into the ripening room (built)"
+    },
+    {
+      "date": "2026-12-22",
       "tag": "FACILITY",
       "text": "Now being built"
     },
@@ -3057,16 +3079,6 @@
       "date": "2026-12-21",
       "tag": "FAWTARA",
       "text": "New: The list of calls to the provider shows each outcome once (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: the home page names its company, and a second person can confirm write-offs (built)"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "FRESH",
-      "text": "Labels for goods kept long print from a delivery or a stock count, with a code to scan: now on the test system"
     }
   ]
 }
