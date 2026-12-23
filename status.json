@@ -1784,7 +1784,7 @@
         {
           "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form",
           "since": "0.13.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2789,6 +2789,11 @@
     {
       "date": "2026-12-23",
       "tag": "FRESH",
+      "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form: now on the test system"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "FRESH",
       "text": "New: A new role for store staff: enter and submit goods received notes only, with prices off the form (built)"
     },
     {
@@ -3080,11 +3085,6 @@
       "date": "2026-12-22",
       "tag": "TRADE",
       "text": "New: Trade Intel: supplier quotations show as offers in the landed cost comparison (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "TRADE",
-      "text": "New: Trade Intel: FAOSTAT yearly farm-gate prices as a source, off until switched on (built)"
     }
   ]
 }
