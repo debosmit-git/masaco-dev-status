@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "checked": "2026-12-23",
   "stages": [
     {
@@ -1573,7 +1573,7 @@
       "last_stage": "production",
       "version": "0.10.1",
       "version_date": "2026-12-13",
-      "next_version": "0.13.1",
+      "next_version": "0.13.2",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1779,6 +1779,12 @@
           "text": "Goods keep their age in Stock by Age when moved to another room or into the ripening room",
           "since": "0.13.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form",
+          "since": "0.13.2",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2781,6 +2787,11 @@
   ],
   "activity": [
     {
+      "date": "2026-12-23",
+      "tag": "FRESH",
+      "text": "New: A new role for store staff: enter and submit goods received notes only, with prices off the form (built)"
+    },
+    {
       "date": "2026-12-22",
       "tag": "OMAN",
       "text": "9 features now on the test system"
@@ -3074,11 +3085,6 @@
       "date": "2026-12-22",
       "tag": "TRADE",
       "text": "New: Trade Intel: FAOSTAT yearly farm-gate prices as a source, off until switched on (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FACILITY",
-      "text": "Now built, version 0.3.0"
     }
   ]
 }
