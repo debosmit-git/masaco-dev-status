@@ -860,19 +860,19 @@
         {
           "text": "Point of Sale search finds items by their other names (a setting, off by default)",
           "since": "0.13.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Did-you-mean suggestions for item names other apps could not match",
           "since": "0.14.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Item search works for store staff who may not see item aliases",
           "since": "0.14.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1802,7 +1802,7 @@
         {
           "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form",
           "since": "0.13.6",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2807,6 +2807,26 @@
     {
       "date": "2026-12-23",
       "tag": "ALIAS",
+      "text": "Point of Sale search finds items by their other names (a setting, off by default): now on the test system"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "ALIAS",
+      "text": "Did-you-mean suggestions for item names other apps could not match: now on the test system"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "ALIAS",
+      "text": "Item search works for store staff who may not see item aliases: now on the test system"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "FRESH",
+      "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form: now on the test system"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "ALIAS",
       "text": "New: Point of Sale search finds items by their other names (a setting, off by default) (built)"
     },
     {
@@ -3083,26 +3103,6 @@
       "date": "2026-12-22",
       "tag": "INTAKE",
       "text": "New: A sales report that shows only its own date waits for a person to enter the days it covers (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "PARTNERS",
-      "text": "New: Partner Portal: suppliers see when each invoice is due and when it was paid, with its reference (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "New: RELAY: private messages to the number and chat groups made from Relay Group; all off until switched on (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: keys typed while a new form opens are kept; deleting an invoice deletes its time record (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FRESH",
-      "text": "New: The morning email writes amounts with the currency code, which every phone and computer can show (built)"
     }
   ]
 }
