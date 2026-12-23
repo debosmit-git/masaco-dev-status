@@ -739,7 +739,7 @@
       "last_stage": "production",
       "version": "0.11.0",
       "version_date": "2026-12-14",
-      "next_version": "0.12.1",
+      "next_version": "0.14.2",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -855,6 +855,24 @@
           "text": "Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person",
           "since": "0.12.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Point of Sale search finds items by their other names (a setting, off by default)",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Did-you-mean suggestions for item names other apps could not match",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Item search works for store staff who may not see item aliases",
+          "since": "0.14.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1573,7 +1591,7 @@
       "last_stage": "production",
       "version": "0.10.1",
       "version_date": "2026-12-13",
-      "next_version": "0.13.1",
+      "next_version": "0.13.6",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1742,42 +1760,48 @@
         {
           "text": "Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age",
           "since": "0.10.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Menu in groups, and a home page that starts with stock past or near its shelf life and loads ready",
           "since": "0.11.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Labels for goods kept long print from a delivery or a stock count, with a code to scan",
           "since": "0.12.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The home page says which company's stock its numbers count",
           "since": "0.12.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The morning email writes amounts with the currency code, which every phone and computer can show",
           "since": "0.12.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A ripening load says what to do next; settings in tabs with a list of what is still to set up",
           "since": "0.13.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Goods keep their age in Stock by Age when moved to another room or into the ripening room",
           "since": "0.13.1",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form",
+          "since": "0.13.6",
           "state": "merged",
           "lane": "now"
         }
@@ -2782,6 +2806,31 @@
   "activity": [
     {
       "date": "2026-12-23",
+      "tag": "ALIAS",
+      "text": "New: Point of Sale search finds items by their other names (a setting, off by default) (built)"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "ALIAS",
+      "text": "New: Did-you-mean suggestions for item names other apps could not match (built)"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "ALIAS",
+      "text": "New: Item search works for store staff who may not see item aliases (built)"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "FRESH",
+      "text": "New: A new role for store staff: enter and submit goods received notes only, with prices off the form (built)"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "FRESH",
+      "text": "7 features now on the test system"
+    },
+    {
+      "date": "2026-12-23",
       "tag": "FRESH",
       "text": "7 features now built"
     },
@@ -3054,31 +3103,6 @@
       "date": "2026-12-22",
       "tag": "FRESH",
       "text": "New: The morning email writes amounts with the currency code, which every phone and computer can show (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FRESH",
-      "text": "New: A ripening load says what to do next; settings in tabs with a list of what is still to set up (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: the morning reminder email writes amounts with the currency code in place of the sign (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: cheques given to a bank as security, never counted as due, linked to their facility (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "BANKMCT",
-      "text": "New: Recurring supplier payments: rent and contracts drafted into batches 5 days ahead, each still approved (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "TRADE",
-      "text": "Version 0.2.0 is built"
     }
   ]
 }
