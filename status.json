@@ -1573,7 +1573,7 @@
       "last_stage": "production",
       "version": "0.10.1",
       "version_date": "2026-12-13",
-      "next_version": "0.13.2",
+      "next_version": "0.13.4",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
