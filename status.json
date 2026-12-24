@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.21.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.27.0",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -328,6 +328,78 @@
           "since": "0.21.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Oman Base: the employer's social insurance share is posted with each payroll",
+          "since": "0.22.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base: payroll journal entries no longer stop at the second-person rule",
+          "since": "0.22.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Social insurance rates for Omani and non-Omani staff, each with its own pay components",
+          "since": "0.23.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Leave types and one leave policy made from Oman Settings, with the Labour Law's minimum as a proposal",
+          "since": "0.23.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Leave requests checked: women-only and Omani-only leave, and sick leave pay tiers taken in order",
+          "since": "0.23.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A day's pay divided by working days or calendar days, as Oman Settings says",
+          "since": "0.23.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "End-of-service pay for non-Omani staff: the HRMS gratuity rule made from rates in Oman Settings",
+          "since": "0.24.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "End-of-service liability drafted monthly or yearly per company when chosen; never by default",
+          "since": "0.24.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Overtime types for day, night, rest-day and holiday work, from dated premiums with the labour law's article",
+          "since": "0.27.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Other rest days for a group of staff, each with its own holiday list beside the company's",
+          "since": "0.27.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Staff document types, a report of documents about to expire and an email before they do",
+          "since": "0.27.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Savings scheme for non-Omani staff from dated rates that ship empty; end-of-service stops where it starts",
+          "since": "0.27.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -339,7 +411,7 @@
       "last_stage": "production",
       "version": "0.16.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.16.2",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -941,7 +1013,7 @@
       "last_stage": "production",
       "version": "0.30.1",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.33.1",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1190,6 +1262,24 @@
           "since": "0.30.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Doc Intake: a line that matches no item lists near item names under Did You Mean, for a person to choose",
+          "since": "0.31.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Doc Intake 0.32.0: the odometer, pump and plate photos of a fuel fill join one draft",
+          "since": "0.32.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Doc Intake 0.33.1: a person is told when an emailed document waits; fuel photos join their draft",
+          "since": "0.33.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1201,7 +1291,7 @@
       "last_stage": "production",
       "version": "0.10.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.22.0",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1312,6 +1402,90 @@
           "since": "0.10.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Partner Portal shows notices from MASACO to its suppliers and buyers, each for chosen partners.",
+          "since": "0.11.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A buyer reads its own account on the portal: invoices, payments and what is still owed.",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A supplier reads its statement and the remittances of our payments on the portal.",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A supplier reads our purchase orders to it on the portal, with what is still to deliver.",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A buyer reads its orders and deliveries on the portal, by delivery site.",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Partner Portal can email each partner its monthly statement; off until a manager turns it on.",
+          "since": "0.16.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A buyer reads its own names for our items on the portal.",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The portal lists the papers MASACO needs from a partner, and the partner hands them in there.",
+          "since": "0.18.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Partners ask to change their people and delivery sites on the portal; staff approve each request.",
+          "since": "0.19.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A buyer reports a short, damaged or wrong delivery on the portal; staff look at it and answer.",
+          "since": "0.20.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The report Portal Use shows which partners use the portal and which need a call.",
+          "since": "0.21.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Opening an order or invoice from the portal's lists shows it again, not the page to place an order.",
+          "since": "0.21.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Suppliers no longer see draft invoices that staff have not checked.",
+          "since": "0.21.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A new check warns staff when a monthly statement email could not be sent.",
+          "since": "0.22.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1445,7 +1619,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.15.1",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1580,6 +1754,24 @@
           "since": "0.12.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Rapid Entry: a Sales Order is saved before submit where Margin Desk asks for approval",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: an item name that finds nothing offers the nearest items to choose",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: a new supplier bill offers the supplier's unbilled goods received notes by keys",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2277,7 +2469,7 @@
       "last_stage": "production",
       "version": "0.2.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.17.0",
       "slices_delivered": 1,
       "note": "First version built. Not in a release yet.",
       "features": [
@@ -2316,6 +2508,102 @@
           "since": "0.2.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Trade Intel: AI proposes product matches for new names, a person accepts; off until switched on",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: UN Comtrade source and Market Size report, imports by origin; off until switched on",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: Price Band by Origin and Cheaper Origins reports",
+          "since": "0.5.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: data whose licence does not allow sharing cannot be exported",
+          "since": "0.6.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: weekly email of products that cost less from abroad; off until switched on",
+          "since": "0.7.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: Trade Lead Check for possible buyers and sellers, approved before a Lead or Supplier is made",
+          "since": "0.8.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: comparison explained in plain words; AI summary of lead checks, off until switched on",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: starter list of 19 fresh produce products and eggs",
+          "since": "0.10.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: Arrival Refusals by Product report, kilograms refused beside the loss set",
+          "since": "0.11.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: Agmarknet (India) price source, off until its terms are recorded and it is switched on",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: USDA Market News price source, off until its terms are recorded and it is switched on",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade Intel: reports and the weekly email name the sources of their prices",
+          "since": "0.13.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trade prices: a health check shows when AI answers or the weekly price email start to fail",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Import shipments: see where each container is, when it should land and which ones are late",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Import shipments: a list of the documents each one needs, and an optional morning reminder",
+          "since": "0.16.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Import shipments: the real cost of each one per kilogram, beside the estimate, for information only",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2327,7 +2615,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-24",
-      "next_version": "",
+      "next_version": "0.8.1",
       "slices_delivered": 1,
       "note": "First version built. Not in a release yet.",
       "features": [
@@ -2401,6 +2689,12 @@
           "text": "Margin Desk now reports whether its two emails are working.",
           "since": "0.8.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Price agreements in Margin Desk are now numbered one after the other.",
+          "since": "0.8.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2513,7 +2807,7 @@
       "last_stage": "staging",
       "version": "0.0.14",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.0.18",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -2602,7 +2896,7 @@
       "last_stage": "production",
       "version": "0.4.1",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.7.0",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -2706,6 +3000,36 @@
           "text": "E-invoices: a refusal for a missing registration now says where to register the company.",
           "since": "0.4.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoicing: can mark a document accepted when the Tax Authority's receipt arrives (off for now)",
+          "since": "0.5.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: a health check warns when invoices wait too long to be sent",
+          "since": "0.6.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: a credit note can correct an invoice from before e-invoicing started",
+          "since": "0.7.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: staff are told when the provider cannot take back a credit note",
+          "since": "0.7.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: a health check warns when the morning list could not be sent",
+          "since": "0.7.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2852,6 +3176,61 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-24",
+      "tag": "OMAN",
+      "text": "12 features added to the list"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake: a line that matches no item lists near item names under Did You Mean, for a person to choose (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake 0.32.0: the odometer, pump and plate photos of a fuel fill join one draft (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake 0.33.1: a person is told when an emailed document waits; fuel photos join their draft (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "PARTNERS",
+      "text": "14 features added to the list"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: a Sales Order is saved before submit where Margin Desk asks for approval (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: an item name that finds nothing offers the nearest items to choose (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: a new supplier bill offers the supplier's unbilled goods received notes by keys (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "TRADE",
+      "text": "16 features added to the list"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "MARGIN",
+      "text": "New: Price agreements in Margin Desk are now numbered one after the other. (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FAWTARA",
+      "text": "5 features added to the list"
+    },
     {
       "date": "2026-12-24",
       "tag": "MARGIN",
@@ -3096,61 +3475,6 @@
       "date": "2026-12-22",
       "tag": "TANDEM",
       "text": "A stock note line can name the label of the goods that leave, and a label that holds too little is refused: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "HAUL",
-      "text": "Fuel and roadside receipts handed in through Doc Intake become draft trip expenses: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "HAUL",
-      "text": "The Jobs to Open and Jobs in Work counts open exactly the jobs they count: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "INTAKE",
-      "text": "A driver's fuel or roadside receipt becomes a draft trip expense in Haul Fleet: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "INTAKE",
-      "text": "Approve no longer logs an error for a cheque or other record without a total: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "INTAKE",
-      "text": "A sales report that shows only its own date waits for a person to enter the days it covers: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "PARTNERS",
-      "text": "Partner Portal: suppliers see when each invoice is due and when it was paid, with its reference: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RAPID",
-      "text": "Rapid Entry: keys typed while a new form opens are kept; deleting an invoice deletes its time record: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FRESH",
-      "text": "The morning email writes amounts with the currency code, which every phone and computer can show: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FRESH",
-      "text": "A ripening load says what to do next; settings in tabs with a list of what is still to set up: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FRESH",
-      "text": "Goods keep their age in Stock by Age when moved to another room or into the ripening room: now on the test system"
     }
   ]
 }
