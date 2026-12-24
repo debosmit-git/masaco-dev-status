@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "checked": "2026-12-24",
   "stages": [
     {
@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.15.7",
-      "version_date": "2026-12-16",
-      "next_version": "0.21.0",
+      "version": "0.21.0",
+      "version_date": "2026-12-22",
+      "next_version": "",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -272,62 +272,62 @@
         {
           "text": "Oman Base's menu is in groups with short names, and its home page starts with work to do",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "VAT return drafts the quarter's clearing entry; days to pay suppliers per supplier (Oman Base 0.17.0)",
           "since": "0.17.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cash forecast kept each month and set beside actual cash; bank repayments in it (Oman Base 0.17.0)",
           "since": "0.17.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Monthly pack for the bank: one PDF of a company's figures, made from the reports (Oman Base 0.18.0)",
           "since": "0.18.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The Omani rial sign shows on screens, charts and prints (Oman Base 0.19.0)",
           "since": "0.19.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Payment reminder emails write the currency code instead of the rial sign (Oman Base 0.19.1)",
           "since": "0.19.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cash forecast leaves out cheques given to a bank as security, from Cheque Register 0.8.0 (Oman Base 0.19.2)",
           "since": "0.19.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Omanisation report: the Omani share of each company beside its required share (Oman Base 0.20.0)",
           "since": "0.20.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Input VAT Check counts the three years to claim from the end of the bill's quarter (Oman Base 0.20.1)",
           "since": "0.20.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Emails about a user's own account go out without the accounts reply address (Oman Base 0.21.0)",
           "since": "0.21.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -337,9 +337,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.2",
-      "version_date": "2026-12-15",
-      "next_version": "0.16.0",
+      "version": "0.16.0",
+      "version_date": "2026-12-22",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -466,38 +466,38 @@
         {
           "text": "Losses by product: goods written off at hypermarket counters count too, each under its reason",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Tandem Trade: grouped menu with short names, and a home page of the work waiting to be confirmed",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Tandem home page: each number opens its report with the pair and dates filled in",
           "since": "0.14.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Opening balances of customers no longer count as sales in the trading pair numbers and customer reports",
           "since": "0.14.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Customer Margin takes off each customer's delivery cost and the cost of slow payment",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A stock note line can name the label of the goods that leave, and a label that holds too little is refused",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -507,9 +507,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.9.0",
-      "version_date": "2026-12-13",
-      "next_version": "0.12.0",
+      "version": "0.12.0",
+      "version_date": "2026-12-22",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -708,26 +708,26 @@
         {
           "text": "Spare Parts on Hand counts opening stock and stock counts",
           "since": "0.9.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Haul Fleet: menu in five groups, and a home page that starts with waiting work",
           "since": "0.10.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fuel and roadside receipts handed in through Doc Intake become draft trip expenses",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The Jobs to Open and Jobs in Work counts open exactly the jobs they count",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -737,8 +737,8 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.11.0",
-      "version_date": "2026-12-14",
+      "version": "0.12.1",
+      "version_date": "2026-12-21",
       "next_version": "0.14.2",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
@@ -848,14 +848,14 @@
         {
           "text": "Oldest stock first picks the right product after an opening count or a stock count",
           "since": "0.11.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Point of Sale search finds items by their other names (a setting, off by default)",
@@ -939,9 +939,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.27.1",
-      "version_date": "2026-12-14",
-      "next_version": "0.30.1",
+      "version": "0.30.1",
+      "version_date": "2026-12-22",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1152,44 +1152,44 @@
         {
           "text": "Doc Intake: reads a hypermarket's sales report and drafts a Counter Sales Report to check",
           "since": "0.28.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The home page starts with the documents, drafts, mails and prices that wait for a person",
           "since": "0.29.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Prices to Approve on the Doc Intake home page opens the draft prices only",
           "since": "0.29.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Make Draft is offered on a retailer's sales report that waits for its branch or period",
           "since": "0.29.4",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A driver's fuel or roadside receipt becomes a draft trip expense in Haul Fleet",
           "since": "0.30.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Approve no longer logs an error for a cheque or other record without a total",
           "since": "0.30.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A sales report that shows only its own date waits for a person to enter the days it covers",
           "since": "0.30.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1199,9 +1199,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.3",
-      "version_date": "2026-12-11",
-      "next_version": "0.10.0",
+      "version": "0.10.0",
+      "version_date": "2026-12-22",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1304,14 +1304,14 @@
         {
           "text": "Partner Portal: a home page that counts what waits for a person, and shorter menu names",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Partner Portal: suppliers see when each invoice is due and when it was paid, with its reference",
           "since": "0.10.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1321,9 +1321,9 @@
       "description": "Chat assistant for work groups: answers questions from the ERP and passes documents to INTAKE.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.2.4",
-      "version_date": "2026-12-11",
-      "next_version": "0.5.2",
+      "version": "0.5.2",
+      "version_date": "2026-12-22",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Running for the live system in work groups.",
       "features": [
@@ -1414,26 +1414,26 @@
         {
           "text": "Private chats with staff allowed to write privately: questions answered, documents taken in",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Work groups created, and staff added or removed, by a manager from the ERP",
           "since": "0.4.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A new contact takes its phone number from the user's record",
           "since": "0.4.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Chat Relay 0.5.2: group admins, renaming and reading members (need bridge 0.6.0); FLASH copy fix",
           "since": "0.5.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1443,9 +1443,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.11.0",
-      "version_date": "2026-12-14",
-      "next_version": "0.12.0",
+      "version": "0.12.0",
+      "version_date": "2026-12-22",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1572,14 +1572,14 @@
         {
           "text": "Rapid Entry: shorter names in the side menu (Profiles, Settings, Entry Times)",
           "since": "0.11.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: keys typed while a new form opens are kept; deleting an invoice deletes its time record",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1589,8 +1589,8 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.10.1",
-      "version_date": "2026-12-13",
+      "version": "0.13.1",
+      "version_date": "2026-12-22",
       "next_version": "0.13.6",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
@@ -1760,44 +1760,44 @@
         {
           "text": "Opening stock and stock counts show in Cold Room Fill, and labelled stock keeps its real age",
           "since": "0.10.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Menu in groups, and a home page that starts with stock past or near its shelf life and loads ready",
           "since": "0.11.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Labels for goods kept long print from a delivery or a stock count, with a code to scan",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The home page says which company's stock its numbers count",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The morning email writes amounts with the currency code, which every phone and computer can show",
           "since": "0.12.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A ripening load says what to do next; settings in tabs with a list of what is still to set up",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Goods keep their age in Stock by Age when moved to another room or into the ripening room",
           "since": "0.13.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form",
@@ -1813,9 +1813,9 @@
       "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.2.1",
-      "version_date": "2026-12-13",
-      "next_version": "0.3.1",
+      "version": "0.3.1",
+      "version_date": "2026-12-21",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1888,14 +1888,14 @@
         {
           "text": "Customer Locations: the home page counts branches with no pin, code or manager; shorter menu names",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off",
           "since": "0.3.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1905,9 +1905,9 @@
       "description": "Cheques received and issued, tracked until paid, beside the accounts",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.4",
-      "version_date": "2026-12-15",
-      "next_version": "0.8.0",
+      "version": "0.8.0",
+      "version_date": "2026-12-22",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -1992,26 +1992,26 @@
         {
           "text": "Cheque Register: a grouped menu, a home page that starts with waiting work, and late given cheques counted",
           "since": "0.7.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register: the Due Soon numbers open their list with the right dates",
           "since": "0.7.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register: the morning reminder email writes amounts with the currency code in place of the sign",
           "since": "0.7.4",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register: cheques given to a bank as security, never counted as due, linked to their facility",
           "since": "0.8.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2514,9 +2514,9 @@
       "description": "A link from every ERP screen to its page in the staff manual.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.1.0",
-      "version_date": "2026-12-11",
-      "next_version": "0.1.1",
+      "version": "0.1.1",
+      "version_date": "2026-12-21",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Built and on the test system only; not in daily use yet.",
       "features": [
@@ -2541,8 +2541,8 @@
         {
           "text": "Help links: the hypermarket counter screens open their own page in the staff manual",
           "since": "0.1.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2666,7 +2666,7 @@
       "tag": "COUNTER",
       "group": "product",
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
-      "stage": "staging",
+      "stage": "production",
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
@@ -2677,133 +2677,283 @@
         {
           "text": "Counters: each hypermarket branch gets its own store place for the goods kept on its counter",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counters: a hypermarket's sales report becomes a draft sales invoice from that counter's stock",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counters: goods thrown away at a counter are written off with a reason",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counters: a settlement view puts goods sent, sold and the share beside the hypermarket's statement",
           "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counters: a count of the counter writes off what is short, with a reason, and takes in what is found",
           "since": "0.2.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counters: a warning when a counter is counted before its sales are reported",
           "since": "0.2.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counter Sales: Doc Intake can draft a hypermarket's sales report for a branch and period",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counter Count: Get Items shows as soon as a branch is chosen on a new count",
           "since": "0.3.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counters to Follow Up: a report of overdue sales reports and counts, drafts and stock on each counter",
           "since": "0.4.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A weekly email of Counters to Follow Up per company, off by default",
           "since": "0.4.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counter sales reports are invoiced at the hypermarket's reported price; the price list fills a missing price",
           "since": "0.4.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counter Restock: what to send to each hypermarket counter, with draft transfers",
           "since": "0.5.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counter Profit: what each product earns on each hypermarket counter, after the share and losses",
           "since": "0.6.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Hypermarket counters: goods on a draft invoice are no longer counted as stock or written off twice",
           "since": "0.7.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counter Delivery Note: a paper to sign for goods sent to a hypermarket counter or taken back",
           "since": "0.8.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Hypermarket counters: load a sales report or a count from an Excel or CSV file, with a preview first",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Hypermarket counters: counts include opening stock and wait for sales reports still in draft",
           "since": "0.9.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Hypermarket counters: a shorter, grouped menu, and a home page that starts with the work that waits",
           "since": "0.10.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Hypermarket counters: the home page names its company, and a second person can confirm write-offs",
           "since": "0.11.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counter Sales: the weekly email writes amounts with the currency code, which every phone can show.",
           "since": "0.11.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Counter Sales: a report, Counter Prices, sets the hypermarket's price beside the price list.",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-24",
+      "tag": "OMAN",
+      "text": "Version 0.21.0 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "OMAN",
+      "text": "10 features now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "TANDEM",
+      "text": "Version 0.16.0 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "TANDEM",
+      "text": "6 features now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "HAUL",
+      "text": "Version 0.12.0 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "HAUL",
+      "text": "4 features now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "ALIAS",
+      "text": "Version 0.12.1 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "ALIAS",
+      "text": "Oldest stock first picks the right product after an opening count or a stock count: now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "ALIAS",
+      "text": "Item Alias: a shorter menu, and a home page that starts with the imports waiting for a person: now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "INTAKE",
+      "text": "Version 0.30.1 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "INTAKE",
+      "text": "7 features now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "PARTNERS",
+      "text": "Version 0.10.0 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "PARTNERS",
+      "text": "Partner Portal: a home page that counts what waits for a person, and shorter menu names: now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "PARTNERS",
+      "text": "Partner Portal: suppliers see when each invoice is due and when it was paid, with its reference: now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "RELAY",
+      "text": "Version 0.5.2 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "RELAY",
+      "text": "4 features now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "RAPID",
+      "text": "Version 0.12.0 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "RAPID",
+      "text": "Rapid Entry: shorter names in the side menu (Profiles, Settings, Entry Times): now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "RAPID",
+      "text": "Rapid Entry: keys typed while a new form opens are kept; deleting an invoice deletes its time record: now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FRESH",
+      "text": "Version 0.13.1 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FRESH",
+      "text": "7 features now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "LOCATE",
+      "text": "Version 0.3.1 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "LOCATE",
+      "text": "Customer Locations: the home page counts branches with no pin, code or manager; shorter menu names: now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "LOCATE",
+      "text": "Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off: now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "CHEQUE",
+      "text": "Version 0.8.0 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "CHEQUE",
+      "text": "4 features now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "HELPLINK",
+      "text": "Version 0.1.1 is in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "HELPLINK",
+      "text": "Help links: the hypermarket counter screens open their own page in the staff manual: now in production"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "COUNTER",
+      "text": "Now in production, version 0.12.0"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "COUNTER",
+      "text": "21 features now in production"
+    },
     {
       "date": "2026-12-23",
       "tag": "ALIAS",
@@ -2953,156 +3103,6 @@
       "date": "2026-12-22",
       "tag": "BANKMCT",
       "text": "Recurring supplier payments: rent and contracts drafted into batches 5 days ahead, each still approved: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "TRADE",
-      "text": "Now on the test system, version 0.2.0"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "TRADE",
-      "text": "6 features now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "SEED",
-      "text": "Version 0.0.14 is on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FAWTARA",
-      "text": "Version 0.4.1 is on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FAWTARA",
-      "text": "E-invoices: a refusal for a missing registration now says where to register the company.: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "COUNTER",
-      "text": "Version 0.12.0 is on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "COUNTER",
-      "text": "Counter Sales: the weekly email writes amounts with the currency code, which every phone can show.: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "COUNTER",
-      "text": "Counter Sales: a report, Counter Prices, sets the hypermarket's price beside the price list.: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "New: Chat Relay 0.5.2: group admins, renaming and reading members (need bridge 0.6.0); FLASH copy fix (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FRESH",
-      "text": "New: Goods keep their age in Stock by Age when moved to another room or into the ripening room (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FACILITY",
-      "text": "Now being built"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FACILITY",
-      "text": "4 features now being built"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "OMAN",
-      "text": "New: Emails about a user's own account go out without the accounts reply address (Oman Base 0.21.0) (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "New: A new contact takes its phone number from the user's record (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "Private chats with staff allowed to write privately: questions answered, documents taken in: now built"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "Work groups created, and staff added or removed, by a manager from the ERP: now built"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FACILITY",
-      "text": "Version 0.3.2 is built"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "FACILITY",
-      "text": "New: Finance Facilities: an owner who only views now sees the security cheques a bank holds (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "New: Other apps post their alerts to an internal work group (in production)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "New: Private chats with staff allowed to write privately: questions answered, documents taken in (being built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "RELAY",
-      "text": "New: Work groups created, and staff added or removed, by a manager from the ERP (being built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "OMAN",
-      "text": "New: Input VAT Check counts the three years to claim from the end of the bill's quarter (Oman Base 0.20.1) (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "TANDEM",
-      "text": "New: Customer Margin takes off each customer's delivery cost and the cost of slow payment (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "TANDEM",
-      "text": "New: A stock note line can name the label of the goods that leave, and a label that holds too little is refused (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "OMAN",
-      "text": "7 features added to the list"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "HAUL",
-      "text": "New: Fuel and roadside receipts handed in through Doc Intake become draft trip expenses (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "HAUL",
-      "text": "New: The Jobs to Open and Jobs in Work counts open exactly the jobs they count (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "INTAKE",
-      "text": "New: A driver's fuel or roadside receipt becomes a draft trip expense in Haul Fleet (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "INTAKE",
-      "text": "New: Approve no longer logs an error for a cheque or other record without a total (built)"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "INTAKE",
-      "text": "New: A sales report that shows only its own date waits for a person to enter the days it covers (built)"
     }
   ]
 }
