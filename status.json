@@ -2325,8 +2325,8 @@
       "description": "Checks on order margins, price reviews and buying.",
       "stage": "merged",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.8.0",
+      "version_date": "2026-12-24",
       "next_version": "",
       "slices_delivered": 1,
       "note": "First version built. Not in a release yet.",
@@ -2354,6 +2354,54 @@
           "since": "",
           "state": "planned",
           "lane": "next"
+        },
+        {
+          "text": "A warning on a sales order below your lowest margin, or approval by a second person if you choose",
+          "since": "0.1.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Price agreements with a review date, a list of the reviews due, and an email before each one",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A warning when a large purchase has fewer than three quotations",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Purchases marked as cash, with the saving against the same supplier's credit price",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A warning when goods arrive too dear against that day's selling price",
+          "since": "0.5.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A 12-week forecast of what each customer will ask for, from past sales and open orders",
+          "since": "0.6.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A weekly page of margin, savings, money owed and delivery cost, and an email to each person responsible",
+          "since": "0.7.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Margin Desk now reports whether its two emails are working.",
+          "since": "0.8.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2806,6 +2854,16 @@
   "activity": [
     {
       "date": "2026-12-24",
+      "tag": "MARGIN",
+      "text": "Version 0.8.0 is built"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "MARGIN",
+      "text": "8 features added to the list"
+    },
+    {
+      "date": "2026-12-24",
       "tag": "OMAN",
       "text": "Version 0.21.0 is in production"
     },
@@ -3093,16 +3151,6 @@
       "date": "2026-12-22",
       "tag": "CHEQUE",
       "text": "Cheque Register: cheques given to a bank as security, never counted as due, linked to their facility: now on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "BANKMCT",
-      "text": "Version 0.29.0 is on the test system"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "BANKMCT",
-      "text": "Recurring supplier payments: rent and contracts drafted into batches 5 days ahead, each still approved: now on the test system"
     }
   ]
 }
