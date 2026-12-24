@@ -581,7 +581,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.14.0",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -800,6 +800,36 @@
           "since": "0.12.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Delivery cost: a truck's stop at a hypermarket counter now takes its share of the run's cost.",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Delivery Cost per Customer shows stops without a customer on a line of their own.",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fleet health shows when the weekly fuel email failed in the last eight days",
+          "since": "0.13.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fleet health shows when a planned service job card could not be opened",
+          "since": "0.13.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Haul Fleet 0.14.0: another photo of the same fuel fill completes its draft trip expense",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -811,7 +841,7 @@
       "last_stage": "production",
       "version": "0.12.1",
       "version_date": "2026-12-21",
-      "next_version": "0.14.2",
+      "next_version": "0.15.2",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -945,6 +975,12 @@
           "text": "Item search works for store staff who may not see item aliases",
           "since": "0.14.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Item names: the health page now shows when a rebuild of the name search has failed.",
+          "since": "0.15.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1783,7 +1819,7 @@
       "last_stage": "production",
       "version": "0.13.1",
       "version_date": "2026-12-22",
-      "next_version": "0.13.6",
+      "next_version": "0.16.0",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -1996,6 +2032,30 @@
           "since": "0.13.6",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Stock by Age shows each product group's usual stay, and the stock that has stayed longer than usual.",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Goods received notes and supplier bills record how many boxes came, and the kilograms per box.",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Store staff no longer see totals or taxes on foreign-currency orders and receipts, or tax lines on prints.",
+          "since": "0.16.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A new health check says when the Stock by Age morning email was missed or failed.",
+          "since": "0.16.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2099,7 +2159,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.11.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2204,6 +2264,24 @@
           "since": "0.8.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Cheque Register: a setting can require a photo of every cheque the company gives",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A sale to a customer with a bounced cheque shows a warning; it never stops the sale.",
+          "since": "0.10.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The status check now shows a morning cheque reminder that was not sent.",
+          "since": "0.11.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2215,7 +2293,7 @@
       "last_stage": "production",
       "version": "0.29.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.34.1",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -2457,6 +2535,54 @@
           "text": "Recurring supplier payments: rent and contracts drafted into batches 5 days ahead, each still approved",
           "since": "0.29.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Staff payments in bank batches: expense claims, advances and end of service, approved as supplier payments",
+          "since": "0.30.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The status page now shows when bank statement reads fail, stop part-way or are late.",
+          "since": "0.31.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "It also shows when payments or requests sent to the bank are stuck or need a person.",
+          "since": "0.31.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Failed reminders and daily bank tasks are now reported instead of passing unnoticed.",
+          "since": "0.31.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A bank charge rule with no company set now counts for every company.",
+          "since": "0.32.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Supplier transfers of a payment batch can go to the bank in one file. Off until switched on.",
+          "since": "0.33.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Staff pay can go to the bank in one file after a second person approves it. Off until switched on.",
+          "since": "0.34.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A payment to a Meethaq account now goes as a transfer to another bank.",
+          "since": "0.34.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2703,10 +2829,10 @@
       "tag": "FACILITY",
       "group": "product",
       "description": "Limits and due dates of finance arrangements in one place.",
-      "stage": "building",
+      "stage": "merged",
       "last_stage": "production",
-      "version": "",
-      "version_date": "",
+      "version": "0.4.5",
+      "version_date": "2026-12-25",
       "next_version": "",
       "slices_delivered": 0,
       "note": "The first version is being built.",
@@ -2726,25 +2852,43 @@
         {
           "text": "Bank facilities: each line's limit and what is used, each drawing, and what is due to the banks.",
           "since": "0.1.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "Bank facilities: a morning email of repayments that are overdue, due today and due in the coming days.",
           "since": "0.2.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "Bank facilities: a facility lists the security cheques given to the bank for it.",
           "since": "0.3.0",
-          "state": "building",
+          "state": "merged",
           "lane": "now"
         },
         {
           "text": "Finance Facilities: an owner who only views now sees the security cheques a bank holds",
           "since": "0.3.1",
-          "state": "building",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank facilities: the morning email keeps the date and the amount to repay on one line on a phone.",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank facilities: a new report lists what is still to pay on suppliers' bills, by due date, overdue first.",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The morning email's status check now also reports an email that was not sent.",
+          "since": "0.4.4",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3042,7 +3186,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.13.2",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -3171,11 +3315,82 @@
           "since": "0.12.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Counter Sales: Counter Profit shows what the truck's stops cost at each counter, beside its profit.",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-24",
+      "tag": "HAUL",
+      "text": "5 features added to the list"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "ALIAS",
+      "text": "New: Item names: the health page now shows when a rebuild of the name search has failed. (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FRESH",
+      "text": "4 features added to the list"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: a setting can require a photo of every cheque the company gives (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "CHEQUE",
+      "text": "New: A sale to a customer with a bounced cheque shows a warning; it never stops the sale. (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "CHEQUE",
+      "text": "New: The status check now shows a morning cheque reminder that was not sent. (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "BANKMCT",
+      "text": "8 features added to the list"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FACILITY",
+      "text": "Now built, version 0.4.5"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FACILITY",
+      "text": "New: Bank facilities: the morning email keeps the date and the amount to repay on one line on a phone. (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FACILITY",
+      "text": "New: Bank facilities: a new report lists what is still to pay on suppliers' bills, by due date, overdue first. (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FACILITY",
+      "text": "New: The morning email's status check now also reports an email that was not sent. (built)"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "FACILITY",
+      "text": "4 features now built"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "COUNTER",
+      "text": "New: Counter Sales: Counter Profit shows what the truck's stops cost at each counter, beside its profit. (built)"
+    },
     {
       "date": "2026-12-24",
       "tag": "OMAN",
@@ -3410,71 +3625,6 @@
       "date": "2026-12-24",
       "tag": "RAPID",
       "text": "Version 0.12.0 is in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "RAPID",
-      "text": "Rapid Entry: shorter names in the side menu (Profiles, Settings, Entry Times): now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "RAPID",
-      "text": "Rapid Entry: keys typed while a new form opens are kept; deleting an invoice deletes its time record: now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "FRESH",
-      "text": "Version 0.13.1 is in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "FRESH",
-      "text": "7 features now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "LOCATE",
-      "text": "Version 0.3.1 is in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "LOCATE",
-      "text": "Customer Locations: the home page counts branches with no pin, code or manager; shorter menu names: now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "LOCATE",
-      "text": "Customer Locations 0.3.1: wider shortcuts on the home page, so report names are no longer cut off: now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "CHEQUE",
-      "text": "Version 0.8.0 is in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "CHEQUE",
-      "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "HELPLINK",
-      "text": "Version 0.1.1 is in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "HELPLINK",
-      "text": "Help links: the hypermarket counter screens open their own page in the staff manual: now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "COUNTER",
-      "text": "Now in production, version 0.12.0"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "COUNTER",
-      "text": "21 features now in production"
     }
   ]
 }
