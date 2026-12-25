@@ -404,37 +404,37 @@
         {
           "text": "The e-invoice button on a sales invoice lists what is missing before it offers the file.",
           "since": "0.27.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The e-invoice readiness report counts each record once and shows the full text of what is missing.",
           "since": "0.27.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A month's wages can be paid in more than one run, each run with its own file and its own payslips.",
           "since": "0.28.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A payslip in one file of the month is refused in any other file of that month.",
           "since": "0.28.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A file checked again stops when its payslips changed since the last check.",
           "since": "0.28.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Print layouts for pre-printed paper: a dot matrix tax invoice and goods received note, and an A4 invoice.",
           "since": "0.29.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -870,25 +870,25 @@
         {
           "text": "Vehicles: the monthly fuel card statement is read from its PDF and each fill is matched to a vehicle",
           "since": "0.15.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Vehicles: one person approves the whole statement, then accounts get one draft bill to check",
           "since": "0.15.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Vehicles: vehicles and their papers can be loaded from one Excel sheet, checked before anything is made",
           "since": "0.16.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Vehicles: a date that can be read two ways is never guessed; a person confirms it first",
           "since": "0.16.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1380,19 +1380,19 @@
         {
           "text": "Doc Intake: a fuel card company's monthly bill is left to the vehicles app, so it is never drafted twice",
           "since": "0.35.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Doc Intake: a warning when Stock Settings let a saved bill add buying prices without approval.",
           "since": "0.36.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Doc Intake: a warning when supplier reminders or late-order notes fail; the mailbox check gives counts.",
           "since": "0.37.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1890,7 +1890,7 @@
         {
           "text": "Rapid Entry: a profile can choose which columns the items table shows.",
           "since": "0.16.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2375,9 +2375,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.34.1",
+      "version": "0.35.0",
       "version_date": "2026-12-25",
-      "next_version": "0.35.0",
+      "next_version": "",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -2672,13 +2672,13 @@
         {
           "text": "Wages for one month can go to the bank in more than one file, each approved by a second person.",
           "since": "0.35.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A payslip already paid, or on its way to the bank, is refused in any other file of that month.",
           "since": "0.35.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2689,9 +2689,9 @@
       "description": "Compares the landed cost of goods from different markets.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.17.0",
-      "version_date": "2026-12-24",
-      "next_version": "0.17.1",
+      "version": "0.17.1",
+      "version_date": "2026-12-25",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "First version built. Not in a release yet.",
       "features": [
@@ -2830,13 +2830,13 @@
         {
           "text": "Import shipments: a shipment is marked overdue only until it reaches the port",
           "since": "0.17.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Import shipments: the message about a shipment's missing bills is easier to read",
           "since": "0.17.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3433,19 +3433,89 @@
         {
           "text": "Hypermarket counters: a price reported by a hypermarket no longer changes our price list.",
           "since": "0.13.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Hypermarket counters: a submitted counter invoice can be cancelled and corrected.",
           "since": "0.13.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-25",
+      "tag": "OMAN",
+      "text": "6 features now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "HAUL",
+      "text": "4 features now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "INTAKE",
+      "text": "Doc Intake: a fuel card company's monthly bill is left to the vehicles app, so it is never drafted twice: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "INTAKE",
+      "text": "Doc Intake: a warning when Stock Settings let a saved bill add buying prices without approval.: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "INTAKE",
+      "text": "Doc Intake: a warning when supplier reminders or late-order notes fail; the mailbox check gives counts.: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "RAPID",
+      "text": "Rapid Entry: a profile can choose which columns the items table shows.: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "BANKMCT",
+      "text": "Version 0.35.0 is on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "BANKMCT",
+      "text": "Wages for one month can go to the bank in more than one file, each approved by a second person.: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "BANKMCT",
+      "text": "A payslip already paid, or on its way to the bank, is refused in any other file of that month.: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "TRADE",
+      "text": "Version 0.17.1 is on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "TRADE",
+      "text": "Import shipments: a shipment is marked overdue only until it reaches the port: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "TRADE",
+      "text": "Import shipments: the message about a shipment's missing bills is easier to read: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "COUNTER",
+      "text": "Hypermarket counters: a price reported by a hypermarket no longer changes our price list.: now on the test system"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "COUNTER",
+      "text": "Hypermarket counters: a submitted counter invoice can be cancelled and corrected.: now on the test system"
+    },
     {
       "date": "2026-12-25",
       "tag": "OMAN",
@@ -3675,76 +3745,6 @@
       "date": "2026-12-24",
       "tag": "TRADE",
       "text": "16 features now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "MARGIN",
-      "text": "Version 0.8.1 is on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "MARGIN",
-      "text": "Price agreements in Margin Desk are now numbered one after the other.: now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "SEED",
-      "text": "Version 0.0.18 is on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "FAWTARA",
-      "text": "Version 0.7.0 is on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "FAWTARA",
-      "text": "5 features now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "OMAN",
-      "text": "12 features added to the list"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake: a line that matches no item lists near item names under Did You Mean, for a person to choose (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake 0.32.0: the odometer, pump and plate photos of a fuel fill join one draft (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake 0.33.1: a person is told when an emailed document waits; fuel photos join their draft (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "PARTNERS",
-      "text": "14 features added to the list"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: a Sales Order is saved before submit where Margin Desk asks for approval (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: an item name that finds nothing offers the nearest items to choose (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: a new supplier bill offers the supplier's unbilled goods received notes by keys (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "TRADE",
-      "text": "16 features added to the list"
     }
   ]
 }
