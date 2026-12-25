@@ -635,7 +635,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
-      "next_version": "0.16.0",
+      "next_version": "0.16.1",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -907,6 +907,12 @@
           "text": "Vehicles: a date that can be read two ways is never guessed; a person confirms it first",
           "since": "0.16.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0.",
+          "since": "0.16.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2285,7 +2291,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-22",
-      "next_version": "0.11.1",
+      "next_version": "0.12.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2413,6 +2419,12 @@
           "text": "Cheque Register works alongside the new order settings on customers. Nothing changes on its screens.",
           "since": "0.11.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque Register: load the cheques open at the start from one Excel sheet, checked before anything is made.",
+          "since": "0.12.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2989,7 +3001,7 @@
       "last_stage": "production",
       "version": "0.4.5",
       "version_date": "2026-12-25",
-      "next_version": "",
+      "next_version": "0.4.6",
       "slices_delivered": 0,
       "note": "The first version is being built.",
       "features": [
@@ -3046,6 +3058,18 @@
           "since": "0.4.4",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "A facility manager without an accounts role can now add a facility without an error message.",
+          "since": "0.4.6",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The supplier payments report now shows only to people who can open it.",
+          "since": "0.4.6",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3057,7 +3081,7 @@
       "last_stage": "production",
       "version": "0.1.1",
       "version_date": "2026-12-11",
-      "next_version": "",
+      "next_version": "0.3.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3096,6 +3120,24 @@
           "since": "0.1.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "A check that warns when any app's scheduled job did not start when it was due",
+          "since": "0.2.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "An evening summary email for the owners, with each app's figures and the checks that are not OK",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A check that warns when the evening summary was not sent",
+          "since": "0.3.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3508,6 +3550,41 @@
   "activity": [
     {
       "date": "2026-12-25",
+      "tag": "HAUL",
+      "text": "New: Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: load the cheques open at the start from one Excel sheet, checked before anything is made. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "FACILITY",
+      "text": "New: A facility manager without an accounts role can now add a facility without an error message. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "FACILITY",
+      "text": "New: The supplier payments report now shows only to people who can open it. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "PULSE",
+      "text": "New: A check that warns when any app's scheduled job did not start when it was due (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "PULSE",
+      "text": "New: An evening summary email for the owners, with each app's figures and the checks that are not OK (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "PULSE",
+      "text": "New: A check that warns when the evening summary was not sent (built)"
+    },
+    {
+      "date": "2026-12-25",
       "tag": "OMAN",
       "text": "The status page shows whether this app's daily jobs and background work ran without errors.: now on the test system"
     },
@@ -3770,41 +3847,6 @@
       "date": "2026-12-24",
       "tag": "HAUL",
       "text": "5 features added to the list"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "ALIAS",
-      "text": "New: Item names: the health page now shows when a rebuild of the name search has failed. (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "FRESH",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: a setting can require a photo of every cheque the company gives (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "CHEQUE",
-      "text": "New: A sale to a customer with a bounced cheque shows a warning; it never stops the sale. (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "CHEQUE",
-      "text": "New: The status check now shows a morning cheque reminder that was not sent. (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "BANKMCT",
-      "text": "8 features added to the list"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "FACILITY",
-      "text": "Now built, version 0.4.5"
     }
   ]
 }
