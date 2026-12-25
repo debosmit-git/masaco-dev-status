@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.21.0",
       "version_date": "2026-12-22",
-      "next_version": "0.29.0",
+      "next_version": "0.30.0",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -435,6 +435,24 @@
           "text": "Print layouts for pre-printed paper: a dot matrix tax invoice and goods received note, and an A4 invoice.",
           "since": "0.29.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "The status page shows whether this app's daily jobs and background work ran without errors.",
+          "since": "0.29.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Staff and drivers can be loaded from one Excel sheet, checked row by row before anything is made.",
+          "since": "0.30.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A person already in the system is reported, never changed; nothing is made up or submitted.",
+          "since": "0.30.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1405,7 +1423,7 @@
       "last_stage": "production",
       "version": "0.10.0",
       "version_date": "2026-12-22",
-      "next_version": "0.22.0",
+      "next_version": "0.22.1",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -2151,7 +2169,7 @@
       "last_stage": "production",
       "version": "0.3.1",
       "version_date": "2026-12-21",
-      "next_version": "",
+      "next_version": "0.6.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2232,6 +2250,30 @@
           "since": "0.3.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Customer locations: each contact can order for one, several or all of a customer's locations.",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Customer locations: a list of locations that have not ordered yet, with an order cut-off time.",
+          "since": "0.4.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Customer locations: one invoice can cover several locations, and reports split it by location.",
+          "since": "0.5.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Customer locations: load locations and contacts from an Excel sheet, checked before anything is made.",
+          "since": "0.6.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2243,7 +2285,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-22",
-      "next_version": "0.11.0",
+      "next_version": "0.11.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2365,6 +2407,12 @@
           "text": "The status check now shows a morning cheque reminder that was not sent.",
           "since": "0.11.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque Register works alongside the new order settings on customers. Nothing changes on its screens.",
+          "since": "0.11.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3059,7 +3107,7 @@
       "last_stage": "staging",
       "version": "0.0.18",
       "version_date": "2026-12-24",
-      "next_version": "",
+      "next_version": "0.0.21",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -3086,6 +3134,18 @@
           "since": "0.0.1",
           "state": "staging",
           "lane": "shipped"
+        },
+        {
+          "text": "The test data has a customer with three locations, to try ordering by location.",
+          "since": "0.0.20",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Test data: loads again over older test data without a barcode clash.",
+          "since": "0.0.21",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3449,6 +3509,41 @@
     {
       "date": "2026-12-25",
       "tag": "OMAN",
+      "text": "New: The status page shows whether this app's daily jobs and background work ran without errors. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "OMAN",
+      "text": "New: Staff and drivers can be loaded from one Excel sheet, checked row by row before anything is made. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "OMAN",
+      "text": "New: A person already in the system is reported, never changed; nothing is made up or submitted. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "LOCATE",
+      "text": "4 features added to the list"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register works alongside the new order settings on customers. Nothing changes on its screens. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "SEED",
+      "text": "New: The test data has a customer with three locations, to try ordering by location. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "SEED",
+      "text": "New: Test data: loads again over older test data without a barcode clash. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "OMAN",
       "text": "6 features now on the test system"
     },
     {
@@ -3710,41 +3805,6 @@
       "date": "2026-12-24",
       "tag": "INTAKE",
       "text": "Doc Intake 0.32.0: the odometer, pump and plate photos of a fuel fill join one draft: now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "INTAKE",
-      "text": "Doc Intake 0.33.1: a person is told when an emailed document waits; fuel photos join their draft: now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "PARTNERS",
-      "text": "14 features now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "RAPID",
-      "text": "Rapid Entry: a Sales Order is saved before submit where Margin Desk asks for approval: now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "RAPID",
-      "text": "Rapid Entry: an item name that finds nothing offers the nearest items to choose: now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "RAPID",
-      "text": "Rapid Entry: a new supplier bill offers the supplier's unbilled goods received notes by keys: now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "TRADE",
-      "text": "Version 0.17.0 is on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "TRADE",
-      "text": "16 features now on the test system"
     }
   ]
 }
