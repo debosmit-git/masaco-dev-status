@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.21.0",
       "version_date": "2026-12-22",
-      "next_version": "0.27.0",
+      "next_version": "0.29.0",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -400,6 +400,42 @@
           "since": "0.27.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "The e-invoice button on a sales invoice lists what is missing before it offers the file.",
+          "since": "0.27.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The e-invoice readiness report counts each record once and shows the full text of what is missing.",
+          "since": "0.27.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A month's wages can be paid in more than one run, each run with its own file and its own payslips.",
+          "since": "0.28.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A payslip in one file of the month is refused in any other file of that month.",
+          "since": "0.28.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A file checked again stops when its payslips changed since the last check.",
+          "since": "0.28.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Print layouts for pre-printed paper: a dot matrix tax invoice and goods received note, and an A4 invoice.",
+          "since": "0.29.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -581,7 +617,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
-      "next_version": "0.14.0",
+      "next_version": "0.16.0",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -830,6 +866,30 @@
           "since": "0.14.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Vehicles: the monthly fuel card statement is read from its PDF and each fill is matched to a vehicle",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Vehicles: one person approves the whole statement, then accounts get one draft bill to check",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Vehicles: vehicles and their papers can be loaded from one Excel sheet, checked before anything is made",
+          "since": "0.16.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Vehicles: a date that can be read two ways is never guessed; a person confirms it first",
+          "since": "0.16.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1049,7 +1109,7 @@
       "last_stage": "production",
       "version": "0.30.1",
       "version_date": "2026-12-22",
-      "next_version": "0.33.1",
+      "next_version": "0.37.0",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1315,6 +1375,24 @@
           "text": "Doc Intake 0.33.1: a person is told when an emailed document waits; fuel photos join their draft",
           "since": "0.33.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Doc Intake: a fuel card company's monthly bill is left to the vehicles app, so it is never drafted twice",
+          "since": "0.35.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Doc Intake: a warning when Stock Settings let a saved bill add buying prices without approval.",
+          "since": "0.36.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Doc Intake: a warning when supplier reminders or late-order notes fail; the mailbox check gives counts.",
+          "since": "0.37.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1655,7 +1733,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
-      "next_version": "0.15.1",
+      "next_version": "0.16.0",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1807,6 +1885,12 @@
           "text": "Rapid Entry: a new supplier bill offers the supplier's unbilled goods received notes by keys",
           "since": "0.15.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: a profile can choose which columns the items table shows.",
+          "since": "0.16.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2293,7 +2377,7 @@
       "last_stage": "production",
       "version": "0.34.1",
       "version_date": "2026-12-25",
-      "next_version": "",
+      "next_version": "0.35.0",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -2584,6 +2668,18 @@
           "since": "0.34.1",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Wages for one month can go to the bank in more than one file, each approved by a second person.",
+          "since": "0.35.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A payslip already paid, or on its way to the bank, is refused in any other file of that month.",
+          "since": "0.35.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2595,7 +2691,7 @@
       "last_stage": "production",
       "version": "0.17.0",
       "version_date": "2026-12-24",
-      "next_version": "",
+      "next_version": "0.17.1",
       "slices_delivered": 1,
       "note": "First version built. Not in a release yet.",
       "features": [
@@ -2729,6 +2825,18 @@
           "text": "Import shipments: the real cost of each one per kilogram, beside the estimate, for information only",
           "since": "0.17.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Import shipments: a shipment is marked overdue only until it reaches the port",
+          "since": "0.17.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Import shipments: the message about a shipment's missing bills is easier to read",
+          "since": "0.17.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3186,7 +3294,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
-      "next_version": "0.13.2",
+      "next_version": "0.13.4",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -3321,11 +3429,83 @@
           "since": "0.13.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: a price reported by a hypermarket no longer changes our price list.",
+          "since": "0.13.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: a submitted counter invoice can be cancelled and corrected.",
+          "since": "0.13.4",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-25",
+      "tag": "OMAN",
+      "text": "6 features added to the list"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "HAUL",
+      "text": "4 features added to the list"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake: a fuel card company's monthly bill is left to the vehicles app, so it is never drafted twice (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake: a warning when Stock Settings let a saved bill add buying prices without approval. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake: a warning when supplier reminders or late-order notes fail; the mailbox check gives counts. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: a profile can choose which columns the items table shows. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "BANKMCT",
+      "text": "New: Wages for one month can go to the bank in more than one file, each approved by a second person. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "BANKMCT",
+      "text": "New: A payslip already paid, or on its way to the bank, is refused in any other file of that month. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "TRADE",
+      "text": "New: Import shipments: a shipment is marked overdue only until it reaches the port (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "TRADE",
+      "text": "New: Import shipments: the message about a shipment's missing bills is easier to read (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: a price reported by a hypermarket no longer changes our price list. (built)"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: a submitted counter invoice can be cancelled and corrected. (built)"
+    },
     {
       "date": "2026-12-25",
       "tag": "HAUL",
@@ -3565,66 +3745,6 @@
       "date": "2026-12-24",
       "tag": "TRADE",
       "text": "16 features added to the list"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "MARGIN",
-      "text": "New: Price agreements in Margin Desk are now numbered one after the other. (built)"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "FAWTARA",
-      "text": "5 features added to the list"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "MARGIN",
-      "text": "Now on the test system, version 0.8.0"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "MARGIN",
-      "text": "11 features now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "MARGIN",
-      "text": "Version 0.8.0 is built"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "MARGIN",
-      "text": "8 features added to the list"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "OMAN",
-      "text": "Version 0.21.0 is in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "OMAN",
-      "text": "10 features now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "TANDEM",
-      "text": "Version 0.16.0 is in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "TANDEM",
-      "text": "6 features now in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "HAUL",
-      "text": "Version 0.12.0 is in production"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "HAUL",
-      "text": "4 features now in production"
     }
   ]
 }
