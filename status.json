@@ -458,7 +458,7 @@
         {
           "text": "The goods received note for dot matrix paper writes its date the same way as the invoice.",
           "since": "0.30.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1634,19 +1634,19 @@
         {
           "text": "Partner Portal: a refused request now shows in red in the staff lists. It could show in green before.",
           "since": "0.22.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Partner Portal: sales managers now have the app's tile and home page, with the delivery problems to check.",
           "since": "0.22.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Partner Portal: staff who look after the portal can now find a supplier or customer by name on its forms.",
           "since": "0.22.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1944,7 +1944,7 @@
         {
           "text": "Rapid Entry: Enter from the company now goes on to the customer instead of skipping it.",
           "since": "0.16.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2198,13 +2198,13 @@
         {
           "text": "Fresh Stock: the Loads Ready to Release card now counts what the Ripening Board shows, and opens it",
           "since": "0.16.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fresh Stock: Customer Rejections is offered only to the accounts roles that may read it",
           "since": "0.16.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2326,7 +2326,7 @@
         {
           "text": "Sales staff can open the reports on sales and unpaid invoices for each customer location.",
           "since": "0.6.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2478,7 +2478,7 @@
         {
           "text": "Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them.",
           "since": "0.12.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3201,9 +3201,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.21",
-      "version_date": "2026-12-25",
-      "next_version": "0.0.22",
+      "version": "0.0.22",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -3246,8 +3246,8 @@
         {
           "text": "Test data: sample orders name a delivery location where a customer has several.",
           "since": "0.0.22",
-          "state": "merged",
-          "lane": "now"
+          "state": "staging",
+          "lane": "shipped"
         }
       ]
     },
@@ -3611,6 +3611,61 @@
     {
       "date": "2026-12-26",
       "tag": "OMAN",
+      "text": "The goods received note for dot matrix paper writes its date the same way as the invoice.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "Partner Portal: a refused request now shows in red in the staff lists. It could show in green before.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "Partner Portal: sales managers now have the app's tile and home page, with the delivery problems to check.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "Partner Portal: staff who look after the portal can now find a supplier or customer by name on its forms.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "RAPID",
+      "text": "Rapid Entry: Enter from the company now goes on to the customer instead of skipping it.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "Fresh Stock: the Loads Ready to Release card now counts what the Ripening Board shows, and opens it: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "Fresh Stock: Customer Rejections is offered only to the accounts roles that may read it: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "LOCATE",
+      "text": "Sales staff can open the reports on sales and unpaid invoices for each customer location.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "SEED",
+      "text": "Version 0.0.22 is on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "SEED",
+      "text": "Test data: sample orders name a delivery location where a customer has several.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "OMAN",
       "text": "New: The goods received note for dot matrix paper writes its date the same way as the invoice. (built)"
     },
     {
@@ -3852,61 +3907,6 @@
       "date": "2026-12-25",
       "tag": "BANKMCT",
       "text": "A payslip already paid, or on its way to the bank, is refused in any other file of that month.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "TRADE",
-      "text": "Version 0.17.1 is on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "TRADE",
-      "text": "Import shipments: a shipment is marked overdue only until it reaches the port: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "TRADE",
-      "text": "Import shipments: the message about a shipment's missing bills is easier to read: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: a price reported by a hypermarket no longer changes our price list.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: a submitted counter invoice can be cancelled and corrected.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "OMAN",
-      "text": "6 features added to the list"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "HAUL",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake: a fuel card company's monthly bill is left to the vehicles app, so it is never drafted twice (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake: a warning when Stock Settings let a saved bill add buying prices without approval. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake: a warning when supplier reminders or late-order notes fail; the mailbox check gives counts. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: a profile can choose which columns the items table shows. (built)"
     }
   ]
 }
