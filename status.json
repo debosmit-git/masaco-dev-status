@@ -2332,7 +2332,7 @@
         {
           "text": "Customer Locations: sales forms list each customer's locations with code and city; clearer reports.",
           "since": "0.7.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2490,19 +2490,19 @@
         {
           "text": "Cheque Register: a cheque the bank paid but nobody recorded now shows on the home page",
           "since": "0.13.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Cheque Register: a saved cheque says in one line what happens next",
           "since": "0.13.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Cheque Register: a refused step keeps what you typed",
           "since": "0.13.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3041,9 +3041,9 @@
       "description": "Limits and due dates of finance arrangements in one place.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.6",
+      "version": "0.4.7",
       "version_date": "2026-12-26",
-      "next_version": "0.4.7",
+      "next_version": "",
       "slices_delivered": 4,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3104,7 +3104,7 @@
         {
           "text": "A stopped morning email job is now reported once, by the status page's own check of scheduled jobs.",
           "since": "0.4.7",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3593,6 +3593,36 @@
     {
       "date": "2026-12-26",
       "tag": "LOCATE",
+      "text": "Customer Locations: sales forms list each customer's locations with code and city; clearer reports.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "Cheque Register: a cheque the bank paid but nobody recorded now shows on the home page: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "Cheque Register: a saved cheque says in one line what happens next: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "Cheque Register: a refused step keeps what you typed: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FACILITY",
+      "text": "Version 0.4.7 is on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FACILITY",
+      "text": "A stopped morning email job is now reported once, by the status page's own check of scheduled jobs.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "LOCATE",
       "text": "New: Customer Locations: sales forms list each customer's locations with code and city; clearer reports. (built)"
     },
     {
@@ -3859,36 +3889,6 @@
       "date": "2026-12-25",
       "tag": "OMAN",
       "text": "New: A person already in the system is reported, never changed; nothing is made up or submitted. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "LOCATE",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register works alongside the new order settings on customers. Nothing changes on its screens. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "SEED",
-      "text": "New: The test data has a customer with three locations, to try ordering by location. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "SEED",
-      "text": "New: Test data: loads again over older test data without a barcode clash. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "OMAN",
-      "text": "6 features now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "HAUL",
-      "text": "4 features now on the test system"
     }
   ]
 }
