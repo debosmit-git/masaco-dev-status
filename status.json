@@ -815,15 +815,15 @@
         },
         {
           "text": "Depreciation in the cost per vehicle report",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
+          "since": "0.11.0",
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fuel and trip receipts sent by drivers in chat, made into drafts",
           "since": "",
           "state": "planned",
-          "lane": "later"
+          "lane": "next"
         },
         {
           "text": "Fuel entries need the odometer (or a fridge unit's hour meter) before they can be approved",
@@ -2658,18 +2658,6 @@
           "lane": "now"
         },
         {
-          "text": "Payroll payments sent from the ERP after a second person approves",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
-        {
-          "text": "Supplier payments sent together once a day",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
-        {
           "text": "App icon shows the Bank Muscat emblem in its corner",
           "since": "0.24.2",
           "state": "staging",
@@ -2806,8 +2794,8 @@
       "version": "0.17.1",
       "version_date": "2026-12-25",
       "next_version": "",
-      "slices_delivered": 1,
-      "note": "First version built. Not in a release yet.",
+      "slices_delivered": 17,
+      "note": "On the test system; not in daily use yet.",
       "features": [
         {
           "text": "Landed cost of a product worked out step by step, beside the price paid",
@@ -2964,33 +2952,9 @@
       "version": "0.8.1",
       "version_date": "2026-12-24",
       "next_version": "",
-      "slices_delivered": 1,
-      "note": "First version built. Not in a release yet.",
+      "slices_delivered": 8,
+      "note": "On the test system since 0.8.0; not in daily use yet.",
       "features": [
-        {
-          "text": "Sales order lines checked against a lowest margin, with a notice or an approval",
-          "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
-        },
-        {
-          "text": "Price agreements with a review date, and a count of reviews due",
-          "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
-        },
-        {
-          "text": "Purchases marked as cash buys and listed in a report",
-          "since": "0.1.0",
-          "state": "staging",
-          "lane": "now"
-        },
-        {
-          "text": "Demand forecast by product from past sales and open orders",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
         {
           "text": "A warning on a sales order below your lowest margin, or approval by a second person if you choose",
           "since": "0.1.0",
@@ -3022,7 +2986,7 @@
           "lane": "now"
         },
         {
-          "text": "A 12-week forecast of what each customer will ask for, from past sales and open orders",
+          "text": "A 12-week forecast of what will be asked for, by product or customer, from past sales and open orders",
           "since": "0.6.0",
           "state": "staging",
           "lane": "now"
@@ -3056,21 +3020,9 @@
       "version": "0.4.6",
       "version_date": "2026-12-26",
       "next_version": "",
-      "slices_delivered": 0,
-      "note": "The first version is being built.",
+      "slices_delivered": 4,
+      "note": "On the test system; not in daily use yet.",
       "features": [
-        {
-          "text": "Report of each arrangement's limit, what is used and what is free",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
-        {
-          "text": "Report of what falls due in the coming days, with a morning reminder",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
         {
           "text": "Bank facilities: each line's limit and what is used, each drawing, and what is due to the banks.",
           "since": "0.1.0",
@@ -3267,14 +3219,14 @@
     {
       "tag": "HELPLINK",
       "group": "product",
-      "description": "A link from every ERP screen to its page in the staff manual.",
+      "description": "A link from the ERP's main screens to their pages in the staff manual.",
       "stage": "production",
       "last_stage": "production",
       "version": "0.1.1",
       "version_date": "2026-12-21",
       "next_version": "",
       "slices_delivered": 1,
-      "note": "Built and on the test system only; not in daily use yet.",
+      "note": "In production since 12 December; several newer screens and most app reports have no help link yet.",
       "features": [
         {
           "text": "The menu's Documentation item opens the screen's page in the staff manual",
@@ -3610,6 +3562,16 @@
   "activity": [
     {
       "date": "2026-12-26",
+      "tag": "HAUL",
+      "text": "Depreciation in the cost per vehicle report: now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "MARGIN",
+      "text": "New: A 12-week forecast of what will be asked for, by product or customer, from past sales and open orders (on the test system)"
+    },
+    {
+      "date": "2026-12-26",
       "tag": "OMAN",
       "text": "The goods received note for dot matrix paper writes its date the same way as the invoice.: now on the test system"
     },
@@ -3897,16 +3859,6 @@
       "date": "2026-12-25",
       "tag": "BANKMCT",
       "text": "Version 0.35.0 is on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "BANKMCT",
-      "text": "Wages for one month can go to the bank in more than one file, each approved by a second person.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "BANKMCT",
-      "text": "A payslip already paid, or on its way to the bank, is refused in any other file of that month.: now on the test system"
     }
   ]
 }
