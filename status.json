@@ -1157,7 +1157,7 @@
       "last_stage": "production",
       "version": "0.37.0",
       "version_date": "2026-12-25",
-      "next_version": "",
+      "next_version": "0.37.1",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1442,6 +1442,12 @@
           "since": "0.37.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Doc Intake 0.37.1: test changes only, ready for the new location codes; nothing changes for users.",
+          "since": "0.37.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1453,7 +1459,7 @@
       "last_stage": "production",
       "version": "0.22.2",
       "version_date": "2026-12-26",
-      "next_version": "0.22.3",
+      "next_version": "0.23.0",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1678,6 +1684,12 @@
           "since": "0.22.3",
           "state": "merged",
           "lane": "now"
+        },
+        {
+          "text": "Staff give a customer's new delivery site its short code when they approve it.",
+          "since": "0.23.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1689,7 +1701,7 @@
       "last_stage": "production",
       "version": "0.5.2",
       "version_date": "2026-12-22",
-      "next_version": "0.6.3",
+      "next_version": "0.6.4",
       "slices_delivered": 1,
       "note": "Running for the live system in work groups.",
       "features": [
@@ -1810,6 +1822,12 @@
         {
           "text": "Relay lists are clearer: messages show their kind and time, bridges no longer show a stale state.",
           "since": "0.6.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Relay tests updated for location codes; no change for users.",
+          "since": "0.6.4",
           "state": "merged",
           "lane": "now"
         }
@@ -2277,7 +2295,7 @@
       "last_stage": "production",
       "version": "0.7.0",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.8.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2394,6 +2412,12 @@
           "since": "0.7.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Customer Locations: every delivery location of a customer now needs a short code for entering orders.",
+          "since": "0.8.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3504,7 +3528,7 @@
       "last_stage": "production",
       "version": "0.13.4",
       "version_date": "2026-12-25",
-      "next_version": "",
+      "next_version": "0.13.5",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -3651,11 +3675,42 @@
           "since": "0.13.4",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Counter Sales: transfers to a counter fill in its warehouse, and its draft invoices include VAT",
+          "since": "0.13.5",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-26",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake 0.37.1: test changes only, ready for the new location codes; nothing changes for users. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "New: Staff give a customer's new delivery site its short code when they approve it. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "RELAY",
+      "text": "New: Relay tests updated for location codes; no change for users. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "LOCATE",
+      "text": "New: Customer Locations: every delivery location of a customer now needs a short code for entering orders. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "COUNTER",
+      "text": "New: Counter Sales: transfers to a counter fill in its warehouse, and its draft invoices include VAT (built)"
+    },
     {
       "date": "2026-12-26",
       "tag": "OMAN",
@@ -3930,31 +3985,6 @@
       "date": "2026-12-26",
       "tag": "PARTNERS",
       "text": "Partner Portal: staff who look after the portal can now find a supplier or customer by name on its forms.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "RAPID",
-      "text": "Rapid Entry: Enter from the company now goes on to the customer instead of skipping it.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FRESH",
-      "text": "Fresh Stock: the Loads Ready to Release card now counts what the Ripening Board shows, and opens it: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FRESH",
-      "text": "Fresh Stock: Customer Rejections is offered only to the accounts roles that may read it: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "LOCATE",
-      "text": "Sales staff can open the reports on sales and unpaid invoices for each customer location.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them.: now on the test system"
     }
   ]
 }
