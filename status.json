@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.21.0",
-      "version_date": "2026-12-22",
-      "next_version": "0.30.1",
+      "version": "0.30.1",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -332,134 +332,134 @@
         {
           "text": "Oman Base: the employer's social insurance share is posted with each payroll",
           "since": "0.22.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Oman Base: payroll journal entries no longer stop at the second-person rule",
           "since": "0.22.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Social insurance rates for Omani and non-Omani staff, each with its own pay components",
           "since": "0.23.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Leave types and one leave policy made from Oman Settings, with the Labour Law's minimum as a proposal",
           "since": "0.23.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Leave requests checked: women-only and Omani-only leave, and sick leave pay tiers taken in order",
           "since": "0.23.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A day's pay divided by working days or calendar days, as Oman Settings says",
           "since": "0.23.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "End-of-service pay for non-Omani staff: the HRMS gratuity rule made from rates in Oman Settings",
           "since": "0.24.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "End-of-service liability drafted monthly or yearly per company when chosen; never by default",
           "since": "0.24.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Overtime types for day, night, rest-day and holiday work, from dated premiums with the labour law's article",
           "since": "0.27.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Other rest days for a group of staff, each with its own holiday list beside the company's",
           "since": "0.27.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Staff document types, a report of documents about to expire and an email before they do",
           "since": "0.27.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Savings scheme for non-Omani staff from dated rates that ship empty; end-of-service stops where it starts",
           "since": "0.27.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The e-invoice button on a sales invoice lists what is missing before it offers the file.",
           "since": "0.27.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The e-invoice readiness report counts each record once and shows the full text of what is missing.",
           "since": "0.27.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A month's wages can be paid in more than one run, each run with its own file and its own payslips.",
           "since": "0.28.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A payslip in one file of the month is refused in any other file of that month.",
           "since": "0.28.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A file checked again stops when its payslips changed since the last check.",
           "since": "0.28.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Print layouts for pre-printed paper: a dot matrix tax invoice and goods received note, and an A4 invoice.",
           "since": "0.29.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The status page shows whether this app's daily jobs and background work ran without errors.",
           "since": "0.29.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Staff and drivers can be loaded from one Excel sheet, checked row by row before anything is made.",
           "since": "0.30.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A person already in the system is reported, never changed; nothing is made up or submitted.",
           "since": "0.30.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The goods received note for dot matrix paper writes its date the same way as the invoice.",
           "since": "0.30.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -469,9 +469,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.16.0",
-      "version_date": "2026-12-22",
-      "next_version": "0.16.2",
+      "version": "0.16.2",
+      "version_date": "2026-12-24",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -639,9 +639,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.0",
-      "version_date": "2026-12-22",
-      "next_version": "0.16.1",
+      "version": "0.16.1",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -864,62 +864,62 @@
         {
           "text": "Delivery cost: a truck's stop at a hypermarket counter now takes its share of the run's cost.",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Delivery Cost per Customer shows stops without a customer on a line of their own.",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fleet health shows when the weekly fuel email failed in the last eight days",
           "since": "0.13.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fleet health shows when a planned service job card could not be opened",
           "since": "0.13.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Haul Fleet 0.14.0: another photo of the same fuel fill completes its draft trip expense",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Vehicles: the monthly fuel card statement is read from its PDF and each fill is matched to a vehicle",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Vehicles: one person approves the whole statement, then accounts get one draft bill to check",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Vehicles: vehicles and their papers can be loaded from one Excel sheet, checked before anything is made",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Vehicles: a date that can be read two ways is never guessed; a person confirms it first",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0.",
           "since": "0.16.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -929,9 +929,9 @@
       "description": "Alternate and local names for items, and a search that finds them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.1",
-      "version_date": "2026-12-21",
-      "next_version": "0.15.2",
+      "version": "0.15.2",
+      "version_date": "2026-12-25",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -1052,26 +1052,26 @@
         {
           "text": "Point of Sale search finds items by their other names (a setting, off by default)",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Did-you-mean suggestions for item names other apps could not match",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Item search works for store staff who may not see item aliases",
           "since": "0.14.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Item names: the health page now shows when a rebuild of the name search has failed.",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1137,9 +1137,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.30.1",
-      "version_date": "2026-12-22",
-      "next_version": "0.37.0",
+      "version": "0.37.0",
+      "version_date": "2026-12-25",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1392,38 +1392,38 @@
         {
           "text": "Doc Intake: a line that matches no item lists near item names under Did You Mean, for a person to choose",
           "since": "0.31.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Doc Intake 0.32.0: the odometer, pump and plate photos of a fuel fill join one draft",
           "since": "0.32.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Doc Intake 0.33.1: a person is told when an emailed document waits; fuel photos join their draft",
           "since": "0.33.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Doc Intake: a fuel card company's monthly bill is left to the vehicles app, so it is never drafted twice",
           "since": "0.35.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Doc Intake: a warning when Stock Settings let a saved bill add buying prices without approval.",
           "since": "0.36.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Doc Intake: a warning when supplier reminders or late-order notes fail; the mailbox check gives counts.",
           "since": "0.37.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1433,9 +1433,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.10.0",
-      "version_date": "2026-12-22",
-      "next_version": "0.22.2",
+      "version": "0.22.2",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1550,104 +1550,104 @@
         {
           "text": "Partner Portal shows notices from MASACO to its suppliers and buyers, each for chosen partners.",
           "since": "0.11.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A buyer reads its own account on the portal: invoices, payments and what is still owed.",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A supplier reads its statement and the remittances of our payments on the portal.",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A supplier reads our purchase orders to it on the portal, with what is still to deliver.",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A buyer reads its orders and deliveries on the portal, by delivery site.",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Partner Portal can email each partner its monthly statement; off until a manager turns it on.",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A buyer reads its own names for our items on the portal.",
           "since": "0.17.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The portal lists the papers MASACO needs from a partner, and the partner hands them in there.",
           "since": "0.18.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Partners ask to change their people and delivery sites on the portal; staff approve each request.",
           "since": "0.19.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A buyer reports a short, damaged or wrong delivery on the portal; staff look at it and answer.",
           "since": "0.20.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The report Portal Use shows which partners use the portal and which need a call.",
           "since": "0.21.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Opening an order or invoice from the portal's lists shows it again, not the page to place an order.",
           "since": "0.21.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Suppliers no longer see draft invoices that staff have not checked.",
           "since": "0.21.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A new check warns staff when a monthly statement email could not be sent.",
           "since": "0.22.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Partner Portal: a refused request now shows in red in the staff lists. It could show in green before.",
           "since": "0.22.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Partner Portal: sales managers now have the app's tile and home page, with the delivery problems to check.",
           "since": "0.22.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Partner Portal: staff who look after the portal can now find a supplier or customer by name on its forms.",
           "since": "0.22.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1779,9 +1779,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.0",
-      "version_date": "2026-12-22",
-      "next_version": "0.16.1",
+      "version": "0.16.1",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1920,32 +1920,32 @@
         {
           "text": "Rapid Entry: a Sales Order is saved before submit where Margin Desk asks for approval",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: an item name that finds nothing offers the nearest items to choose",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: a new supplier bill offers the supplier's unbilled goods received notes by keys",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: a profile can choose which columns the items table shows.",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: Enter from the company now goes on to the customer instead of skipping it.",
           "since": "0.16.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1955,9 +1955,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.13.1",
-      "version_date": "2026-12-22",
-      "next_version": "0.16.1",
+      "version": "0.16.1",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2168,44 +2168,44 @@
         {
           "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form",
           "since": "0.13.6",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Stock by Age shows each product group's usual stay, and the stock that has stayed longer than usual.",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Goods received notes and supplier bills record how many boxes came, and the kilograms per box.",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Store staff no longer see totals or taxes on foreign-currency orders and receipts, or tax lines on prints.",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A new health check says when the Stock by Age morning email was missed or failed.",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fresh Stock: the Loads Ready to Release card now counts what the Ripening Board shows, and opens it",
           "since": "0.16.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fresh Stock: Customer Rejections is offered only to the accounts roles that may read it",
           "since": "0.16.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2215,9 +2215,9 @@
       "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.3.1",
-      "version_date": "2026-12-21",
-      "next_version": "0.7.0",
+      "version": "0.7.0",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2302,38 +2302,38 @@
         {
           "text": "Customer locations: each contact can order for one, several or all of a customer's locations.",
           "since": "0.4.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Customer locations: a list of locations that have not ordered yet, with an order cut-off time.",
           "since": "0.4.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Customer locations: one invoice can cover several locations, and reports split it by location.",
           "since": "0.5.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Customer locations: load locations and contacts from an Excel sheet, checked before anything is made.",
           "since": "0.6.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Sales staff can open the reports on sales and unpaid invoices for each customer location.",
           "since": "0.6.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Customer Locations: sales forms list each customer's locations with code and city; clearer reports.",
           "since": "0.7.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2343,9 +2343,9 @@
       "description": "Cheques received and issued, tracked until paid, beside the accounts",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.8.0",
-      "version_date": "2026-12-22",
-      "next_version": "0.13.0",
+      "version": "0.13.0",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2454,56 +2454,56 @@
         {
           "text": "Cheque Register: a setting can require a photo of every cheque the company gives",
           "since": "0.9.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A sale to a customer with a bounced cheque shows a warning; it never stops the sale.",
           "since": "0.10.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The status check now shows a morning cheque reminder that was not sent.",
           "since": "0.11.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register works alongside the new order settings on customers. Nothing changes on its screens.",
           "since": "0.11.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register: load the cheques open at the start from one Excel sheet, checked before anything is made.",
           "since": "0.12.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them.",
           "since": "0.12.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register: a cheque the bank paid but nobody recorded now shows on the home page",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register: a saved cheque says in one line what happens next",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Cheque Register: a refused step keeps what you typed",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -3115,9 +3115,9 @@
       "description": "Health checks: each app reports whether its own work is running.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.1.1",
-      "version_date": "2026-12-11",
-      "next_version": "0.3.0",
+      "version": "0.3.0",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3160,20 +3160,20 @@
         {
           "text": "A check that warns when any app's scheduled job did not start when it was due",
           "since": "0.2.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "An evening summary email for the owners, with each app's figures and the checks that are not OK",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A check that warns when the evening summary was not sent",
           "since": "0.3.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -3436,9 +3436,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.0",
-      "version_date": "2026-12-22",
-      "next_version": "0.13.4",
+      "version": "0.13.4",
+      "version_date": "2026-12-25",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -3571,25 +3571,160 @@
         {
           "text": "Counter Sales: Counter Profit shows what the truck's stops cost at each counter, beside its profit.",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Hypermarket counters: a price reported by a hypermarket no longer changes our price list.",
           "since": "0.13.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Hypermarket counters: a submitted counter invoice can be cancelled and corrected.",
           "since": "0.13.4",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-26",
+      "tag": "OMAN",
+      "text": "Version 0.30.1 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "OMAN",
+      "text": "22 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "TANDEM",
+      "text": "Version 0.16.2 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "HAUL",
+      "text": "Version 0.16.1 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "HAUL",
+      "text": "10 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "ALIAS",
+      "text": "Version 0.15.2 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "ALIAS",
+      "text": "4 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "INTAKE",
+      "text": "Version 0.37.0 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "INTAKE",
+      "text": "6 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "Version 0.22.2 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "17 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "RAPID",
+      "text": "Version 0.16.1 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "RAPID",
+      "text": "5 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "Version 0.16.1 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "7 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "LOCATE",
+      "text": "Version 0.7.0 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "LOCATE",
+      "text": "6 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "Version 0.13.0 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "9 features now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PULSE",
+      "text": "Version 0.3.0 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PULSE",
+      "text": "A check that warns when any app's scheduled job did not start when it was due: now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PULSE",
+      "text": "An evening summary email for the owners, with each app's figures and the checks that are not OK: now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PULSE",
+      "text": "A check that warns when the evening summary was not sent: now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "COUNTER",
+      "text": "Version 0.13.4 is in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "COUNTER",
+      "text": "Counter Sales: Counter Profit shows what the truck's stops cost at each counter, beside its profit.: now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "COUNTER",
+      "text": "Hypermarket counters: a price reported by a hypermarket no longer changes our price list.: now in production"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "COUNTER",
+      "text": "Hypermarket counters: a submitted counter invoice can be cancelled and corrected.: now in production"
+    },
     {
       "date": "2026-12-26",
       "tag": "LOCATE",
@@ -3754,141 +3889,6 @@
       "date": "2026-12-26",
       "tag": "CHEQUE",
       "text": "New: Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "SEED",
-      "text": "New: Test data: sample orders name a delivery location where a customer has several. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "HAUL",
-      "text": "Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "Cheque Register: load the cheques open at the start from one Excel sheet, checked before anything is made.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FACILITY",
-      "text": "Version 0.4.6 is on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FACILITY",
-      "text": "A facility manager without an accounts role can now add a facility without an error message.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FACILITY",
-      "text": "The supplier payments report now shows only to people who can open it.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PULSE",
-      "text": "A check that warns when any app's scheduled job did not start when it was due: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PULSE",
-      "text": "An evening summary email for the owners, with each app's figures and the checks that are not OK: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PULSE",
-      "text": "A check that warns when the evening summary was not sent: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "HAUL",
-      "text": "New: Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: load the cheques open at the start from one Excel sheet, checked before anything is made. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "FACILITY",
-      "text": "New: A facility manager without an accounts role can now add a facility without an error message. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "FACILITY",
-      "text": "New: The supplier payments report now shows only to people who can open it. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "PULSE",
-      "text": "New: A check that warns when any app's scheduled job did not start when it was due (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "PULSE",
-      "text": "New: An evening summary email for the owners, with each app's figures and the checks that are not OK (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "PULSE",
-      "text": "New: A check that warns when the evening summary was not sent (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "OMAN",
-      "text": "The status page shows whether this app's daily jobs and background work ran without errors.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "OMAN",
-      "text": "Staff and drivers can be loaded from one Excel sheet, checked row by row before anything is made.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "OMAN",
-      "text": "A person already in the system is reported, never changed; nothing is made up or submitted.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "LOCATE",
-      "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "CHEQUE",
-      "text": "Cheque Register works alongside the new order settings on customers. Nothing changes on its screens.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "SEED",
-      "text": "Version 0.0.21 is on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "SEED",
-      "text": "The test data has a customer with three locations, to try ordering by location.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "SEED",
-      "text": "Test data: loads again over older test data without a barcode clash.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "OMAN",
-      "text": "New: The status page shows whether this app's daily jobs and background work ran without errors. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "OMAN",
-      "text": "New: Staff and drivers can be loaded from one Excel sheet, checked row by row before anything is made. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "OMAN",
-      "text": "New: A person already in the system is reported, never changed; nothing is made up or submitted. (built)"
     }
   ]
 }
