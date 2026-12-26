@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-25",
-  "checked": "2026-12-25",
+  "generated": "2026-12-26",
+  "checked": "2026-12-26",
   "stages": [
     {
       "key": "planned",
@@ -912,7 +912,7 @@
         {
           "text": "Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0.",
           "since": "0.16.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2424,7 +2424,7 @@
         {
           "text": "Cheque Register: load the cheques open at the start from one Excel sheet, checked before anything is made.",
           "since": "0.12.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2999,9 +2999,9 @@
       "description": "Limits and due dates of finance arrangements in one place.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.5",
-      "version_date": "2026-12-25",
-      "next_version": "0.4.6",
+      "version": "0.4.6",
+      "version_date": "2026-12-26",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "The first version is being built.",
       "features": [
@@ -3062,13 +3062,13 @@
         {
           "text": "A facility manager without an accounts role can now add a facility without an error message.",
           "since": "0.4.6",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The supplier payments report now shows only to people who can open it.",
           "since": "0.4.6",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3124,19 +3124,19 @@
         {
           "text": "A check that warns when any app's scheduled job did not start when it was due",
           "since": "0.2.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "An evening summary email for the owners, with each app's figures and the checks that are not OK",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A check that warns when the evening summary was not sent",
           "since": "0.3.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3549,6 +3549,46 @@
   ],
   "activity": [
     {
+      "date": "2026-12-26",
+      "tag": "HAUL",
+      "text": "Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "Cheque Register: load the cheques open at the start from one Excel sheet, checked before anything is made.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FACILITY",
+      "text": "Version 0.4.6 is on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FACILITY",
+      "text": "A facility manager without an accounts role can now add a facility without an error message.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FACILITY",
+      "text": "The supplier payments report now shows only to people who can open it.: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PULSE",
+      "text": "A check that warns when any app's scheduled job did not start when it was due: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PULSE",
+      "text": "An evening summary email for the owners, with each app's figures and the checks that are not OK: now on the test system"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PULSE",
+      "text": "A check that warns when the evening summary was not sent: now on the test system"
+    },
+    {
       "date": "2026-12-25",
       "tag": "HAUL",
       "text": "New: Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0. (built)"
@@ -3807,46 +3847,6 @@
       "date": "2026-12-25",
       "tag": "CHEQUE",
       "text": "Cheque Register: a setting can require a photo of every cheque the company gives: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "CHEQUE",
-      "text": "A sale to a customer with a bounced cheque shows a warning; it never stops the sale.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "CHEQUE",
-      "text": "The status check now shows a morning cheque reminder that was not sent.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "BANKMCT",
-      "text": "Version 0.34.1 is on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "BANKMCT",
-      "text": "8 features now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "FACILITY",
-      "text": "Now on the test system, version 0.4.5"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "FACILITY",
-      "text": "7 features now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "COUNTER",
-      "text": "Counter Sales: Counter Profit shows what the truck's stops cost at each counter, beside its profit.: now on the test system"
-    },
-    {
-      "date": "2026-12-24",
-      "tag": "HAUL",
-      "text": "5 features added to the list"
     }
   ]
 }
