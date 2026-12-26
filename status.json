@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.21.0",
       "version_date": "2026-12-22",
-      "next_version": "0.30.0",
+      "next_version": "0.30.1",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -453,6 +453,12 @@
           "text": "A person already in the system is reported, never changed; nothing is made up or submitted.",
           "since": "0.30.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "The goods received note for dot matrix paper writes its date the same way as the invoice.",
+          "since": "0.30.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1429,7 +1435,7 @@
       "last_stage": "production",
       "version": "0.10.0",
       "version_date": "2026-12-22",
-      "next_version": "0.22.1",
+      "next_version": "0.22.2",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1624,6 +1630,24 @@
           "since": "0.22.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Partner Portal: a refused request now shows in red in the staff lists. It could show in green before.",
+          "since": "0.22.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Partner Portal: sales managers now have the app's tile and home page, with the delivery problems to check.",
+          "since": "0.22.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Partner Portal: staff who look after the portal can now find a supplier or customer by name on its forms.",
+          "since": "0.22.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1757,7 +1781,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-22",
-      "next_version": "0.16.0",
+      "next_version": "0.16.1",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -1916,6 +1940,12 @@
           "since": "0.16.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: Enter from the company now goes on to the customer instead of skipping it.",
+          "since": "0.16.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1927,7 +1957,7 @@
       "last_stage": "production",
       "version": "0.13.1",
       "version_date": "2026-12-22",
-      "next_version": "0.16.0",
+      "next_version": "0.16.1",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2164,6 +2194,18 @@
           "since": "0.16.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Fresh Stock: the Loads Ready to Release card now counts what the Ripening Board shows, and opens it",
+          "since": "0.16.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh Stock: Customer Rejections is offered only to the accounts roles that may read it",
+          "since": "0.16.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2175,7 +2217,7 @@
       "last_stage": "production",
       "version": "0.3.1",
       "version_date": "2026-12-21",
-      "next_version": "0.6.0",
+      "next_version": "0.6.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2280,6 +2322,12 @@
           "since": "0.6.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Sales staff can open the reports on sales and unpaid invoices for each customer location.",
+          "since": "0.6.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2291,7 +2339,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-22",
-      "next_version": "0.12.0",
+      "next_version": "0.12.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2425,6 +2473,12 @@
           "text": "Cheque Register: load the cheques open at the start from one Excel sheet, checked before anything is made.",
           "since": "0.12.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them.",
+          "since": "0.12.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3149,7 +3203,7 @@
       "last_stage": "staging",
       "version": "0.0.21",
       "version_date": "2026-12-25",
-      "next_version": "",
+      "next_version": "0.0.22",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -3188,6 +3242,12 @@
           "since": "0.0.21",
           "state": "staging",
           "lane": "shipped"
+        },
+        {
+          "text": "Test data: sample orders name a delivery location where a customer has several.",
+          "since": "0.0.22",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3550,6 +3610,56 @@
   "activity": [
     {
       "date": "2026-12-26",
+      "tag": "OMAN",
+      "text": "New: The goods received note for dot matrix paper writes its date the same way as the invoice. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: a refused request now shows in red in the staff lists. It could show in green before. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: sales managers now have the app's tile and home page, with the delivery problems to check. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: staff who look after the portal can now find a supplier or customer by name on its forms. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: Enter from the company now goes on to the customer instead of skipping it. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "New: Fresh Stock: the Loads Ready to Release card now counts what the Ripening Board shows, and opens it (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "New: Fresh Stock: Customer Rejections is offered only to the accounts roles that may read it (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "LOCATE",
+      "text": "New: Sales staff can open the reports on sales and unpaid invoices for each customer location. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "SEED",
+      "text": "New: Test data: sample orders name a delivery location where a customer has several. (built)"
+    },
+    {
+      "date": "2026-12-26",
       "tag": "HAUL",
       "text": "Fleet: the settings page now shows the 10% fuel limit already in use, instead of 0.: now on the test system"
     },
@@ -3797,56 +3907,6 @@
       "date": "2026-12-25",
       "tag": "RAPID",
       "text": "New: Rapid Entry: a profile can choose which columns the items table shows. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "BANKMCT",
-      "text": "New: Wages for one month can go to the bank in more than one file, each approved by a second person. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "BANKMCT",
-      "text": "New: A payslip already paid, or on its way to the bank, is refused in any other file of that month. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "TRADE",
-      "text": "New: Import shipments: a shipment is marked overdue only until it reaches the port (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "TRADE",
-      "text": "New: Import shipments: the message about a shipment's missing bills is easier to read (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: a price reported by a hypermarket no longer changes our price list. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: a submitted counter invoice can be cancelled and corrected. (built)"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "HAUL",
-      "text": "5 features now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "ALIAS",
-      "text": "Item names: the health page now shows when a rebuild of the name search has failed.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "FRESH",
-      "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "CHEQUE",
-      "text": "Cheque Register: a setting can require a photo of every cheque the company gives: now on the test system"
     }
   ]
 }
