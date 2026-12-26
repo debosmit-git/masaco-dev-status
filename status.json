@@ -2217,7 +2217,7 @@
       "last_stage": "production",
       "version": "0.3.1",
       "version_date": "2026-12-21",
-      "next_version": "0.6.1",
+      "next_version": "0.7.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2328,6 +2328,12 @@
           "since": "0.6.1",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Customer Locations: sales forms list each customer's locations with code and city; clearer reports.",
+          "since": "0.7.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2339,7 +2345,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-22",
-      "next_version": "0.12.1",
+      "next_version": "0.13.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2479,6 +2485,24 @@
           "text": "Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them.",
           "since": "0.12.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque Register: a cheque the bank paid but nobody recorded now shows on the home page",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque Register: a saved cheque says in one line what happens next",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque Register: a refused step keeps what you typed",
+          "since": "0.13.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3019,7 +3043,7 @@
       "last_stage": "production",
       "version": "0.4.6",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.4.7",
       "slices_delivered": 4,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3075,6 +3099,12 @@
           "text": "The supplier payments report now shows only to people who can open it.",
           "since": "0.4.6",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "A stopped morning email job is now reported once, by the status page's own check of scheduled jobs.",
+          "since": "0.4.7",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3562,6 +3592,31 @@
   "activity": [
     {
       "date": "2026-12-26",
+      "tag": "LOCATE",
+      "text": "New: Customer Locations: sales forms list each customer's locations with code and city; clearer reports. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: a cheque the bank paid but nobody recorded now shows on the home page (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: a saved cheque says in one line what happens next (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "New: Cheque Register: a refused step keeps what you typed (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FACILITY",
+      "text": "New: A stopped morning email job is now reported once, by the status page's own check of scheduled jobs. (built)"
+    },
+    {
+      "date": "2026-12-26",
       "tag": "HAUL",
       "text": "Depreciation in the cost per vehicle report: now in production"
     },
@@ -3834,31 +3889,6 @@
       "date": "2026-12-25",
       "tag": "HAUL",
       "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "INTAKE",
-      "text": "Doc Intake: a fuel card company's monthly bill is left to the vehicles app, so it is never drafted twice: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "INTAKE",
-      "text": "Doc Intake: a warning when Stock Settings let a saved bill add buying prices without approval.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "INTAKE",
-      "text": "Doc Intake: a warning when supplier reminders or late-order notes fail; the mailbox check gives counts.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "RAPID",
-      "text": "Rapid Entry: a profile can choose which columns the items table shows.: now on the test system"
-    },
-    {
-      "date": "2026-12-25",
-      "tag": "BANKMCT",
-      "text": "Version 0.35.0 is on the test system"
     }
   ]
 }
