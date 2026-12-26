@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.30.1",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.31.0",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -460,6 +460,18 @@
           "since": "0.30.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Tax invoices print the customer's order number and the delivery location.",
+          "since": "0.31.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The dot matrix invoice has an item code column and a foot with total quantity and Received By.",
+          "since": "0.31.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -471,7 +483,7 @@
       "last_stage": "production",
       "version": "0.16.2",
       "version_date": "2026-12-24",
-      "next_version": "",
+      "next_version": "0.17.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -630,6 +642,12 @@
           "since": "0.16.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "A draft stock count now says how many products in stock have no value yet.",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1435,7 +1453,7 @@
       "last_stage": "production",
       "version": "0.22.2",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.22.3",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1648,6 +1666,18 @@
           "since": "0.22.2",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "The partner portal fits small phones: a long name no longer pushes the page sideways.",
+          "since": "0.22.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Each entry of the supplier's menu stays on one line.",
+          "since": "0.22.3",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1659,7 +1689,7 @@
       "last_stage": "production",
       "version": "0.5.2",
       "version_date": "2026-12-22",
-      "next_version": "",
+      "next_version": "0.6.3",
       "slices_delivered": 1,
       "note": "Running for the live system in work groups.",
       "features": [
@@ -1770,6 +1800,18 @@
           "since": "0.5.2",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Relay screens are plainer: readable titles, commands and alerts, and fewer ID columns.",
+          "since": "0.6.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Relay lists are clearer: messages show their kind and time, bridges no longer show a stale state.",
+          "since": "0.6.3",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1957,7 +1999,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.17.1",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2206,6 +2248,24 @@
           "since": "0.16.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Fresh Stock: new report Stock Without Value lists products in stock with no value, which a stock count refuses",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh Stock: a draft stock count shows how many products have no value, with a link to that report",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh Stock: the Ripening Load list shows each product's name, not only its code.",
+          "since": "0.17.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2345,7 +2405,7 @@
       "last_stage": "production",
       "version": "0.13.0",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.13.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2504,6 +2564,12 @@
           "since": "0.13.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Cheques: an older security cheque no longer shows as not saved when it is opened.",
+          "since": "0.13.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3593,6 +3659,61 @@
     {
       "date": "2026-12-26",
       "tag": "OMAN",
+      "text": "New: Tax invoices print the customer's order number and the delivery location. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "OMAN",
+      "text": "New: The dot matrix invoice has an item code column and a foot with total quantity and Received By. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "TANDEM",
+      "text": "New: A draft stock count now says how many products in stock have no value yet. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "New: The partner portal fits small phones: a long name no longer pushes the page sideways. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "PARTNERS",
+      "text": "New: Each entry of the supplier's menu stays on one line. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "RELAY",
+      "text": "New: Relay screens are plainer: readable titles, commands and alerts, and fewer ID columns. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "RELAY",
+      "text": "New: Relay lists are clearer: messages show their kind and time, bridges no longer show a stale state. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "New: Fresh Stock: new report Stock Without Value lists products in stock with no value, which a stock count refuses (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "New: Fresh Stock: a draft stock count shows how many products have no value, with a link to that report (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "FRESH",
+      "text": "New: Fresh Stock: the Ripening Load list shows each product's name, not only its code. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "CHEQUE",
+      "text": "New: Cheques: an older security cheque no longer shows as not saved when it is opened. (built)"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "OMAN",
       "text": "Version 0.30.1 is in production"
     },
     {
@@ -3834,61 +3955,6 @@
       "date": "2026-12-26",
       "tag": "CHEQUE",
       "text": "Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "SEED",
-      "text": "Version 0.0.22 is on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "SEED",
-      "text": "Test data: sample orders name a delivery location where a customer has several.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "OMAN",
-      "text": "New: The goods received note for dot matrix paper writes its date the same way as the invoice. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PARTNERS",
-      "text": "New: Partner Portal: a refused request now shows in red in the staff lists. It could show in green before. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PARTNERS",
-      "text": "New: Partner Portal: sales managers now have the app's tile and home page, with the delivery problems to check. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PARTNERS",
-      "text": "New: Partner Portal: staff who look after the portal can now find a supplier or customer by name on its forms. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: Enter from the company now goes on to the customer instead of skipping it. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FRESH",
-      "text": "New: Fresh Stock: the Loads Ready to Release card now counts what the Ripening Board shows, and opens it (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FRESH",
-      "text": "New: Fresh Stock: Customer Rejections is offered only to the accounts roles that may read it (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "LOCATE",
-      "text": "New: Sales staff can open the reports on sales and unpaid invoices for each customer location. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: accounts staff can enter a new cheque with its photo; saved cheques stay locked for them. (built)"
     }
   ]
 }
