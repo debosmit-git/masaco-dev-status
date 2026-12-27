@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.30.1",
       "version_date": "2026-12-26",
-      "next_version": "0.32.3",
+      "next_version": "0.32.4",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -514,6 +514,12 @@
           "since": "0.32.3",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Oman Base 0.32.4: VAT setup names products without a VAT class first and says why invoices stop",
+          "since": "0.32.4",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -525,7 +531,7 @@
       "last_stage": "production",
       "version": "0.16.2",
       "version_date": "2026-12-24",
-      "next_version": "0.17.1",
+      "next_version": "0.17.2",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -696,6 +702,12 @@
           "since": "0.17.1",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Period invoices and replacement notes print with the letter head of the company that holds the stock",
+          "since": "0.17.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -707,7 +719,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.17.0",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -986,6 +998,24 @@
           "since": "0.16.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Fleet: accounts staff can read delivery trips and open the fleet home page, once access is applied.",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fleet: clearer names, status colours and column widths on the fleet screens and reports.",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fleet: the settings screen is split into four tabs with shorter guidance.",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -997,7 +1027,7 @@
       "last_stage": "production",
       "version": "0.15.2",
       "version_date": "2026-12-25",
-      "next_version": "0.15.3",
+      "next_version": "0.16.0",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -1143,6 +1173,12 @@
           "text": "Item Alias: the Party box of the Partner Item Names report finds customers and suppliers",
           "since": "0.15.3",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Item Alias: an old code that now means several products shows them all, in order",
+          "since": "0.16.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1913,7 +1949,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "0.18.1",
+      "next_version": "0.18.2",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2102,6 +2138,24 @@
           "since": "0.18.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Lines typed straight after choosing a delivery location are kept.",
+          "since": "0.18.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Lines typed straight after choosing from a short list (which customer, which item) are kept.",
+          "since": "0.18.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A first letter typed right after the customer is no longer lost when the form redraws the line.",
+          "since": "0.18.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2113,7 +2167,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "0.17.7",
+      "next_version": "0.17.8",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2409,6 +2463,12 @@
           "text": "Fresh produce: setup screens are for the fresh stock manager; store staff still choose rooms on a load.",
           "since": "0.17.7",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh produce: store staff see the Past Shelf Life and Due Soon cards again.",
+          "since": "0.17.8",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3816,7 +3876,7 @@
       "last_stage": "production",
       "version": "0.13.4",
       "version_date": "2026-12-25",
-      "next_version": "0.13.6",
+      "next_version": "0.13.7",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -3975,11 +4035,72 @@
           "since": "0.13.6",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: the made-up demo records match the new product list. Nothing changes for staff.",
+          "since": "0.13.7",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-27",
+      "tag": "OMAN",
+      "text": "New: Oman Base 0.32.4: VAT setup names products without a VAT class first and says why invoices stop (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TANDEM",
+      "text": "New: Period invoices and replacement notes print with the letter head of the company that holds the stock (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "HAUL",
+      "text": "New: Fleet: accounts staff can read delivery trips and open the fleet home page, once access is applied. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "HAUL",
+      "text": "New: Fleet: clearer names, status colours and column widths on the fleet screens and reports. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "HAUL",
+      "text": "New: Fleet: the settings screen is split into four tabs with shorter guidance. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "ALIAS",
+      "text": "New: Item Alias: an old code that now means several products shows them all, in order (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "New: Lines typed straight after choosing a delivery location are kept. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "New: Lines typed straight after choosing from a short list (which customer, which item) are kept. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "New: A first letter typed right after the customer is no longer lost when the form redraws the line. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "New: Fresh produce: store staff see the Past Shelf Life and Due Soon cards again. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: the made-up demo records match the new product list. Nothing changes for staff. (built)"
+    },
     {
       "date": "2026-12-27",
       "tag": "OMAN",
@@ -4224,61 +4345,6 @@
       "date": "2026-12-27",
       "tag": "OMAN",
       "text": "New: Oman Base 0.32.2: its tests run the same across midnight and with customer locations; no change for users (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: letters typed right after the customer are kept while the form fills in its details (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: old account numbers in both companies' books are listed with their company (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: F9 on a purchase bill also offers receipts entered without a price (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FRESH",
-      "text": "New: Fresh produce: two reports open from the first of the month, and Stock by Age fits a laptop screen. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FRESH",
-      "text": "New: Fresh produce: setup screens are for the fresh stock manager; store staff still choose rooms on a load. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "OMAN",
-      "text": "7 features now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TANDEM",
-      "text": "A draft stock count now says how many products in stock have no value yet.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "INTAKE",
-      "text": "Doc Intake 0.37.1: test changes only, ready for the new location codes; nothing changes for users.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "INTAKE",
-      "text": "Doc Intake 0.38.0: an order for a branch with its own old price list is priced from that list.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "PARTNERS",
-      "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RELAY",
-      "text": "Relay screens are plainer: readable titles, commands and alerts, and fewer ID columns.: now on the test system"
     }
   ]
 }
