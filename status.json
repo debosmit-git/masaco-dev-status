@@ -518,7 +518,7 @@
         {
           "text": "Oman Base 0.32.4: VAT setup names products without a VAT class first and says why invoices stop",
           "since": "0.32.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -706,7 +706,7 @@
         {
           "text": "Period invoices and replacement notes print with the letter head of the company that holds the stock",
           "since": "0.17.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1002,19 +1002,19 @@
         {
           "text": "Fleet: accounts staff can read delivery trips and open the fleet home page, once access is applied.",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fleet: clearer names, status colours and column widths on the fleet screens and reports.",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fleet: the settings screen is split into four tabs with shorter guidance.",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1178,7 +1178,7 @@
         {
           "text": "Item Alias: an old code that now means several products shows them all, in order",
           "since": "0.16.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2142,19 +2142,19 @@
         {
           "text": "Lines typed straight after choosing a delivery location are kept.",
           "since": "0.18.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Lines typed straight after choosing from a short list (which customer, which item) are kept.",
           "since": "0.18.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A first letter typed right after the customer is no longer lost when the form redraws the line.",
           "since": "0.18.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2468,7 +2468,7 @@
         {
           "text": "Fresh produce: store staff see the Past Shelf Life and Due Soon cards again.",
           "since": "0.17.8",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4039,13 +4039,68 @@
         {
           "text": "Hypermarket counters: the made-up demo records match the new product list. Nothing changes for staff.",
           "since": "0.13.7",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-27",
+      "tag": "OMAN",
+      "text": "Oman Base 0.32.4: VAT setup names products without a VAT class first and says why invoices stop: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TANDEM",
+      "text": "Period invoices and replacement notes print with the letter head of the company that holds the stock: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "HAUL",
+      "text": "Fleet: accounts staff can read delivery trips and open the fleet home page, once access is applied.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "HAUL",
+      "text": "Fleet: clearer names, status colours and column widths on the fleet screens and reports.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "HAUL",
+      "text": "Fleet: the settings screen is split into four tabs with shorter guidance.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "ALIAS",
+      "text": "Item Alias: an old code that now means several products shows them all, in order: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "Lines typed straight after choosing a delivery location are kept.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "Lines typed straight after choosing from a short list (which customer, which item) are kept.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "A first letter typed right after the customer is no longer lost when the form redraws the line.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "Fresh produce: store staff see the Past Shelf Life and Due Soon cards again.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "COUNTER",
+      "text": "Hypermarket counters: the made-up demo records match the new product list. Nothing changes for staff.: now on the test system"
+    },
     {
       "date": "2026-12-27",
       "tag": "OMAN",
@@ -4290,61 +4345,6 @@
       "date": "2026-12-27",
       "tag": "FACILITY",
       "text": "New: Finance Facilities 0.4.8: the report of limits and use has one name in the menu and on its page. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "New: Finance Facilities 0.4.8: each report says why it shows no totals and what to do when it is empty. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "New: Finance Facilities 0.4.8: the supplier payments table fits a small screen. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "HELPLINK",
-      "text": "New: Help links: the reports of the ERP's own apps open their page in the staff manual (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "HELPLINK",
-      "text": "New: Help links: home pages and Site Health carry the question-mark icon too (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "OMAN",
-      "text": "Oman Base 0.32.2: its tests run the same across midnight and with customer locations; no change for users: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RAPID",
-      "text": "Rapid Entry: letters typed right after the customer are kept while the form fills in its details: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RAPID",
-      "text": "Rapid Entry: old account numbers in both companies' books are listed with their company: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RAPID",
-      "text": "Rapid Entry: F9 on a purchase bill also offers receipts entered without a price: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FRESH",
-      "text": "Fresh produce: two reports open from the first of the month, and Stock by Age fits a laptop screen.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FRESH",
-      "text": "Fresh produce: setup screens are for the fresh stock manager; store staff still choose rooms on a load.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "OMAN",
-      "text": "New: Oman Base 0.32.2: its tests run the same across midnight and with customer locations; no change for users (built)"
     }
   ]
 }
