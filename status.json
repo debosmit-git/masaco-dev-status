@@ -1942,7 +1942,7 @@
         {
           "text": "Relay health check now speaks of one bridge in plain words.",
           "since": "0.6.5",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2480,7 +2480,7 @@
         {
           "text": "Fresh produce: the workspace cards count the company a user limited to one company may see.",
           "since": "0.17.9",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2861,9 +2861,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.36.0",
+      "version": "0.37.0",
       "version_date": "2026-12-27",
-      "next_version": "0.37.0",
+      "next_version": "",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -3176,13 +3176,13 @@
         {
           "text": "An owner approving wages now sees whose account changed since their last payment.",
           "since": "0.37.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "It also names anyone paid through the bank for the first time.",
           "since": "0.37.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3193,9 +3193,9 @@
       "description": "Compares the landed cost of goods from different markets.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "version_date": "2026-12-27",
-      "next_version": "0.18.1",
+      "next_version": "",
       "slices_delivered": 17,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3364,19 +3364,19 @@
         {
           "text": "The list for adding orders to a shipment shows only orders that still have goods to ship.",
           "since": "0.18.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A shipment's print carries the right name in the letterhead.",
           "since": "0.18.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The cost per shipment report takes less room across the screen.",
           "since": "0.18.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3387,9 +3387,9 @@
       "description": "Checks on order margins, price reviews and buying.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.10.0",
+      "version": "0.10.1",
       "version_date": "2026-12-27",
-      "next_version": "0.10.1",
+      "next_version": "",
       "slices_delivered": 8,
       "note": "On the test system since 0.8.0; not in daily use yet.",
       "features": [
@@ -3480,19 +3480,19 @@
         {
           "text": "Margin Desk: amounts and quantities are no longer cut off in its reports.",
           "since": "0.10.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Margin Desk: the list of lowest margins shows each margin as a number, also on a small screen.",
           "since": "0.10.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Margin Desk: the home page has no empty places, and Cash Buys says why it is empty.",
           "since": "0.10.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3503,9 +3503,9 @@
       "description": "Limits and due dates of finance arrangements in one place.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.8",
+      "version": "0.4.9",
       "version_date": "2026-12-27",
-      "next_version": "0.4.9",
+      "next_version": "",
       "slices_delivered": 4,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3590,7 +3590,7 @@
         {
           "text": "Finance Facilities: the supplier payments table shows the whole date, and period names fit their box.",
           "since": "0.4.9",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3669,9 +3669,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.25",
+      "version": "0.0.26",
       "version_date": "2026-12-27",
-      "next_version": "0.0.26",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -3726,8 +3726,8 @@
         {
           "text": "Test data: the product list is the prepared list, one product per country, with old codes.",
           "since": "0.0.26",
-          "state": "merged",
-          "lane": "now"
+          "state": "staging",
+          "lane": "shipped"
         }
       ]
     },
@@ -3795,7 +3795,7 @@
         {
           "text": "Help links: two more screens open their own section of the staff manual",
           "since": "0.2.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3806,9 +3806,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "version_date": "2026-12-27",
-      "next_version": "0.7.1",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -3947,13 +3947,13 @@
         {
           "text": "An e-invoice refused by the network now shows as refused, with the reason, and can be cancelled.",
           "since": "0.7.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A refused e-invoice is no longer sent again by itself.",
           "since": "0.7.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4135,13 +4135,123 @@
         {
           "text": "Counters: Restock sends only ticked lines; new counts show the last day with sales reported.",
           "since": "0.13.8",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-27",
+      "tag": "RELAY",
+      "text": "Relay health check now speaks of one bridge in plain words.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "Fresh produce: the workspace cards count the company a user limited to one company may see.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "BANKMCT",
+      "text": "Version 0.37.0 is on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "BANKMCT",
+      "text": "An owner approving wages now sees whose account changed since their last payment.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "BANKMCT",
+      "text": "It also names anyone paid through the bank for the first time.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TRADE",
+      "text": "Version 0.18.1 is on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TRADE",
+      "text": "The list for adding orders to a shipment shows only orders that still have goods to ship.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TRADE",
+      "text": "A shipment's print carries the right name in the letterhead.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TRADE",
+      "text": "The cost per shipment report takes less room across the screen.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "MARGIN",
+      "text": "Version 0.10.1 is on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "MARGIN",
+      "text": "Margin Desk: amounts and quantities are no longer cut off in its reports.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "MARGIN",
+      "text": "Margin Desk: the list of lowest margins shows each margin as a number, also on a small screen.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "MARGIN",
+      "text": "Margin Desk: the home page has no empty places, and Cash Buys says why it is empty.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FACILITY",
+      "text": "Version 0.4.9 is on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FACILITY",
+      "text": "Finance Facilities: the supplier payments table shows the whole date, and period names fit their box.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "SEED",
+      "text": "Version 0.0.26 is on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "SEED",
+      "text": "Test data: the product list is the prepared list, one product per country, with old codes.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "HELPLINK",
+      "text": "Help links: two more screens open their own section of the staff manual: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FAWTARA",
+      "text": "Version 0.7.1 is on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FAWTARA",
+      "text": "An e-invoice refused by the network now shows as refused, with the reason, and can be cancelled.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FAWTARA",
+      "text": "A refused e-invoice is no longer sent again by itself.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "COUNTER",
+      "text": "Counters: Restock sends only ticked lines; new counts show the last day with sales reported.: now on the test system"
+    },
     {
       "date": "2026-12-27",
       "tag": "RELAY",
@@ -4331,116 +4441,6 @@
       "date": "2026-12-27",
       "tag": "COUNTER",
       "text": "New: Hypermarket counters: the made-up demo records match the new product list. Nothing changes for staff. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "OMAN",
-      "text": "Oman Base 0.32.3: the bilingual tax invoice prints the company letter head on plain paper: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TANDEM",
-      "text": "Stock count between the companies: the note on products without a value now shows only once: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "ALIAS",
-      "text": "Item Alias: the Party box of the Partner Item Names report finds customers and suppliers: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "PARTNERS",
-      "text": "Partner Portal: on a phone, the menu at the bottom keeps each label on one line.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "LOCATE",
-      "text": "Only a manager can change which old account a customer's location belongs to.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "CHEQUE",
-      "text": "Cheque lists show names in more room, and no column twice.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "CHEQUE",
-      "text": "The button for a cheque's next step stands out, and refusals name the cheque number.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "Version 0.36.0 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "The person who prepares a payment can no longer match it to the bank statement.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "One named person puts wages up for payment, and an owner always approves.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "Owners can open the records behind a payment before they approve it.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "Version 0.18.0 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "The store now has Trade Intel's home page and menu, with Import Shipments and Expected Arrivals.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "Screens, reports and prints corrected after the check of 25 December; names now match the menu.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "Costs and Bills has a print that shows the real cost beside the estimate.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "MARGIN",
-      "text": "Version 0.10.0 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "MARGIN",
-      "text": "5 features now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "Version 0.4.8 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "Finance Facilities 0.4.8: the report of limits and use has one name in the menu and on its page.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "Finance Facilities 0.4.8: each report says why it shows no totals and what to do when it is empty.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "Finance Facilities 0.4.8: the supplier payments table fits a small screen.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "HELPLINK",
-      "text": "Help links: the reports of the ERP's own apps open their page in the staff manual: now on the test system"
     }
   ]
 }
