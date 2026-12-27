@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "checked": "2026-12-27",
   "stages": [
     {
@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.30.1",
       "version_date": "2026-12-26",
-      "next_version": "0.31.0",
+      "next_version": "0.32.1",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -470,6 +470,36 @@
         {
           "text": "The dot matrix invoice has an item code column and a foot with total quantity and Received By.",
           "since": "0.31.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base 0.31.1: opening balances entered with the opening invoice tool pass the second-person rule",
+          "since": "0.31.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base 0.31.1: a bill marked as opening by hand still needs a second person to submit it",
+          "since": "0.31.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base 0.32.0: staff find a supplier by the code it had in the old system, also in Rapid Entry",
+          "since": "0.32.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base 0.32.0: only a System Manager can set or correct a supplier's old code",
+          "since": "0.32.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base 0.32.1: an employee field finds a person by the staff number used before",
+          "since": "0.32.1",
           "state": "merged",
           "lane": "now"
         }
@@ -1157,7 +1187,7 @@
       "last_stage": "production",
       "version": "0.37.0",
       "version_date": "2026-12-25",
-      "next_version": "0.37.1",
+      "next_version": "0.38.0",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1448,6 +1478,12 @@
           "since": "0.37.1",
           "state": "merged",
           "lane": "now"
+        },
+        {
+          "text": "Doc Intake 0.38.0: an order for a branch with its own old price list is priced from that list.",
+          "since": "0.38.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1459,7 +1495,7 @@
       "last_stage": "production",
       "version": "0.22.2",
       "version_date": "2026-12-26",
-      "next_version": "0.23.0",
+      "next_version": "0.23.2",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1690,6 +1726,12 @@
           "since": "0.23.0",
           "state": "merged",
           "lane": "now"
+        },
+        {
+          "text": "Partner Portal: a site approved without a code gets the next number by itself, shown on the request.",
+          "since": "0.23.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1841,7 +1883,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.17.0",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2006,6 +2048,12 @@
           "since": "0.16.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Rapid Entry: an old code typed from the keyboard now finds its customer, supplier, delivery place or item.",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2017,7 +2065,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "0.17.1",
+      "next_version": "0.17.6",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2284,6 +2332,24 @@
           "since": "0.17.1",
           "state": "merged",
           "lane": "now"
+        },
+        {
+          "text": "Fresh Stock: Cold Room Fill says where to set up the cold rooms when there are none.",
+          "since": "0.17.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh Stock: Order Suggestions' sales days filter has a shorter name that fits.",
+          "since": "0.17.5",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh Stock: a new Ripening Load no longer opens on a series code field.",
+          "since": "0.17.6",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2295,7 +2361,7 @@
       "last_stage": "production",
       "version": "0.7.0",
       "version_date": "2026-12-26",
-      "next_version": "0.8.0",
+      "next_version": "0.11.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2416,6 +2482,48 @@
         {
           "text": "Customer Locations: every delivery location of a customer now needs a short code for entering orders.",
           "since": "0.8.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Each customer location now gets its own number by itself.",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Staff can find a location by the number it had in the old system.",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Choosing a location on an order brings in the prices agreed for it.",
+          "since": "0.9.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Two companies' old customer and site numbers can now be the same without a clash.",
+          "since": "0.10.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "An old customer account now says which company's earlier system it came from.",
+          "since": "0.10.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A customer's location can now have a price list of its own, which its orders and invoices use.",
+          "since": "0.11.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Notes for staff on a location or an order are no longer on its print.",
+          "since": "0.11.0",
           "state": "merged",
           "lane": "now"
         }
@@ -3275,7 +3383,7 @@
       "last_stage": "staging",
       "version": "0.0.22",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.0.25",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -3320,6 +3428,12 @@
           "since": "0.0.22",
           "state": "staging",
           "lane": "shipped"
+        },
+        {
+          "text": "Test data: the two test companies can take the real companies' names, marked (Test)",
+          "since": "0.0.24",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3528,7 +3642,7 @@
       "last_stage": "production",
       "version": "0.13.4",
       "version_date": "2026-12-25",
-      "next_version": "0.13.5",
+      "next_version": "0.13.6",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -3681,11 +3795,67 @@
           "since": "0.13.5",
           "state": "merged",
           "lane": "now"
+        },
+        {
+          "text": "Each hypermarket counter's invoice now carries the address of its own branch",
+          "since": "0.13.6",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-27",
+      "tag": "OMAN",
+      "text": "5 features added to the list"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake 0.38.0: an order for a branch with its own old price list is priced from that list. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: a site approved without a code gets the next number by itself, shown on the request. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: an old code typed from the keyboard now finds its customer, supplier, delivery place or item. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "New: Fresh Stock: Cold Room Fill says where to set up the cold rooms when there are none. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "New: Fresh Stock: Order Suggestions' sales days filter has a shorter name that fits. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "New: Fresh Stock: a new Ripening Load no longer opens on a series code field. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "LOCATE",
+      "text": "7 features added to the list"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "SEED",
+      "text": "New: Test data: the two test companies can take the real companies' names, marked (Test) (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "COUNTER",
+      "text": "New: Each hypermarket counter's invoice now carries the address of its own branch (built)"
+    },
     {
       "date": "2026-12-26",
       "tag": "INTAKE",
@@ -3935,56 +4105,6 @@
       "date": "2026-12-26",
       "tag": "LOCATE",
       "text": "New: Customer Locations: sales forms list each customer's locations with code and city; clearer reports. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: a cheque the bank paid but nobody recorded now shows on the home page (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: a saved cheque says in one line what happens next (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "New: Cheque Register: a refused step keeps what you typed (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FACILITY",
-      "text": "New: A stopped morning email job is now reported once, by the status page's own check of scheduled jobs. (built)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "HAUL",
-      "text": "Depreciation in the cost per vehicle report: now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "MARGIN",
-      "text": "New: A 12-week forecast of what will be asked for, by product or customer, from past sales and open orders (on the test system)"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "OMAN",
-      "text": "The goods received note for dot matrix paper writes its date the same way as the invoice.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PARTNERS",
-      "text": "Partner Portal: a refused request now shows in red in the staff lists. It could show in green before.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PARTNERS",
-      "text": "Partner Portal: sales managers now have the app's tile and home page, with the delivery problems to check.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PARTNERS",
-      "text": "Partner Portal: staff who look after the portal can now find a supplier or customer by name on its forms.: now on the test system"
     }
   ]
 }
