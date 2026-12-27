@@ -1809,7 +1809,7 @@
       "last_stage": "production",
       "version": "0.5.2",
       "version_date": "2026-12-22",
-      "next_version": "0.6.4",
+      "next_version": "0.6.5",
       "slices_delivered": 1,
       "note": "Running for the live system in work groups.",
       "features": [
@@ -1937,6 +1937,12 @@
           "text": "Relay tests updated for location codes; no change for users.",
           "since": "0.6.4",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Relay health check now speaks of one bridge in plain words.",
+          "since": "0.6.5",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2167,7 +2173,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "0.17.8",
+      "next_version": "0.17.9",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2469,6 +2475,12 @@
           "text": "Fresh produce: store staff see the Past Shelf Life and Due Soon cards again.",
           "since": "0.17.8",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh produce: the workspace cards count the company a user limited to one company may see.",
+          "since": "0.17.9",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2851,7 +2863,7 @@
       "last_stage": "production",
       "version": "0.36.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.37.0",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -3160,6 +3172,18 @@
           "since": "0.36.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "An owner approving wages now sees whose account changed since their last payment.",
+          "since": "0.37.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "It also names anyone paid through the bank for the first time.",
+          "since": "0.37.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3171,7 +3195,7 @@
       "last_stage": "production",
       "version": "0.18.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.18.1",
       "slices_delivered": 17,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3336,6 +3360,24 @@
           "since": "0.18.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "The list for adding orders to a shipment shows only orders that still have goods to ship.",
+          "since": "0.18.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A shipment's print carries the right name in the letterhead.",
+          "since": "0.18.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The cost per shipment report takes less room across the screen.",
+          "since": "0.18.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3347,7 +3389,7 @@
       "last_stage": "production",
       "version": "0.10.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.10.1",
       "slices_delivered": 8,
       "note": "On the test system since 0.8.0; not in daily use yet.",
       "features": [
@@ -3434,6 +3476,24 @@
           "since": "0.10.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Margin Desk: amounts and quantities are no longer cut off in its reports.",
+          "since": "0.10.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Margin Desk: the list of lowest margins shows each margin as a number, also on a small screen.",
+          "since": "0.10.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Margin Desk: the home page has no empty places, and Cash Buys says why it is empty.",
+          "since": "0.10.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3445,7 +3505,7 @@
       "last_stage": "production",
       "version": "0.4.8",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.4.9",
       "slices_delivered": 4,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3526,6 +3586,12 @@
           "since": "0.4.8",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Finance Facilities: the supplier payments table shows the whole date, and period names fit their box.",
+          "since": "0.4.9",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3605,7 +3671,7 @@
       "last_stage": "staging",
       "version": "0.0.25",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.0.26",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -3656,6 +3722,12 @@
           "since": "0.0.24",
           "state": "staging",
           "lane": "shipped"
+        },
+        {
+          "text": "Test data: the product list is the prepared list, one product per country, with old codes.",
+          "since": "0.0.26",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3680,7 +3752,7 @@
       "last_stage": "production",
       "version": "0.1.1",
       "version_date": "2026-12-21",
-      "next_version": "0.2.0",
+      "next_version": "0.2.1",
       "slices_delivered": 1,
       "note": "In production since 12 December; several newer screens and most app reports have no help link yet.",
       "features": [
@@ -3719,6 +3791,12 @@
           "since": "0.2.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Help links: two more screens open their own section of the staff manual",
+          "since": "0.2.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3730,7 +3808,7 @@
       "last_stage": "production",
       "version": "0.7.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.7.1",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -3865,6 +3943,18 @@
           "since": "0.7.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "An e-invoice refused by the network now shows as refused, with the reason, and can be cancelled.",
+          "since": "0.7.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A refused e-invoice is no longer sent again by itself.",
+          "since": "0.7.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3876,7 +3966,7 @@
       "last_stage": "production",
       "version": "0.13.4",
       "version_date": "2026-12-25",
-      "next_version": "0.13.7",
+      "next_version": "0.13.8",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4041,11 +4131,97 @@
           "since": "0.13.7",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Counters: Restock sends only ticked lines; new counts show the last day with sales reported.",
+          "since": "0.13.8",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-27",
+      "tag": "RELAY",
+      "text": "New: Relay health check now speaks of one bridge in plain words. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "New: Fresh produce: the workspace cards count the company a user limited to one company may see. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "BANKMCT",
+      "text": "New: An owner approving wages now sees whose account changed since their last payment. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "BANKMCT",
+      "text": "New: It also names anyone paid through the bank for the first time. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TRADE",
+      "text": "New: The list for adding orders to a shipment shows only orders that still have goods to ship. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TRADE",
+      "text": "New: A shipment's print carries the right name in the letterhead. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TRADE",
+      "text": "New: The cost per shipment report takes less room across the screen. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "MARGIN",
+      "text": "New: Margin Desk: amounts and quantities are no longer cut off in its reports. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "MARGIN",
+      "text": "New: Margin Desk: the list of lowest margins shows each margin as a number, also on a small screen. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "MARGIN",
+      "text": "New: Margin Desk: the home page has no empty places, and Cash Buys says why it is empty. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FACILITY",
+      "text": "New: Finance Facilities: the supplier payments table shows the whole date, and period names fit their box. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "SEED",
+      "text": "New: Test data: the product list is the prepared list, one product per country, with old codes. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "HELPLINK",
+      "text": "New: Help links: two more screens open their own section of the staff manual (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FAWTARA",
+      "text": "New: An e-invoice refused by the network now shows as refused, with the reason, and can be cancelled. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FAWTARA",
+      "text": "New: A refused e-invoice is no longer sent again by itself. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "COUNTER",
+      "text": "New: Counters: Restock sends only ticked lines; new counts show the last day with sales reported. (built)"
+    },
     {
       "date": "2026-12-27",
       "tag": "OMAN",
@@ -4265,86 +4441,6 @@
       "date": "2026-12-27",
       "tag": "HELPLINK",
       "text": "Help links: the reports of the ERP's own apps open their page in the staff manual: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "HELPLINK",
-      "text": "Help links: home pages and Site Health carry the question-mark icon too: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "OMAN",
-      "text": "New: Oman Base 0.32.3: the bilingual tax invoice prints the company letter head on plain paper (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TANDEM",
-      "text": "New: Stock count between the companies: the note on products without a value now shows only once (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "ALIAS",
-      "text": "New: Item Alias: the Party box of the Partner Item Names report finds customers and suppliers (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "PARTNERS",
-      "text": "New: Partner Portal: on a phone, the menu at the bottom keeps each label on one line. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "LOCATE",
-      "text": "New: Only a manager can change which old account a customer's location belongs to. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "CHEQUE",
-      "text": "New: Cheque lists show names in more room, and no column twice. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "CHEQUE",
-      "text": "New: The button for a cheque's next step stands out, and refusals name the cheque number. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "New: The person who prepares a payment can no longer match it to the bank statement. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "New: One named person puts wages up for payment, and an owner always approves. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "New: Owners can open the records behind a payment before they approve it. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "New: The store now has Trade Intel's home page and menu, with Import Shipments and Expected Arrivals. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "New: Screens, reports and prints corrected after the check of 25 December; names now match the menu. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "New: Costs and Bills has a print that shows the real cost beside the estimate. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "MARGIN",
-      "text": "5 features added to the list"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "New: Finance Facilities 0.4.8: the report of limits and use has one name in the menu and on its page. (built)"
     }
   ]
 }
