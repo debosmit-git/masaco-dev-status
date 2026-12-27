@@ -464,43 +464,43 @@
         {
           "text": "Tax invoices print the customer's order number and the delivery location.",
           "since": "0.31.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The dot matrix invoice has an item code column and a foot with total quantity and Received By.",
           "since": "0.31.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Oman Base 0.31.1: opening balances entered with the opening invoice tool pass the second-person rule",
           "since": "0.31.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Oman Base 0.31.1: a bill marked as opening by hand still needs a second person to submit it",
           "since": "0.31.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Oman Base 0.32.0: staff find a supplier by the code it had in the old system, also in Rapid Entry",
           "since": "0.32.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Oman Base 0.32.0: only a System Manager can set or correct a supplier's old code",
           "since": "0.32.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Oman Base 0.32.1: an employee field finds a person by the staff number used before",
           "since": "0.32.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -676,7 +676,7 @@
         {
           "text": "A draft stock count now says how many products in stock have no value yet.",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1476,13 +1476,13 @@
         {
           "text": "Doc Intake 0.37.1: test changes only, ready for the new location codes; nothing changes for users.",
           "since": "0.37.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Doc Intake 0.38.0: an order for a branch with its own old price list is priced from that list.",
           "since": "0.38.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1712,25 +1712,25 @@
         {
           "text": "The partner portal fits small phones: a long name no longer pushes the page sideways.",
           "since": "0.22.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Each entry of the supplier's menu stays on one line.",
           "since": "0.22.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Staff give a customer's new delivery site its short code when they approve it.",
           "since": "0.23.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Partner Portal: a site approved without a code gets the next number by itself, shown on the request.",
           "since": "0.23.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1858,19 +1858,19 @@
         {
           "text": "Relay screens are plainer: readable titles, commands and alerts, and fewer ID columns.",
           "since": "0.6.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Relay lists are clearer: messages show their kind and time, bridges no longer show a stale state.",
           "since": "0.6.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Relay tests updated for location codes; no change for users.",
           "since": "0.6.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2052,7 +2052,7 @@
         {
           "text": "Rapid Entry: an old code typed from the keyboard now finds its customer, supplier, delivery place or item.",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2318,37 +2318,37 @@
         {
           "text": "Fresh Stock: new report Stock Without Value lists products in stock with no value, which a stock count refuses",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fresh Stock: a draft stock count shows how many products have no value, with a link to that report",
           "since": "0.17.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fresh Stock: the Ripening Load list shows each product's name, not only its code.",
           "since": "0.17.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fresh Stock: Cold Room Fill says where to set up the cold rooms when there are none.",
           "since": "0.17.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fresh Stock: Order Suggestions' sales days filter has a shorter name that fits.",
           "since": "0.17.5",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fresh Stock: a new Ripening Load no longer opens on a series code field.",
           "since": "0.17.6",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2482,49 +2482,49 @@
         {
           "text": "Customer Locations: every delivery location of a customer now needs a short code for entering orders.",
           "since": "0.8.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Each customer location now gets its own number by itself.",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Staff can find a location by the number it had in the old system.",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Choosing a location on an order brings in the prices agreed for it.",
           "since": "0.9.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Two companies' old customer and site numbers can now be the same without a clash.",
           "since": "0.10.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "An old customer account now says which company's earlier system it came from.",
           "since": "0.10.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A customer's location can now have a price list of its own, which its orders and invoices use.",
           "since": "0.11.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Notes for staff on a location or an order are no longer on its print.",
           "since": "0.11.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2700,7 +2700,7 @@
         {
           "text": "Cheques: an older security cheque no longer shows as not saved when it is opened.",
           "since": "0.13.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3381,9 +3381,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.22",
-      "version_date": "2026-12-26",
-      "next_version": "0.0.25",
+      "version": "0.0.25",
+      "version_date": "2026-12-27",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -3432,8 +3432,8 @@
         {
           "text": "Test data: the two test companies can take the real companies' names, marked (Test)",
           "since": "0.0.24",
-          "state": "merged",
-          "lane": "now"
+          "state": "staging",
+          "lane": "shipped"
         }
       ]
     },
@@ -3495,7 +3495,7 @@
       "stage": "staging",
       "last_stage": "production",
       "version": "0.7.0",
-      "version_date": "2026-12-24",
+      "version_date": "2026-12-27",
       "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
@@ -3793,19 +3793,99 @@
         {
           "text": "Counter Sales: transfers to a counter fill in its warehouse, and its draft invoices include VAT",
           "since": "0.13.5",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Each hypermarket counter's invoice now carries the address of its own branch",
           "since": "0.13.6",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-27",
+      "tag": "OMAN",
+      "text": "7 features now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "TANDEM",
+      "text": "A draft stock count now says how many products in stock have no value yet.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "INTAKE",
+      "text": "Doc Intake 0.37.1: test changes only, ready for the new location codes; nothing changes for users.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "INTAKE",
+      "text": "Doc Intake 0.38.0: an order for a branch with its own old price list is priced from that list.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "PARTNERS",
+      "text": "4 features now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RELAY",
+      "text": "Relay screens are plainer: readable titles, commands and alerts, and fewer ID columns.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RELAY",
+      "text": "Relay lists are clearer: messages show their kind and time, bridges no longer show a stale state.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RELAY",
+      "text": "Relay tests updated for location codes; no change for users.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "Rapid Entry: an old code typed from the keyboard now finds its customer, supplier, delivery place or item.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "6 features now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "LOCATE",
+      "text": "8 features now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "CHEQUE",
+      "text": "Cheques: an older security cheque no longer shows as not saved when it is opened.: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "SEED",
+      "text": "Version 0.0.25 is on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "SEED",
+      "text": "Test data: the two test companies can take the real companies' names, marked (Test): now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "COUNTER",
+      "text": "Counter Sales: transfers to a counter fill in its warehouse, and its draft invoices include VAT: now on the test system"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "COUNTER",
+      "text": "Each hypermarket counter's invoice now carries the address of its own branch: now on the test system"
+    },
     {
       "date": "2026-12-27",
       "tag": "OMAN",
@@ -4025,86 +4105,6 @@
       "date": "2026-12-26",
       "tag": "CHEQUE",
       "text": "Version 0.13.0 is in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "9 features now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PULSE",
-      "text": "Version 0.3.0 is in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PULSE",
-      "text": "A check that warns when any app's scheduled job did not start when it was due: now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PULSE",
-      "text": "An evening summary email for the owners, with each app's figures and the checks that are not OK: now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "PULSE",
-      "text": "A check that warns when the evening summary was not sent: now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "COUNTER",
-      "text": "Version 0.13.4 is in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "COUNTER",
-      "text": "Counter Sales: Counter Profit shows what the truck's stops cost at each counter, beside its profit.: now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: a price reported by a hypermarket no longer changes our price list.: now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: a submitted counter invoice can be cancelled and corrected.: now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "LOCATE",
-      "text": "Customer Locations: sales forms list each customer's locations with code and city; clearer reports.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "Cheque Register: a cheque the bank paid but nobody recorded now shows on the home page: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "Cheque Register: a saved cheque says in one line what happens next: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "Cheque Register: a refused step keeps what you typed: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FACILITY",
-      "text": "Version 0.4.7 is on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FACILITY",
-      "text": "A stopped morning email job is now reported once, by the status page's own check of scheduled jobs.: now on the test system"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "LOCATE",
-      "text": "New: Customer Locations: sales forms list each customer's locations with code and city; clearer reports. (built)"
     }
   ]
 }
