@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.30.1",
       "version_date": "2026-12-26",
-      "next_version": "0.32.1",
+      "next_version": "0.32.2",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -501,6 +501,12 @@
           "text": "Oman Base 0.32.1: an employee field finds a person by the staff number used before",
           "since": "0.32.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base 0.32.2: its tests run the same across midnight and with customer locations; no change for users",
+          "since": "0.32.2",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -1883,7 +1889,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "0.17.0",
+      "next_version": "0.18.1",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2054,6 +2060,24 @@
           "since": "0.17.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: letters typed right after the customer are kept while the form fills in its details",
+          "since": "0.18.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: old account numbers in both companies' books are listed with their company",
+          "since": "0.18.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: F9 on a purchase bill also offers receipts entered without a price",
+          "since": "0.18.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2065,7 +2089,7 @@
       "last_stage": "production",
       "version": "0.16.1",
       "version_date": "2026-12-26",
-      "next_version": "0.17.6",
+      "next_version": "0.17.7",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2349,6 +2373,18 @@
           "text": "Fresh Stock: a new Ripening Load no longer opens on a series code field.",
           "since": "0.17.6",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh produce: two reports open from the first of the month, and Stock by Age fits a laptop screen.",
+          "since": "0.17.7",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh produce: setup screens are for the fresh stock manager; store staff still choose rooms on a load.",
+          "since": "0.17.7",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3809,6 +3845,36 @@
     {
       "date": "2026-12-27",
       "tag": "OMAN",
+      "text": "New: Oman Base 0.32.2: its tests run the same across midnight and with customer locations; no change for users (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: letters typed right after the customer are kept while the form fills in its details (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: old account numbers in both companies' books are listed with their company (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: F9 on a purchase bill also offers receipts entered without a price (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "New: Fresh produce: two reports open from the first of the month, and Stock by Age fits a laptop screen. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "FRESH",
+      "text": "New: Fresh produce: setup screens are for the fresh stock manager; store staff still choose rooms on a load. (built)"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "OMAN",
       "text": "7 features now on the test system"
     },
     {
@@ -4075,36 +4141,6 @@
       "date": "2026-12-26",
       "tag": "RAPID",
       "text": "Version 0.16.1 is in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "RAPID",
-      "text": "5 features now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FRESH",
-      "text": "Version 0.16.1 is in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "FRESH",
-      "text": "7 features now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "LOCATE",
-      "text": "Version 0.7.0 is in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "LOCATE",
-      "text": "6 features now in production"
-    },
-    {
-      "date": "2026-12-26",
-      "tag": "CHEQUE",
-      "text": "Version 0.13.0 is in production"
     }
   ]
 }
