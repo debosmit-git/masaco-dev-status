@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.32.4",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.34.0",
       "slices_delivered": 4,
       "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
       "features": [
@@ -520,6 +520,18 @@
           "since": "0.32.4",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Oman Base 0.33.0: fixes from the screen check; Input VAT Check never adds two companies' VAT together",
+          "since": "0.33.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base: warns when a standard-rated invoice has no buyer VAT number, or a customer has ours",
+          "since": "0.34.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -531,7 +543,7 @@
       "last_stage": "production",
       "version": "0.17.2",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.18.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -708,6 +720,24 @@
           "since": "0.17.2",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Trading between the two companies: the trading pair is filled in when there is only one.",
+          "since": "0.18.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trading between the two companies: long amounts are no longer cut off in lists, forms and reports.",
+          "since": "0.18.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Trading between the two companies: printed notes and invoices show the company and people by name.",
+          "since": "0.18.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -719,7 +749,7 @@
       "last_stage": "production",
       "version": "0.17.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.17.1",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -1016,6 +1046,18 @@
           "since": "0.17.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Fleet: large amounts are shown in full in the fleet cost reports.",
+          "since": "0.17.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fleet: the trip expense and fuel statement lists show the whole amount and date on small screens.",
+          "since": "0.17.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1027,7 +1069,7 @@
       "last_stage": "production",
       "version": "0.16.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.17.0",
       "slices_delivered": 8,
       "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
       "features": [
@@ -1180,6 +1222,18 @@
           "since": "0.16.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Item names for partners: a new name opens the full form with the partner filled in.",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Item names for partners: the import has a template to download; prints show Your Code only when there is one.",
+          "since": "0.17.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1247,7 +1301,7 @@
       "last_stage": "production",
       "version": "0.38.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.39.0",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1544,6 +1598,18 @@
           "since": "0.38.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Doc Intake: lists carry their menu names, and the Documents list shows who each document is from",
+          "since": "0.39.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Doc Intake: amounts and prices show in full on a laptop screen; notes count lines in plain words",
+          "since": "0.39.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1555,7 +1621,7 @@
       "last_stage": "production",
       "version": "0.23.3",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.24.0",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1798,6 +1864,24 @@
           "since": "0.23.3",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Partner Portal: on a phone, a long menu shows four entries and More, so the labels stay readable.",
+          "since": "0.24.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Partner Portal: staff can attach a paper that came by email or by hand.",
+          "since": "0.24.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Partner Portal: the home page counts what is waiting, and Portal Use says why a partner needs a call.",
+          "since": "0.24.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1955,7 +2039,7 @@
       "last_stage": "production",
       "version": "0.18.2",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.18.3",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2162,6 +2246,24 @@
           "since": "0.18.2",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Ctrl+S saves a document typed with the keys; the empty line left after the last item no longer stops it.",
+          "since": "0.18.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Enter on an empty company field takes the company when it is the only one offered.",
+          "since": "0.18.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Ctrl+A on a document with a required field empty says what is missing before it asks to submit.",
+          "since": "0.18.3",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2173,7 +2275,7 @@
       "last_stage": "production",
       "version": "0.17.9",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.17.10",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2482,6 +2584,12 @@
           "since": "0.17.9",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Fresh produce: Stock by Age fits a laptop screen; Stock Without Value shows only to those who may open it.",
+          "since": "0.17.10",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2493,7 +2601,7 @@
       "last_stage": "production",
       "version": "0.11.1",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.11.2",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2664,6 +2772,12 @@
           "since": "0.11.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Location reports show large amounts in full on small screens, and the menu is grouped.",
+          "since": "0.11.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2675,7 +2789,7 @@
       "last_stage": "production",
       "version": "0.14.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.14.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2852,6 +2966,18 @@
           "since": "0.14.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Cheque lists show whole amounts and dates in a small window",
+          "since": "0.14.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Cheque and cash reports have wider amount columns; Daily Cash shows the whole date",
+          "since": "0.14.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2863,7 +2989,7 @@
       "last_stage": "production",
       "version": "0.37.0",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.38.0",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -3183,6 +3309,30 @@
           "text": "It also names anyone paid through the bank for the first time.",
           "since": "0.37.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Bank link: forms say in one line what comes next, and settings list what is still missing.",
+          "since": "0.38.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank link: approvers get a notice inside the system when something waits for them.",
+          "since": "0.38.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank link: home shows cards for payments waiting for approval; reports start with the last 6 months.",
+          "since": "0.38.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Bank link: large amounts, also below zero, are shown whole in lists, reports and payment rows.",
+          "since": "0.38.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3603,7 +3753,7 @@
       "last_stage": "production",
       "version": "0.3.0",
       "version_date": "2026-12-26",
-      "next_version": "",
+      "next_version": "0.3.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3660,6 +3810,18 @@
           "since": "0.3.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Site Health lists the checks that need attention first",
+          "since": "0.3.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Site Health says OK, and Off for a check switched off in its settings",
+          "since": "0.3.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3671,7 +3833,7 @@
       "last_stage": "staging",
       "version": "0.0.26",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.0.27",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -3728,6 +3890,12 @@
           "since": "0.0.26",
           "state": "staging",
           "lane": "shipped"
+        },
+        {
+          "text": "Test data: two doubled products are merged into one each; a failed company rename leaves no stale names.",
+          "since": "0.0.27",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3808,7 +3976,7 @@
       "last_stage": "production",
       "version": "0.7.1",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.7.2",
       "slices_delivered": 2,
       "note": "Built against the provider's published API; the first test waits for a test key from the provider",
       "features": [
@@ -3955,6 +4123,24 @@
           "since": "0.7.1",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "E-invoices: the screens say when sending is off and what happens next",
+          "since": "0.7.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: advice after a refusal now matches what staff can do",
+          "since": "0.7.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "E-invoices: provider messages show Oman time, and lists show the tax invoice number",
+          "since": "0.7.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3966,7 +4152,7 @@
       "last_stage": "production",
       "version": "0.13.8",
       "version_date": "2026-12-27",
-      "next_version": "",
+      "next_version": "0.14.0",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4137,11 +4323,162 @@
           "since": "0.13.8",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Hypermarket counters: clearer lists and reports, and long amounts are no longer cut off in small windows",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-28",
+      "tag": "OMAN",
+      "text": "New: Oman Base 0.33.0: fixes from the screen check; Input VAT Check never adds two companies' VAT together (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "OMAN",
+      "text": "New: Oman Base: warns when a standard-rated invoice has no buyer VAT number, or a customer has ours (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "TANDEM",
+      "text": "New: Trading between the two companies: the trading pair is filled in when there is only one. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "TANDEM",
+      "text": "New: Trading between the two companies: long amounts are no longer cut off in lists, forms and reports. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "TANDEM",
+      "text": "New: Trading between the two companies: printed notes and invoices show the company and people by name. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "HAUL",
+      "text": "New: Fleet: large amounts are shown in full in the fleet cost reports. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "HAUL",
+      "text": "New: Fleet: the trip expense and fuel statement lists show the whole amount and date on small screens. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "ALIAS",
+      "text": "New: Item names for partners: a new name opens the full form with the partner filled in. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "ALIAS",
+      "text": "New: Item names for partners: the import has a template to download; prints show Your Code only when there is one. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake: lists carry their menu names, and the Documents list shows who each document is from (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake: amounts and prices show in full on a laptop screen; notes count lines in plain words (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: on a phone, a long menu shows four entries and More, so the labels stay readable. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: staff can attach a paper that came by email or by hand. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: the home page counts what is waiting, and Portal Use says why a partner needs a call. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "RAPID",
+      "text": "New: Ctrl+S saves a document typed with the keys; the empty line left after the last item no longer stops it. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "RAPID",
+      "text": "New: Enter on an empty company field takes the company when it is the only one offered. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "RAPID",
+      "text": "New: Ctrl+A on a document with a required field empty says what is missing before it asks to submit. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "FRESH",
+      "text": "New: Fresh produce: Stock by Age fits a laptop screen; Stock Without Value shows only to those who may open it. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "LOCATE",
+      "text": "New: Location reports show large amounts in full on small screens, and the menu is grouped. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "CHEQUE",
+      "text": "New: Cheque lists show whole amounts and dates in a small window (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "CHEQUE",
+      "text": "New: Cheque and cash reports have wider amount columns; Daily Cash shows the whole date (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "BANKMCT",
+      "text": "4 features added to the list"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "PULSE",
+      "text": "New: Site Health lists the checks that need attention first (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "PULSE",
+      "text": "New: Site Health says OK, and Off for a check switched off in its settings (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "SEED",
+      "text": "New: Test data: two doubled products are merged into one each; a failed company rename leaves no stale names. (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: the screens say when sending is off and what happens next (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: advice after a refusal now matches what staff can do (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: provider messages show Oman time, and lists show the tax invoice number (built)"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: clearer lists and reports, and long amounts are no longer cut off in small windows (built)"
+    },
     {
       "date": "2026-12-28",
       "tag": "OMAN",
@@ -4296,151 +4633,6 @@
       "date": "2026-12-28",
       "tag": "HELPLINK",
       "text": "Version 0.2.1 is in production"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "HELPLINK",
-      "text": "Help links: the reports of the ERP's own apps open their page in the staff manual: now in production"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "HELPLINK",
-      "text": "Help links: home pages and Site Health carry the question-mark icon too: now in production"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "HELPLINK",
-      "text": "Help links: two more screens open their own section of the staff manual: now in production"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "COUNTER",
-      "text": "Version 0.13.8 is in production"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "COUNTER",
-      "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RELAY",
-      "text": "Relay health check now speaks of one bridge in plain words.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FRESH",
-      "text": "Fresh produce: the workspace cards count the company a user limited to one company may see.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "Version 0.37.0 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "An owner approving wages now sees whose account changed since their last payment.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "BANKMCT",
-      "text": "It also names anyone paid through the bank for the first time.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "Version 0.18.1 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "The list for adding orders to a shipment shows only orders that still have goods to ship.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "A shipment's print carries the right name in the letterhead.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "TRADE",
-      "text": "The cost per shipment report takes less room across the screen.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "MARGIN",
-      "text": "Version 0.10.1 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "MARGIN",
-      "text": "Margin Desk: amounts and quantities are no longer cut off in its reports.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "MARGIN",
-      "text": "Margin Desk: the list of lowest margins shows each margin as a number, also on a small screen.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "MARGIN",
-      "text": "Margin Desk: the home page has no empty places, and Cash Buys says why it is empty.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "Version 0.4.9 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FACILITY",
-      "text": "Finance Facilities: the supplier payments table shows the whole date, and period names fit their box.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "SEED",
-      "text": "Version 0.0.26 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "SEED",
-      "text": "Test data: the product list is the prepared list, one product per country, with old codes.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "HELPLINK",
-      "text": "Help links: two more screens open their own section of the staff manual: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FAWTARA",
-      "text": "Version 0.7.1 is on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FAWTARA",
-      "text": "An e-invoice refused by the network now shows as refused, with the reason, and can be cancelled.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FAWTARA",
-      "text": "A refused e-invoice is no longer sent again by itself.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "COUNTER",
-      "text": "Counters: Restock sends only ticked lines; new counts show the last day with sales reported.: now on the test system"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "RELAY",
-      "text": "New: Relay health check now speaks of one bridge in plain words. (built)"
-    },
-    {
-      "date": "2026-12-27",
-      "tag": "FRESH",
-      "text": "New: Fresh produce: the workspace cards count the company a user limited to one company may see. (built)"
     }
   ]
 }
