@@ -1301,7 +1301,7 @@
       "last_stage": "production",
       "version": "0.38.0",
       "version_date": "2026-12-27",
-      "next_version": "0.39.0",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1598,18 +1598,6 @@
           "since": "0.38.0",
           "state": "production",
           "lane": "shipped"
-        },
-        {
-          "text": "Doc Intake: lists carry their menu names, and the Documents list shows who each document is from",
-          "since": "0.39.0",
-          "state": "merged",
-          "lane": "now"
-        },
-        {
-          "text": "Doc Intake: amounts and prices show in full on a laptop screen; notes count lines in plain words",
-          "since": "0.39.0",
-          "state": "merged",
-          "lane": "now"
         }
       ]
     },
@@ -1621,7 +1609,7 @@
       "last_stage": "production",
       "version": "0.23.3",
       "version_date": "2026-12-27",
-      "next_version": "0.24.0",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
       "features": [
@@ -1864,24 +1852,6 @@
           "since": "0.23.3",
           "state": "production",
           "lane": "shipped"
-        },
-        {
-          "text": "Partner Portal: on a phone, a long menu shows four entries and More, so the labels stay readable.",
-          "since": "0.24.0",
-          "state": "merged",
-          "lane": "now"
-        },
-        {
-          "text": "Partner Portal: staff can attach a paper that came by email or by hand.",
-          "since": "0.24.0",
-          "state": "merged",
-          "lane": "now"
-        },
-        {
-          "text": "Partner Portal: the home page counts what is waiting, and Portal Use says why a partner needs a call.",
-          "since": "0.24.0",
-          "state": "merged",
-          "lane": "now"
         }
       ]
     },
@@ -4152,7 +4122,7 @@
       "last_stage": "production",
       "version": "0.13.8",
       "version_date": "2026-12-27",
-      "next_version": "0.14.0",
+      "next_version": "0.14.1",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4329,11 +4299,22 @@
           "since": "0.14.0",
           "state": "merged",
           "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: uploads keep to each person's right to change prices",
+          "since": "0.14.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-28",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: uploads keep to each person's right to change prices (built)"
+    },
     {
       "date": "2026-12-28",
       "tag": "OMAN",
@@ -4628,11 +4609,6 @@
       "date": "2026-12-28",
       "tag": "CHEQUE",
       "text": "The button for a cheque's next step stands out, and refusals name the cheque number.: now in production"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "HELPLINK",
-      "text": "Version 0.2.1 is in production"
     }
   ]
 }
