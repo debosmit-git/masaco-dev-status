@@ -2105,7 +2105,7 @@
       "last_stage": "production",
       "version": "0.19.1",
       "version_date": "2026-12-29",
-      "next_version": "0.20.0",
+      "next_version": "0.20.1",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2364,18 +2364,30 @@
         {
           "text": "Rapid Entry: new keys that do not clash with the browser. Alt+1 shows the list of all keys.",
           "since": "0.20.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: finishing a document right after choosing a customer's location now works.",
           "since": "0.20.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: a wrong date stays in its field with a short message, so it can be corrected at once.",
           "since": "0.20.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: after a line is deleted by key, the next product typed gets a line of its own.",
+          "since": "0.20.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: a wrong date no longer brings a message onto the next form.",
+          "since": "0.20.1",
           "state": "merged",
           "lane": "now"
         }
@@ -4691,6 +4703,31 @@
     {
       "date": "2026-12-29",
       "tag": "RAPID",
+      "text": "New: Rapid Entry: after a line is deleted by key, the next product typed gets a line of its own. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: a wrong date no longer brings a message onto the next form. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: new keys that do not clash with the browser. Alt+1 shows the list of all keys.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: finishing a document right after choosing a customer's location now works.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: a wrong date stays in its field with a short message, so it can be corrected at once.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
       "text": "New: Rapid Entry: new keys that do not clash with the browser. Alt+1 shows the list of all keys. (built)"
     },
     {
@@ -4962,31 +4999,6 @@
       "date": "2026-12-29",
       "tag": "PARTNERS",
       "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Version 0.18.3 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Ctrl+S saves a document typed with the keys; the empty line left after the last item no longer stops it.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Enter on an empty company field takes the company when it is the only one offered.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Ctrl+A on a document with a required field empty says what is missing before it asks to submit.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FRESH",
-      "text": "Version 0.18.0 is in production"
     }
   ]
 }
