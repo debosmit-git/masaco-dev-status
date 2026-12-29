@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.36.0",
+      "version": "0.36.1",
       "version_date": "2026-12-29",
-      "next_version": "0.36.1",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -560,8 +560,8 @@
         {
           "text": "Customs codes can be loaded from a file on the Data Import screen.",
           "since": "0.36.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1341,9 +1341,9 @@
       "description": "Reads an uploaded document and prepares a draft for staff to check and approve.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.39.0",
-      "version_date": "2026-12-28",
-      "next_version": "0.39.1",
+      "version": "0.39.1",
+      "version_date": "2026-12-29",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Supplier invoices, goods notes and price lists, customers' orders, enquiries and cheques, and the company's own cheques, reviewed beside the document. A document from outside always waits for a member of staff. Installed, not in daily use yet.",
       "features": [
@@ -1656,8 +1656,8 @@
         {
           "text": "Doc Intake 0.39.1: the lines of every handed-in document show again, so a person can choose items.",
           "since": "0.39.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1933,9 +1933,9 @@
       "description": "Chat assistant for work groups: answers questions from the ERP and passes documents to INTAKE.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.6.5",
-      "version_date": "2026-12-27",
-      "next_version": "0.7.0",
+      "version": "0.7.0",
+      "version_date": "2026-12-29",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Installed on the live system. The chat bridge was disconnected on 26 December and waits to be linked again at the office.",
       "features": [
@@ -2074,8 +2074,8 @@
         {
           "text": "Chat Relay tells its managers when the daily check of the phone fails.",
           "since": "0.7.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2085,9 +2085,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.18.3",
-      "version_date": "2026-12-28",
-      "next_version": "0.19.1",
+      "version": "0.19.1",
+      "version_date": "2026-12-29",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2310,20 +2310,20 @@
         {
           "text": "Rapid Entry: saving now waits for the last line typed, so no line is left out.",
           "since": "0.19.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: only the item you typed is taken, and the cursor stays on the line you are on.",
           "since": "0.19.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: a profile's fields are picked by name, and the page head shows Grand Total.",
           "since": "0.19.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2333,9 +2333,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "0.18.1",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2672,8 +2672,8 @@
         {
           "text": "Fresh produce: a stock manager can open a new stock count without a \"Not permitted\" message.",
           "since": "0.18.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -4408,9 +4408,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.14.1",
-      "version_date": "2026-12-28",
-      "next_version": "0.14.2",
+      "version": "0.14.2",
+      "version_date": "2026-12-29",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4597,13 +4597,83 @@
         {
           "text": "Counter Sales: counts and write-offs that wait for a second person now show in orange in their lists.",
           "since": "0.14.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
+      "text": "Version 0.36.1 is in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
+      "text": "Customs codes can be loaded from a file on the Data Import screen.: now in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "INTAKE",
+      "text": "Version 0.39.1 is in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "INTAKE",
+      "text": "Doc Intake 0.39.1: the lines of every handed-in document show again, so a person can choose items.: now in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RELAY",
+      "text": "Version 0.7.0 is in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RELAY",
+      "text": "Chat Relay tells its managers when the daily check of the phone fails.: now in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Version 0.19.1 is in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: saving now waits for the last line typed, so no line is left out.: now in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: only the item you typed is taken, and the cursor stays on the line you are on.: now in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: a profile's fields are picked by name, and the page head shows Grand Total.: now in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FRESH",
+      "text": "Version 0.18.1 is in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FRESH",
+      "text": "Fresh produce: a stock manager can open a new stock count without a \"Not permitted\" message.: now in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "COUNTER",
+      "text": "Version 0.14.2 is in production"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "COUNTER",
+      "text": "Counter Sales: counts and write-offs that wait for a second person now show in orange in their lists.: now in production"
+    },
     {
       "date": "2026-12-29",
       "tag": "OMAN",
@@ -4833,76 +4903,6 @@
       "date": "2026-12-29",
       "tag": "FACILITY",
       "text": "Bank facilities: amounts show whole on a small screen in all three reports: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FACILITY",
-      "text": "Bank facilities: the owner's daily summary gets the repayments due in seven days and those overdue: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "SEED",
-      "text": "Version 0.0.29 is on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "SEED",
-      "text": "Test data can be removed and loaded again beside real products without touching them: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "COUNTER",
-      "text": "Counter Sales: counts and write-offs that wait for a second person now show in orange in their lists.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "New: Customs codes can be loaded from a file on the Data Import screen. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake 0.39.1: the lines of every handed-in document show again, so a person can choose items. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RELAY",
-      "text": "New: Chat Relay tells its managers when the daily check of the phone fails. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: saving now waits for the last line typed, so no line is left out. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: only the item you typed is taken, and the cursor stays on the line you are on. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: a profile's fields are picked by name, and the page head shows Grand Total. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FRESH",
-      "text": "New: Fresh produce: a stock manager can open a new stock count without a \"Not permitted\" message. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "BANKMCT",
-      "text": "New: The wage file for the bank now shows each employee's paid overtime hours (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TRADE",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FACILITY",
-      "text": "New: Bank facilities: amounts show whole on a small screen in all three reports (built)"
     }
   ]
 }
