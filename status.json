@@ -2685,7 +2685,7 @@
       "last_stage": "production",
       "version": "0.12.0",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.12.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2868,6 +2868,12 @@
           "since": "0.12.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders.",
+          "since": "0.12.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3495,7 +3501,7 @@
       "last_stage": "production",
       "version": "0.19.0",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.19.1",
       "slices_delivered": 17,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3701,6 +3707,18 @@
           "text": "Amounts and dates in the shipment tables stay whole on a small laptop",
           "since": "0.19.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Price Band by Origin leaves a cell empty where there is no price, instead of showing zero.",
+          "since": "0.19.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Cost per Shipment leaves a cell empty where a cost per kilogram cannot be worked out, instead of showing zero.",
+          "since": "0.19.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -4210,7 +4228,7 @@
       "last_stage": "production",
       "version": "0.8.0",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.8.1",
       "slices_delivered": 2,
       "note": "Built against the provider's published API and tested on the provider's test server.",
       "features": [
@@ -4399,6 +4417,12 @@
           "since": "0.8.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "E-invoices: a read-only user no longer sees a button that leads to a \"Not permitted\" message",
+          "since": "0.8.1",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -4410,7 +4434,7 @@
       "last_stage": "production",
       "version": "0.14.2",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.14.3",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4599,11 +4623,42 @@
           "since": "0.14.2",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Counter Sales: a count or write-off that waits for a second person shows in orange at once in its list.",
+          "since": "0.14.3",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-29",
+      "tag": "LOCATE",
+      "text": "New: On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "TRADE",
+      "text": "New: Price Band by Origin leaves a cell empty where there is no price, instead of showing zero. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "TRADE",
+      "text": "New: Cost per Shipment leaves a cell empty where a cost per kilogram cannot be worked out, instead of showing zero. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FAWTARA",
+      "text": "New: E-invoices: a read-only user no longer sees a button that leads to a \"Not permitted\" message (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "COUNTER",
+      "text": "New: Counter Sales: a count or write-off that waits for a second person shows in orange at once in its list. (built)"
+    },
     {
       "date": "2026-12-29",
       "tag": "OMAN",
@@ -4878,31 +4933,6 @@
       "date": "2026-12-29",
       "tag": "BANKMCT",
       "text": "Version 0.39.1 is on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "BANKMCT",
-      "text": "The wage file for the bank now shows each employee's paid overtime hours: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TRADE",
-      "text": "Version 0.19.0 is on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TRADE",
-      "text": "4 features now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FACILITY",
-      "text": "Version 0.4.10 is on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FACILITY",
-      "text": "Bank facilities: amounts show whole on a small screen in all three reports: now on the test system"
     }
   ]
 }
