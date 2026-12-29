@@ -560,7 +560,7 @@
         {
           "text": "Customs codes can be loaded from a file on the Data Import screen.",
           "since": "0.36.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1656,7 +1656,7 @@
         {
           "text": "Doc Intake 0.39.1: the lines of every handed-in document show again, so a person can choose items.",
           "since": "0.39.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2074,7 +2074,7 @@
         {
           "text": "Chat Relay tells its managers when the daily check of the phone fails.",
           "since": "0.7.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2310,19 +2310,19 @@
         {
           "text": "Rapid Entry: saving now waits for the last line typed, so no line is left out.",
           "since": "0.19.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: only the item you typed is taken, and the cursor stays on the line you are on.",
           "since": "0.19.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: a profile's fields are picked by name, and the page head shows Grand Total.",
           "since": "0.19.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2672,7 +2672,7 @@
         {
           "text": "Fresh produce: a stock manager can open a new stock count without a \"Not permitted\" message.",
           "since": "0.18.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3107,9 +3107,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.39.0",
+      "version": "0.39.1",
       "version_date": "2026-12-29",
-      "next_version": "0.39.1",
+      "next_version": "",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -3482,7 +3482,7 @@
         {
           "text": "The wage file for the bank now shows each employee's paid overtime hours",
           "since": "0.39.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3493,9 +3493,9 @@
       "description": "Compares the landed cost of goods from different markets.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.18.1",
-      "version_date": "2026-12-27",
-      "next_version": "0.19.0",
+      "version": "0.19.0",
+      "version_date": "2026-12-29",
+      "next_version": "",
       "slices_delivered": 17,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3682,25 +3682,25 @@
         {
           "text": "Price Band by Origin shows what the company itself paid beside the prices abroad",
           "since": "0.19.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Costs and Bills lists the import declarations of the supplier's bills",
           "since": "0.19.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "A shipment can take shipping papers confirmed in Doc Intake. Off at first",
           "since": "0.19.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Amounts and dates in the shipment tables stay whole on a small laptop",
           "since": "0.19.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3839,9 +3839,9 @@
       "description": "Limits and due dates of finance arrangements in one place.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.4.9",
-      "version_date": "2026-12-27",
-      "next_version": "0.4.10",
+      "version": "0.4.10",
+      "version_date": "2026-12-29",
+      "next_version": "",
       "slices_delivered": 4,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3932,13 +3932,13 @@
         {
           "text": "Bank facilities: amounts show whole on a small screen in all three reports",
           "since": "0.4.10",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Bank facilities: the owner's daily summary gets the repayments due in seven days and those overdue",
           "since": "0.4.10",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4041,9 +4041,9 @@
       "description": "One uniform set of test data for developers and the test system.",
       "stage": "staging",
       "last_stage": "staging",
-      "version": "0.0.28",
+      "version": "0.0.29",
       "version_date": "2026-12-29",
-      "next_version": "0.0.29",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Test data never goes to production, so the test system is its last stage.",
       "features": [
@@ -4116,8 +4116,8 @@
         {
           "text": "Test data can be removed and loaded again beside real products without touching them",
           "since": "0.0.29",
-          "state": "merged",
-          "lane": "now"
+          "state": "staging",
+          "lane": "shipped"
         }
       ]
     },
@@ -4597,13 +4597,98 @@
         {
           "text": "Counter Sales: counts and write-offs that wait for a second person now show in orange in their lists.",
           "since": "0.14.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
+      "text": "Customs codes can be loaded from a file on the Data Import screen.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "INTAKE",
+      "text": "Doc Intake 0.39.1: the lines of every handed-in document show again, so a person can choose items.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RELAY",
+      "text": "Chat Relay tells its managers when the daily check of the phone fails.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: saving now waits for the last line typed, so no line is left out.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: only the item you typed is taken, and the cursor stays on the line you are on.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "Rapid Entry: a profile's fields are picked by name, and the page head shows Grand Total.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FRESH",
+      "text": "Fresh produce: a stock manager can open a new stock count without a \"Not permitted\" message.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "BANKMCT",
+      "text": "Version 0.39.1 is on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "BANKMCT",
+      "text": "The wage file for the bank now shows each employee's paid overtime hours: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "TRADE",
+      "text": "Version 0.19.0 is on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "TRADE",
+      "text": "4 features now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FACILITY",
+      "text": "Version 0.4.10 is on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FACILITY",
+      "text": "Bank facilities: amounts show whole on a small screen in all three reports: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FACILITY",
+      "text": "Bank facilities: the owner's daily summary gets the repayments due in seven days and those overdue: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "SEED",
+      "text": "Version 0.0.29 is on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "SEED",
+      "text": "Test data can be removed and loaded again beside real products without touching them: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "COUNTER",
+      "text": "Counter Sales: counts and write-offs that wait for a second person now show in orange in their lists.: now on the test system"
+    },
     {
       "date": "2026-12-29",
       "tag": "OMAN",
@@ -4818,91 +4903,6 @@
       "date": "2026-12-29",
       "tag": "ALIAS",
       "text": "New: Quotations, orders, receipts and purchase invoices print with the partner's item names (in production)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "New: Emailed documents filed under the company their supplier or customer belongs to (in production)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "New: Late purchase orders listed for buyers each morning, by email and the buyers' group, once switched on (in production)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake 0.33.0: a person is told when an emailed document waits (in production)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RELAY",
-      "text": "New: Chat Relay 0.5.1: group admins, renaming and reading members (need bridge 0.6.0) (in production)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FRESH",
-      "text": "Planned: Number of packages beside the weighed weight on sales lines (planned)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "CHEQUE",
-      "text": "New: Bounced cheques the company gave assigned to the right people for follow-up (in production)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "BANKMCT",
-      "text": "New: Bank Muscat: the menu is in five groups, from Pay and Collect to Setup and Logs, with short names (on the test system)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "5 features added to the list"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TANDEM",
-      "text": "New: Receipt pass-on: the company that received the money now starts empty, so a person chooses it. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "HAUL",
-      "text": "New: Lists of trip expenses and fuel statements show amounts up to 888,888.888 in full on small laptop screens. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "HAUL",
-      "text": "New: The fuel check points out a vehicle whose daily kilometres look mistyped. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "HAUL",
-      "text": "New: The fuel check counts fills of one vehicle made within three hours of each other. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake: lists carry their menu names, and the Documents list shows who each document is from (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "New: Doc Intake: amounts and prices show in full on a laptop screen; notes count lines in plain words (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "PARTNERS",
-      "text": "4 features added to the list"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FRESH",
-      "text": "New: Fresh produce: goods rejected on arrival no longer count as stock for sale. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FRESH",
-      "text": "New: Fresh produce: a new stock count opens without a \"Not permitted\" message. (built)"
     }
   ]
 }
