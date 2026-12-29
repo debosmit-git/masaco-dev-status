@@ -1925,7 +1925,7 @@
       "version_date": "2026-12-27",
       "next_version": "",
       "slices_delivered": 1,
-      "note": "Running for the live system in work groups.",
+      "note": "Installed on the live system. The chat bridge was disconnected on 26 December and waits to be linked again at the office.",
       "features": [
         {
           "text": "Documents tagged in a work chat go to the intake queue for review",
