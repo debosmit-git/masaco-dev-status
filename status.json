@@ -38,8 +38,8 @@
       "version": "0.32.4",
       "version_date": "2026-12-27",
       "next_version": "0.36.0",
-      "slices_delivered": 4,
-      "note": "Built in slices. Payroll rules and electronic invoicing are still to come.",
+      "slices_delivered": 12,
+      "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
         {
           "text": "Site and company setup for Oman that never overwrites a value a person chose",
@@ -210,13 +210,7 @@
           "lane": "shipped"
         },
         {
-          "text": "Payroll rules for leave, overtime and working hours",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
-        {
-          "text": "Electronic invoicing once the rules are published",
+          "text": "Payroll rules for working hours",
           "since": "",
           "state": "planned",
           "lane": "next"
@@ -378,20 +372,20 @@
           "lane": "shipped"
         },
         {
-          "text": "Overtime types for day, night, rest-day and holiday work, from dated premiums with the labour law's article",
-          "since": "0.27.0",
+          "text": "Overtime types for day and night work; rest-day and holiday premiums from dated rates, with the law's article",
+          "since": "0.25.0",
           "state": "production",
           "lane": "shipped"
         },
         {
           "text": "Other rest days for a group of staff, each with its own holiday list beside the company's",
-          "since": "0.27.0",
+          "since": "0.25.0",
           "state": "production",
           "lane": "shipped"
         },
         {
           "text": "Staff document types, a report of documents about to expire and an email before they do",
-          "since": "0.27.0",
+          "since": "0.26.0",
           "state": "production",
           "lane": "shipped"
         },
@@ -844,7 +838,7 @@
           "lane": "shipped"
         },
         {
-          "text": "Daily kilometres per vehicle, typed or uploaded from the tracking system's export",
+          "text": "Daily kilometres per vehicle, typed or uploaded from an Excel sheet",
           "since": "0.3.0",
           "state": "production",
           "lane": "shipped"
@@ -950,12 +944,6 @@
           "since": "0.8.1",
           "state": "production",
           "lane": "shipped"
-        },
-        {
-          "text": "Fuel card statements imported per period and matched to vehicles",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
         },
         {
           "text": "Depreciation in the cost per vehicle report",
@@ -1119,7 +1107,7 @@
       "version_date": "2026-12-27",
       "next_version": "0.17.0",
       "slices_delivered": 8,
-      "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the first in stock is taken. Not in daily use yet.",
+      "note": "Items are found by any name, Arabic included. Customers and suppliers have their own names, printed on seven documents and first in search. One name can offer several items; the one with the oldest stock is taken. Not in daily use yet.",
       "features": [
         {
           "text": "Other names and codes for an item, for everyone or one partner",
@@ -1206,7 +1194,7 @@
           "lane": "shipped"
         },
         {
-          "text": "Quotations, orders, receipts and invoices print with the partner's item names",
+          "text": "Quotations, orders, receipts and purchase invoices print with the partner's item names",
           "since": "0.10.0",
           "state": "production",
           "lane": "shipped"
@@ -1444,14 +1432,14 @@
           "lane": "shipped"
         },
         {
-          "text": "Documents filed under the company a supplier or customer belongs to",
+          "text": "Emailed documents filed under the company their supplier or customer belongs to",
           "since": "0.14.0",
           "state": "production",
           "lane": "shipped"
         },
         {
           "text": "Customer cheque or payment voucher read, checked and recorded for review",
-          "since": "0.15.0",
+          "since": "0.15.1",
           "state": "production",
           "lane": "shipped"
         },
@@ -1517,7 +1505,7 @@
         },
         {
           "text": "Time from opening a handed-in invoice to submitting it recorded beside typed invoices",
-          "since": "0.23.0",
+          "since": "0.23.1",
           "state": "production",
           "lane": "shipped"
         },
@@ -1540,7 +1528,7 @@
           "lane": "shipped"
         },
         {
-          "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group",
+          "text": "Late purchase orders listed for buyers each morning, by email and the buyers' group, once switched on",
           "since": "0.25.0",
           "state": "production",
           "lane": "shipped"
@@ -1612,8 +1600,8 @@
           "lane": "shipped"
         },
         {
-          "text": "Doc Intake 0.33.1: a person is told when an emailed document waits; fuel photos join their draft",
-          "since": "0.33.1",
+          "text": "Doc Intake 0.33.0: a person is told when an emailed document waits",
+          "since": "0.33.0",
           "state": "production",
           "lane": "shipped"
         },
@@ -1671,7 +1659,7 @@
       "version_date": "2026-12-27",
       "next_version": "0.25.0",
       "slices_delivered": 3,
-      "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of required documents are planned.",
+      "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of the documents each partner still owes are built.",
       "features": [
         {
           "text": "Portal settings with an on and off switch and daily limits",
@@ -1756,18 +1744,6 @@
           "since": "0.8.0",
           "state": "production",
           "lane": "shipped"
-        },
-        {
-          "text": "Notices for suppliers, for buyers or for both",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
-        },
-        {
-          "text": "List of the documents a partner still owes",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
         },
         {
           "text": "Partner Portal: a home page that counts what waits for a person, and shorter menu names",
@@ -2054,8 +2030,8 @@
           "lane": "shipped"
         },
         {
-          "text": "Chat Relay 0.5.2: group admins, renaming and reading members (need bridge 0.6.0); FLASH copy fix",
-          "since": "0.5.2",
+          "text": "Chat Relay 0.5.1: group admins, renaming and reading members (need bridge 0.6.0)",
+          "since": "0.5.1",
           "state": "production",
           "lane": "shipped"
         },
@@ -2067,7 +2043,7 @@
         },
         {
           "text": "Relay lists are clearer: messages show their kind and time, bridges no longer show a stale state.",
-          "since": "0.6.3",
+          "since": "0.6.2",
           "state": "production",
           "lane": "shipped"
         },
@@ -2198,12 +2174,6 @@
           "since": "0.7.0",
           "state": "production",
           "lane": "shipped"
-        },
-        {
-          "text": "Profile chooses which columns the items table shows",
-          "since": "",
-          "state": "planned",
-          "lane": "next"
         },
         {
           "text": "Ctrl+Enter only saves what a second person must submit",
@@ -2460,7 +2430,7 @@
           "lane": "shipped"
         },
         {
-          "text": "Number of packages beside the weighed weight on sales and purchase lines",
+          "text": "Number of packages beside the weighed weight on sales lines",
           "since": "",
           "state": "planned",
           "lane": "next"
@@ -2491,7 +2461,7 @@
         },
         {
           "text": "A sale larger than its label takes the oldest labels by itself",
-          "since": "0.10.1",
+          "since": "0.10.0",
           "state": "production",
           "lane": "shipped"
         },
@@ -2539,19 +2509,19 @@
         },
         {
           "text": "A new role for store staff: enter and submit goods received notes only, with prices off the form",
-          "since": "0.13.6",
+          "since": "0.13.3",
           "state": "production",
           "lane": "shipped"
         },
         {
           "text": "Stock by Age shows each product group's usual stay, and the stock that has stayed longer than usual.",
-          "since": "0.14.0",
+          "since": "0.16.0",
           "state": "production",
           "lane": "shipped"
         },
         {
           "text": "Goods received notes and supplier bills record how many boxes came, and the kilograms per box.",
-          "since": "0.15.0",
+          "since": "0.16.0",
           "state": "production",
           "lane": "shipped"
         },
@@ -2920,7 +2890,7 @@
           "lane": "shipped"
         },
         {
-          "text": "Returned cheques assigned to the right people for follow-up",
+          "text": "Bounced cheques the company gave assigned to the right people for follow-up",
           "since": "0.4.0",
           "state": "production",
           "lane": "shipped"
@@ -2957,7 +2927,7 @@
         },
         {
           "text": "Cheque Register: the Due Soon numbers open their list with the right dates",
-          "since": "0.7.3",
+          "since": "0.7.2",
           "state": "production",
           "lane": "shipped"
         },
@@ -3306,7 +3276,7 @@
           "lane": "now"
         },
         {
-          "text": "Bank Muscat: the menu is in groups (Pay, Collect, Accounts, Reports) with short names",
+          "text": "Bank Muscat: the menu is in five groups, from Pay and Collect to Setup and Logs, with short names",
           "since": "0.27.0",
           "state": "staging",
           "lane": "now"
@@ -3829,7 +3799,7 @@
         },
         {
           "text": "Bank facilities: the morning email keeps the date and the amount to repay on one line on a phone.",
-          "since": "0.4.0",
+          "since": "0.3.2",
           "state": "staging",
           "lane": "now"
         },
@@ -4130,7 +4100,7 @@
         },
         {
           "text": "Eleven more standard screens open their own page of the manual from the help link.",
-          "since": "0.3.0",
+          "since": "0.2.2",
           "state": "merged",
           "lane": "now"
         },
@@ -4152,7 +4122,7 @@
       "version_date": "2026-12-28",
       "next_version": "0.8.0",
       "slices_delivered": 2,
-      "note": "Built against the provider's published API; the first test waits for a test key from the provider",
+      "note": "Built against the provider's published API and tested on the provider's test server.",
       "features": [
         {
           "text": "Fawtara: sales invoices and credit notes queue for the e-invoicing provider, never sent twice",
@@ -4258,7 +4228,7 @@
         },
         {
           "text": "E-invoicing: can mark a document accepted when the Tax Authority's receipt arrives (off for now)",
-          "since": "0.5.0",
+          "since": "0.7.0",
           "state": "staging",
           "lane": "now"
         },
@@ -4330,7 +4300,7 @@
         },
         {
           "text": "E-invoices: the list shows the whole invoice number",
-          "since": "0.8.0",
+          "since": "0.7.3",
           "state": "merged",
           "lane": "now"
         },
@@ -4538,6 +4508,61 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
+      "text": "Planned: Payroll rules for working hours (planned)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
+      "text": "New: Overtime types for day and night work; rest-day and holiday premiums from dated rates, with the law's article (in production)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "HAUL",
+      "text": "New: Daily kilometres per vehicle, typed or uploaded from an Excel sheet (in production)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "ALIAS",
+      "text": "New: Quotations, orders, receipts and purchase invoices print with the partner's item names (in production)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "INTAKE",
+      "text": "New: Emailed documents filed under the company their supplier or customer belongs to (in production)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "INTAKE",
+      "text": "New: Late purchase orders listed for buyers each morning, by email and the buyers' group, once switched on (in production)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "INTAKE",
+      "text": "New: Doc Intake 0.33.0: a person is told when an emailed document waits (in production)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RELAY",
+      "text": "New: Chat Relay 0.5.1: group admins, renaming and reading members (need bridge 0.6.0) (in production)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FRESH",
+      "text": "Planned: Number of packages beside the weighed weight on sales lines (planned)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "CHEQUE",
+      "text": "New: Bounced cheques the company gave assigned to the right people for follow-up (in production)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "BANKMCT",
+      "text": "New: Bank Muscat: the menu is in five groups, from Pay and Collect to Setup and Logs, with short names (on the test system)"
+    },
     {
       "date": "2026-12-29",
       "tag": "OMAN",
@@ -4782,61 +4807,6 @@
       "date": "2026-12-28",
       "tag": "COUNTER",
       "text": "Hypermarket counters: clearer lists and reports, and long amounts are no longer cut off in small windows: now on the test system"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: uploads keep to each person's right to change prices: now on the test system"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: uploads keep to each person's right to change prices (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "OMAN",
-      "text": "New: Oman Base 0.33.0: fixes from the screen check; Input VAT Check never adds two companies' VAT together (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "OMAN",
-      "text": "New: Oman Base: warns when a standard-rated invoice has no buyer VAT number, or a customer has ours (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "TANDEM",
-      "text": "New: Trading between the two companies: the trading pair is filled in when there is only one. (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "TANDEM",
-      "text": "New: Trading between the two companies: long amounts are no longer cut off in lists, forms and reports. (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "TANDEM",
-      "text": "New: Trading between the two companies: printed notes and invoices show the company and people by name. (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "HAUL",
-      "text": "New: Fleet: large amounts are shown in full in the fleet cost reports. (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "HAUL",
-      "text": "New: Fleet: the trip expense and fuel statement lists show the whole amount and date on small screens. (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "ALIAS",
-      "text": "New: Item names for partners: a new name opens the full form with the partner filled in. (built)"
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "ALIAS",
-      "text": "New: Item names for partners: the import has a template to download; prints show Your Code only when there is one. (built)"
     }
   ]
 }
