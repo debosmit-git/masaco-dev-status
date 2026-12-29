@@ -2105,7 +2105,7 @@
       "last_stage": "production",
       "version": "0.19.1",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.19.2",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2342,6 +2342,24 @@
           "since": "0.19.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Rapid Entry: Ctrl+Enter now finishes a document. Ctrl+A only selects text, as in any browser.",
+          "since": "0.19.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: text typed in one document no longer appears in the next one.",
+          "since": "0.19.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: saving right after typing keeps the last line, and the cursor stays where it was put.",
+          "since": "0.19.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -4654,6 +4672,21 @@
   "activity": [
     {
       "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: Ctrl+Enter now finishes a document. Ctrl+A only selects text, as in any browser. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: text typed in one document no longer appears in the next one. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: saving right after typing keeps the last line, and the cursor stays where it was put. (built)"
+    },
+    {
+      "date": "2026-12-29",
       "tag": "OMAN",
       "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.: now on the test system"
     },
@@ -4936,21 +4969,6 @@
       "date": "2026-12-29",
       "tag": "CHEQUE",
       "text": "7 features now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "PULSE",
-      "text": "Version 0.3.2 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "PULSE",
-      "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "HELPLINK",
-      "text": "Version 0.3.0 is in production"
     }
   ]
 }
