@@ -566,13 +566,13 @@
         {
           "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.",
           "since": "0.37.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window.",
           "since": "0.37.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -1940,7 +1940,7 @@
         {
           "text": "Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests.",
           "since": "0.25.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4655,6 +4655,21 @@
     {
       "date": "2026-12-29",
       "tag": "OMAN",
+      "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
+      "text": "To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "PARTNERS",
+      "text": "Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
       "text": "New: Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes. (built)"
     },
     {
@@ -4936,21 +4951,6 @@
       "date": "2026-12-29",
       "tag": "HELPLINK",
       "text": "Version 0.3.0 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "HELPLINK",
-      "text": "Eleven more standard screens open their own page of the manual from the help link.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "HELPLINK",
-      "text": "Groundwork for opening the manual with the ERP sign-in. Not in use yet.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "COUNTER",
-      "text": "Version 0.14.1 is in production"
     }
   ]
 }
