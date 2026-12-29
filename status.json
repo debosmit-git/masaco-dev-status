@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.36.1",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.37.0",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -562,6 +562,18 @@
           "since": "0.36.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.",
+          "since": "0.37.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window.",
+          "since": "0.37.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -1669,7 +1681,7 @@
       "last_stage": "production",
       "version": "0.25.0",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.25.2",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of the documents each partner still owes are built.",
       "features": [
@@ -1924,6 +1936,12 @@
           "since": "0.24.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests.",
+          "since": "0.25.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2872,7 +2890,7 @@
         {
           "text": "On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders.",
           "since": "0.12.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3499,9 +3517,9 @@
       "description": "Compares the landed cost of goods from different markets.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.19.0",
+      "version": "0.19.1",
       "version_date": "2026-12-29",
-      "next_version": "0.19.1",
+      "next_version": "",
       "slices_delivered": 17,
       "note": "On the test system; not in daily use yet.",
       "features": [
@@ -3712,13 +3730,13 @@
         {
           "text": "Price Band by Origin leaves a cell empty where there is no price, instead of showing zero.",
           "since": "0.19.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Cost per Shipment leaves a cell empty where a cost per kilogram cannot be worked out, instead of showing zero.",
           "since": "0.19.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4226,9 +4244,9 @@
       "description": "E-invoices for the Tax Authority's Fawtara system: sales invoices and credit notes sent through the company's accredited e-invoicing provider, and the result recorded.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "version_date": "2026-12-29",
-      "next_version": "0.8.1",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "Built against the provider's published API and tested on the provider's test server.",
       "features": [
@@ -4421,7 +4439,7 @@
         {
           "text": "E-invoices: a read-only user no longer sees a button that leads to a \"Not permitted\" message",
           "since": "0.8.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4627,13 +4645,63 @@
         {
           "text": "Counter Sales: a count or write-off that waits for a second person shows in orange at once in its list.",
           "since": "0.14.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
+      "text": "New: Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "OMAN",
+      "text": "New: To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "PARTNERS",
+      "text": "New: Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests. (built)"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "LOCATE",
+      "text": "On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "TRADE",
+      "text": "Version 0.19.1 is on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "TRADE",
+      "text": "Price Band by Origin leaves a cell empty where there is no price, instead of showing zero.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "TRADE",
+      "text": "Cost per Shipment leaves a cell empty where a cost per kilogram cannot be worked out, instead of showing zero.: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FAWTARA",
+      "text": "Version 0.8.1 is on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "FAWTARA",
+      "text": "E-invoices: a read-only user no longer sees a button that leads to a \"Not permitted\" message: now on the test system"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "COUNTER",
+      "text": "Counter Sales: a count or write-off that waits for a second person shows in orange at once in its list.: now on the test system"
+    },
     {
       "date": "2026-12-29",
       "tag": "LOCATE",
@@ -4883,56 +4951,6 @@
       "date": "2026-12-29",
       "tag": "COUNTER",
       "text": "Version 0.14.1 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: clearer lists and reports, and long amounts are no longer cut off in small windows: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: uploads keep to each person's right to change prices: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "Customs codes can be loaded from a file on the Data Import screen.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "Doc Intake 0.39.1: the lines of every handed-in document show again, so a person can choose items.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RELAY",
-      "text": "Chat Relay tells its managers when the daily check of the phone fails.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: saving now waits for the last line typed, so no line is left out.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: only the item you typed is taken, and the cursor stays on the line you are on.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: a profile's fields are picked by name, and the page head shows Grand Total.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FRESH",
-      "text": "Fresh produce: a stock manager can open a new stock count without a \"Not permitted\" message.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "BANKMCT",
-      "text": "Version 0.39.1 is on the test system"
     }
   ]
 }
