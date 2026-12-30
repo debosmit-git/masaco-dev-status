@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.36.1",
+      "version": "0.37.0",
       "version_date": "2026-12-29",
-      "next_version": "0.37.0",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -566,14 +566,14 @@
         {
           "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.",
           "since": "0.37.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window.",
           "since": "0.37.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -1679,9 +1679,9 @@
       "description": "Suppliers and buyers sign in to hand in documents and see what the company has for them.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.25.0",
+      "version": "0.25.2",
       "version_date": "2026-12-29",
-      "next_version": "0.25.2",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Suppliers and buyers sign in, hand in documents and see where they stand. Buyers order from past items, the whole product list or in their own words, and can order again. Notices and a list of the documents each partner still owes are built.",
       "features": [
@@ -1940,8 +1940,8 @@
         {
           "text": "Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests.",
           "since": "0.25.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2103,9 +2103,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.19.1",
+      "version": "0.20.1",
       "version_date": "2026-12-29",
-      "next_version": "0.20.1",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2346,50 +2346,50 @@
         {
           "text": "Rapid Entry: Ctrl+Enter now finishes a document. Ctrl+A only selects text, as in any browser.",
           "since": "0.19.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: text typed in one document no longer appears in the next one.",
           "since": "0.19.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: saving right after typing keeps the last line, and the cursor stays where it was put.",
           "since": "0.19.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: new keys that do not clash with the browser. Alt+1 shows the list of all keys.",
           "since": "0.20.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: finishing a document right after choosing a customer's location now works.",
           "since": "0.20.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: a wrong date stays in its field with a short message, so it can be corrected at once.",
           "since": "0.20.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: after a line is deleted by key, the next product typed gets a line of its own.",
           "since": "0.20.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: a wrong date no longer brings a message onto the next form.",
           "since": "0.20.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2749,9 +2749,9 @@
       "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.0",
+      "version": "0.12.1",
       "version_date": "2026-12-29",
-      "next_version": "0.12.1",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -2938,8 +2938,8 @@
         {
           "text": "On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders.",
           "since": "0.12.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -4498,9 +4498,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.14.2",
+      "version": "0.14.3",
       "version_date": "2026-12-29",
-      "next_version": "0.14.3",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4693,13 +4693,68 @@
         {
           "text": "Counter Sales: a count or write-off that waits for a second person shows in orange at once in its list.",
           "since": "0.14.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-30",
+      "tag": "OMAN",
+      "text": "Version 0.37.0 is in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "OMAN",
+      "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.: now in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "OMAN",
+      "text": "To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window.: now in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "PARTNERS",
+      "text": "Version 0.25.2 is in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "PARTNERS",
+      "text": "Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests.: now in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "RAPID",
+      "text": "Version 0.20.1 is in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "RAPID",
+      "text": "8 features now in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "LOCATE",
+      "text": "Version 0.12.1 is in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "LOCATE",
+      "text": "On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders.: now in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "COUNTER",
+      "text": "Version 0.14.3 is in production"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "COUNTER",
+      "text": "Counter Sales: a count or write-off that waits for a second person shows in orange at once in its list.: now in production"
+    },
     {
       "date": "2026-12-30",
       "tag": "RAPID",
@@ -4944,61 +4999,6 @@
       "date": "2026-12-29",
       "tag": "OMAN",
       "text": "Version 0.36.0 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "7 features now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TANDEM",
-      "text": "Version 0.18.1 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TANDEM",
-      "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "HAUL",
-      "text": "Version 0.18.0 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "HAUL",
-      "text": "4 features now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "ALIAS",
-      "text": "Version 0.17.0 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "ALIAS",
-      "text": "Item names for partners: a new name opens the full form with the partner filled in.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "ALIAS",
-      "text": "Item names for partners: the import has a template to download; prints show Your Code only when there is one.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "Version 0.39.0 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "Doc Intake: lists carry their menu names, and the Documents list shows who each document is from: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "Doc Intake: amounts and prices show in full on a laptop screen; notes count lines in plain words: now in production"
     }
   ]
 }
