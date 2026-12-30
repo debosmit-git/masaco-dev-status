@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.37.0",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.38.0",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -574,6 +574,18 @@
           "since": "0.37.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Dot matrix invoice and delivery note now print in bigger, bold type across the full sheet width.",
+          "since": "0.38.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Goods received note prints in bold type.",
+          "since": "0.38.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -3181,7 +3193,7 @@
       "last_stage": "production",
       "version": "0.39.1",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.39.2",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -3555,6 +3567,12 @@
           "text": "The wage file for the bank now shows each employee's paid overtime hours",
           "since": "0.39.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Bank link: payment results are checked every three hours, as the bank asked.",
+          "since": "0.39.2",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -4703,6 +4721,21 @@
     {
       "date": "2026-12-30",
       "tag": "OMAN",
+      "text": "New: Dot matrix invoice and delivery note now print in bigger, bold type across the full sheet width. (built)"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "OMAN",
+      "text": "New: Goods received note prints in bold type. (built)"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "BANKMCT",
+      "text": "New: Bank link: payment results are checked every three hours, as the bank asked. (built)"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "OMAN",
       "text": "Version 0.37.0 is in production"
     },
     {
@@ -4984,21 +5017,6 @@
       "date": "2026-12-29",
       "tag": "FRESH",
       "text": "Fresh produce: a stock manager can open a new stock count without a \"Not permitted\" message.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "COUNTER",
-      "text": "Version 0.14.2 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "COUNTER",
-      "text": "Counter Sales: counts and write-offs that wait for a second person now show in orange in their lists.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "Version 0.36.0 is in production"
     }
   ]
 }
