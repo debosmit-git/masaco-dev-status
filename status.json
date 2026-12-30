@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-29",
-  "checked": "2026-12-29",
+  "generated": "2026-12-30",
+  "checked": "2026-12-30",
   "stages": [
     {
       "key": "planned",
@@ -2382,13 +2382,13 @@
         {
           "text": "Rapid Entry: after a line is deleted by key, the next product typed gets a line of its own.",
           "since": "0.20.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: a wrong date no longer brings a message onto the next form.",
           "since": "0.20.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4701,6 +4701,16 @@
   ],
   "activity": [
     {
+      "date": "2026-12-30",
+      "tag": "RAPID",
+      "text": "Rapid Entry: after a line is deleted by key, the next product typed gets a line of its own.: now on the test system"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "RAPID",
+      "text": "Rapid Entry: a wrong date no longer brings a message onto the next form.: now on the test system"
+    },
+    {
       "date": "2026-12-29",
       "tag": "RAPID",
       "text": "New: Rapid Entry: after a line is deleted by key, the next product typed gets a line of its own. (built)"
@@ -4989,16 +4999,6 @@
       "date": "2026-12-29",
       "tag": "INTAKE",
       "text": "Doc Intake: amounts and prices show in full on a laptop screen; notes count lines in plain words: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "PARTNERS",
-      "text": "Version 0.25.0 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "PARTNERS",
-      "text": "4 features now in production"
     }
   ]
 }
