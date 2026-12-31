@@ -609,7 +609,7 @@
       "last_stage": "production",
       "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "0.20.0",
+      "next_version": "0.21.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -822,6 +822,12 @@
           "since": "0.20.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "The margin of the month a company starts in now counts the stock it started with.",
+          "since": "0.21.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -833,7 +839,7 @@
       "last_stage": "production",
       "version": "0.18.0",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.19.0",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -1148,6 +1154,18 @@
           "since": "0.18.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Fuel card bills show one line per vehicle, with the fuel of its fridge unit included.",
+          "since": "0.19.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A fridge unit's vehicle entered after approval now counts when the fuel bill is made.",
+          "since": "0.19.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2853,7 +2871,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-31",
-      "next_version": "0.13.0",
+      "next_version": "0.13.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3059,6 +3077,12 @@
           "text": "Customer search also finds a customer by the number from the old system",
           "since": "0.13.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Sales forms: a correction in the Location box, made right after a choice, is now kept.",
+          "since": "0.13.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -3965,7 +3989,7 @@
       "last_stage": "production",
       "version": "0.11.0",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.12.0",
       "slices_delivered": 8,
       "note": "On the test system since 0.8.0; not in daily use yet.",
       "features": [
@@ -4081,6 +4105,18 @@
           "text": "Margin Desk: the Weekly Pack has a button that opens Customer Margin for the same week.",
           "since": "0.11.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Margin Desk: the Weekly Pack can show a month beside the month before.",
+          "since": "0.12.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Margin Desk: the home page no longer shows the number of orders with few quotations.",
+          "since": "0.12.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -4888,6 +4924,36 @@
   "activity": [
     {
       "date": "2026-12-31",
+      "tag": "TANDEM",
+      "text": "New: The margin of the month a company starts in now counts the stock it started with. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "HAUL",
+      "text": "New: Fuel card bills show one line per vehicle, with the fuel of its fridge unit included. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "HAUL",
+      "text": "New: A fridge unit's vehicle entered after approval now counts when the fuel bill is made. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "LOCATE",
+      "text": "New: Sales forms: a correction in the Location box, made right after a choice, is now kept. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "MARGIN",
+      "text": "New: Margin Desk: the Weekly Pack can show a month beside the month before. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "MARGIN",
+      "text": "New: Margin Desk: the home page no longer shows the number of orders with few quotations. (built)"
+    },
+    {
+      "date": "2026-12-31",
       "tag": "OMAN",
       "text": "Oman Base: a user can set one date for all their new documents until midnight. Off until switched on.: now on the test system"
     },
@@ -5155,36 +5221,6 @@
       "date": "2026-12-31",
       "tag": "RAPID",
       "text": "New: Rapid Entry: the cursor goes on to the quantity when a line is redrawn after a product is chosen. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "OMAN",
-      "text": "Version 0.38.0 is in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "OMAN",
-      "text": "Dot matrix invoice and delivery note now print in bigger, bold type across the full sheet width.: now in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "OMAN",
-      "text": "Goods received note prints in bold type.: now in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "OMAN",
-      "text": "Dot matrix invoice and delivery note now print in bigger, bold type across the full sheet width.: now on the test system"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "OMAN",
-      "text": "Goods received note prints in bold type.: now on the test system"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "BANKMCT",
-      "text": "Version 0.39.2 is on the test system"
     }
   ]
 }
