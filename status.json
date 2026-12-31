@@ -2117,7 +2117,7 @@
       "last_stage": "production",
       "version": "0.20.1",
       "version_date": "2026-12-29",
-      "next_version": "0.21.0",
+      "next_version": "0.21.1",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2436,12 +2436,24 @@
         {
           "text": "Rapid Entry can show matching products while you type, without waiting for the search.",
           "since": "0.21.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "This is switched off until someone turns it on in Rapid Entry Settings.",
           "since": "0.21.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: a product typed too early no longer picks a customer's delivery place",
+          "since": "0.21.1",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: the delivery place window says so when nothing was chosen",
+          "since": "0.21.1",
           "state": "merged",
           "lane": "now"
         }
@@ -2798,13 +2810,13 @@
         {
           "text": "Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out.",
           "since": "0.19.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Fresh produce: a new report and morning email list goods received at no price that still wait for their bill.",
           "since": "0.20.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2817,7 +2829,7 @@
       "last_stage": "production",
       "version": "0.12.1",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.12.2",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3006,6 +3018,12 @@
           "since": "0.12.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Customer delivery places: people who sign in from outside can no longer add or change them",
+          "since": "0.12.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -4620,7 +4638,7 @@
       "last_stage": "production",
       "version": "0.14.3",
       "version_date": "2026-12-29",
-      "next_version": "0.15.0",
+      "next_version": "0.16.0",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4819,6 +4837,12 @@
         {
           "text": "Counter reports: a branch can have its own share and a monthly minimum for the hypermarket.",
           "since": "0.15.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Hypermarket counters: a sales report that lists a product twice is refused",
+          "since": "0.16.0",
           "state": "merged",
           "lane": "now"
         }
@@ -4826,6 +4850,51 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: a product typed too early no longer picks a customer's delivery place (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: the delivery place window says so when nothing was chosen (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "Rapid Entry can show matching products while you type, without waiting for the search.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "This is switched off until someone turns it on in Rapid Entry Settings.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "FRESH",
+      "text": "Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "FRESH",
+      "text": "Fresh produce: a new report and morning email list goods received at no price that still wait for their bill.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "LOCATE",
+      "text": "New: Customer delivery places: people who sign in from outside can no longer add or change them (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "COUNTER",
+      "text": "New: Hypermarket counters: a sales report that lists a product twice is refused (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "COUNTER",
+      "text": "Counter reports: a branch can have its own share and a monthly minimum for the hypermarket.: now on the test system"
+    },
     {
       "date": "2026-12-31",
       "tag": "RAPID",
@@ -5080,51 +5149,6 @@
       "date": "2026-12-29",
       "tag": "RAPID",
       "text": "Rapid Entry: Ctrl+Enter now finishes a document. Ctrl+A only selects text, as in any browser.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: text typed in one document no longer appears in the next one.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: saving right after typing keeps the last line, and the cursor stays where it was put.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: Ctrl+Enter now finishes a document. Ctrl+A only selects text, as in any browser. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: text typed in one document no longer appears in the next one. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: saving right after typing keeps the last line, and the cursor stays where it was put. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "PARTNERS",
-      "text": "Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "New: Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes. (built)"
     }
   ]
 }
