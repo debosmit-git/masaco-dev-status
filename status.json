@@ -590,13 +590,13 @@
         {
           "text": "Oman Base: a user can set one date for all their new documents until midnight. Off until switched on.",
           "since": "0.39.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Oman Base: the date can be a day of the current month or later. An earlier month is refused.",
           "since": "0.39.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -814,13 +814,13 @@
         {
           "text": "A setting can refuse the same product on two lines of one document. It is off for now.",
           "since": "0.19.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Saving a sales document now warns about any line with price 0. Nothing is refused.",
           "since": "0.20.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3052,13 +3052,13 @@
         {
           "text": "Sales forms: choose the delivery place first, and the customer and prices are filled in",
           "since": "0.13.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Customer search also finds a customer by the number from the old system",
           "since": "0.13.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4889,6 +4889,36 @@
     {
       "date": "2026-12-31",
       "tag": "OMAN",
+      "text": "Oman Base: a user can set one date for all their new documents until midnight. Off until switched on.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "OMAN",
+      "text": "Oman Base: the date can be a day of the current month or later. An earlier month is refused.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "TANDEM",
+      "text": "A setting can refuse the same product on two lines of one document. It is off for now.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "TANDEM",
+      "text": "Saving a sales document now warns about any line with price 0. Nothing is refused.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "LOCATE",
+      "text": "Sales forms: choose the delivery place first, and the customer and prices are filled in: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "LOCATE",
+      "text": "Customer search also finds a customer by the number from the old system: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "OMAN",
       "text": "New: Oman Base: a user can set one date for all their new documents until midnight. Off until switched on. (built)"
     },
     {
@@ -5155,36 +5185,6 @@
       "date": "2026-12-30",
       "tag": "BANKMCT",
       "text": "Version 0.39.2 is on the test system"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "BANKMCT",
-      "text": "Bank link: payment results are checked every three hours, as the bank asked.: now on the test system"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "OMAN",
-      "text": "New: Dot matrix invoice and delivery note now print in bigger, bold type across the full sheet width. (built)"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "OMAN",
-      "text": "New: Goods received note prints in bold type. (built)"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "BANKMCT",
-      "text": "New: Bank link: payment results are checked every three hours, as the bank asked. (built)"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "OMAN",
-      "text": "Version 0.37.0 is in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "OMAN",
-      "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.: now in production"
     }
   ]
 }
