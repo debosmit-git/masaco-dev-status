@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "checked": "2026-12-31",
   "stages": [
     {
@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.37.0",
-      "version_date": "2026-12-29",
-      "next_version": "0.38.0",
+      "version": "0.38.0",
+      "version_date": "2026-12-30",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -578,14 +578,14 @@
         {
           "text": "Dot matrix invoice and delivery note now print in bigger, bold type across the full sheet width.",
           "since": "0.38.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Goods received note prints in bold type.",
           "since": "0.38.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -4719,6 +4719,21 @@
   ],
   "activity": [
     {
+      "date": "2026-12-31",
+      "tag": "OMAN",
+      "text": "Version 0.38.0 is in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "OMAN",
+      "text": "Dot matrix invoice and delivery note now print in bigger, bold type across the full sheet width.: now in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "OMAN",
+      "text": "Goods received note prints in bold type.: now in production"
+    },
+    {
       "date": "2026-12-30",
       "tag": "OMAN",
       "text": "Dot matrix invoice and delivery note now print in bigger, bold type across the full sheet width.: now on the test system"
@@ -5002,21 +5017,6 @@
       "date": "2026-12-29",
       "tag": "RELAY",
       "text": "Version 0.7.0 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RELAY",
-      "text": "Chat Relay tells its managers when the daily check of the phone fails.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Version 0.19.1 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: saving now waits for the last line typed, so no line is left out.: now in production"
     }
   ]
 }
