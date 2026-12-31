@@ -2418,19 +2418,19 @@
         {
           "text": "Rapid Entry: an arrow key pressed at once after typing now chooses from the right list.",
           "since": "0.20.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: Enter takes only a line that is really on the screen, also on a slow connection.",
           "since": "0.20.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: arrow keys also count while the list of locations or receipts is still opening.",
           "since": "0.20.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3221,9 +3221,9 @@
       "description": "Connection to the company's bank: balances and statements in the ERP, and payments sent from it for approval at the bank.",
       "stage": "staging",
       "last_stage": "production",
-      "version": "0.39.2",
-      "version_date": "2026-12-30",
-      "next_version": "0.40.2",
+      "version": "0.40.2",
+      "version_date": "2026-12-31",
+      "next_version": "",
       "slices_delivered": 19,
       "note": "Balances and statements, payments to suppliers in Oman and abroad, bills, standing orders, payment requests to customers, fee checks and cash views are built, for both companies. No payment leaves without a second person's approval in the ERP and authorisation in the bank's own online banking; the ERP holds no online banking passwords. Switched off until the link to the bank is ready for testing.",
       "features": [
@@ -3608,43 +3608,43 @@
         {
           "text": "Bank link: balances and statements are now read from the bank's test system.",
           "since": "0.39.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Bank link: the current balance is shown, not the one from the start of the day.",
           "since": "0.39.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Payments to the bank now carry the two details its test system asks for.",
           "since": "0.40.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The account's name at the bank is filled in when its balance is read.",
           "since": "0.40.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The company's number at the bank is saved without zeros at the front, as the bank asks.",
           "since": "0.40.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Bill and card payments send their codes in the form the bank accepts.",
           "since": "0.40.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Overseas payments send the amount with the decimals of their currency.",
           "since": "0.40.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4793,6 +4793,31 @@
     {
       "date": "2026-12-31",
       "tag": "RAPID",
+      "text": "Rapid Entry: an arrow key pressed at once after typing now chooses from the right list.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "Rapid Entry: Enter takes only a line that is really on the screen, also on a slow connection.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "Rapid Entry: arrow keys also count while the list of locations or receipts is still opening.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "BANKMCT",
+      "text": "Version 0.40.2 is on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "BANKMCT",
+      "text": "7 features now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
       "text": "New: Rapid Entry: an arrow key pressed at once after typing now chooses from the right list. (built)"
     },
     {
@@ -5064,31 +5089,6 @@
       "date": "2026-12-29",
       "tag": "TRADE",
       "text": "Cost per Shipment leaves a cell empty where a cost per kilogram cannot be worked out, instead of showing zero.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FAWTARA",
-      "text": "Version 0.8.1 is on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "FAWTARA",
-      "text": "E-invoices: a read-only user no longer sees a button that leads to a \"Not permitted\" message: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "COUNTER",
-      "text": "Counter Sales: a count or write-off that waits for a second person shows in orange at once in its list.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "LOCATE",
-      "text": "New: On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TRADE",
-      "text": "New: Price Band by Origin leaves a cell empty where there is no price, instead of showing zero. (built)"
     }
   ]
 }
