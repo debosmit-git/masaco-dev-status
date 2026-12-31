@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.38.0",
       "version_date": "2026-12-30",
-      "next_version": "",
+      "next_version": "0.39.0",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -586,6 +586,18 @@
           "since": "0.38.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Oman Base: a user can set one date for all their new documents until midnight. Off until switched on.",
+          "since": "0.39.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Oman Base: the date can be a day of the current month or later. An earlier month is refused.",
+          "since": "0.39.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -597,7 +609,7 @@
       "last_stage": "production",
       "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.20.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -798,6 +810,18 @@
           "since": "0.18.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "A setting can refuse the same product on two lines of one document. It is off for now.",
+          "since": "0.19.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Saving a sales document now warns about any line with price 0. Nothing is refused.",
+          "since": "0.20.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2829,7 +2853,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-31",
-      "next_version": "",
+      "next_version": "0.13.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3024,6 +3048,18 @@
           "since": "0.12.2",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Sales forms: choose the delivery place first, and the customer and prices are filled in",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Customer search also finds a customer by the number from the old system",
+          "since": "0.13.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -4852,6 +4888,36 @@
   "activity": [
     {
       "date": "2026-12-31",
+      "tag": "OMAN",
+      "text": "New: Oman Base: a user can set one date for all their new documents until midnight. Off until switched on. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "OMAN",
+      "text": "New: Oman Base: the date can be a day of the current month or later. An earlier month is refused. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "TANDEM",
+      "text": "New: A setting can refuse the same product on two lines of one document. It is off for now. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "TANDEM",
+      "text": "New: Saving a sales document now warns about any line with price 0. Nothing is refused. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "LOCATE",
+      "text": "New: Sales forms: choose the delivery place first, and the customer and prices are filled in (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "LOCATE",
+      "text": "New: Customer search also finds a customer by the number from the old system (built)"
+    },
+    {
+      "date": "2026-12-31",
       "tag": "RAPID",
       "text": "Version 0.21.1 is in production"
     },
@@ -5119,36 +5185,6 @@
       "date": "2026-12-30",
       "tag": "OMAN",
       "text": "Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes.: now in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "OMAN",
-      "text": "To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window.: now in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "PARTNERS",
-      "text": "Version 0.25.2 is in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "PARTNERS",
-      "text": "Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests.: now in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "RAPID",
-      "text": "Version 0.20.1 is in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "RAPID",
-      "text": "8 features now in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "LOCATE",
-      "text": "Version 0.12.1 is in production"
     }
   ]
 }
