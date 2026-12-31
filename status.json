@@ -2117,7 +2117,7 @@
       "last_stage": "production",
       "version": "0.20.1",
       "version_date": "2026-12-29",
-      "next_version": "0.20.3",
+      "next_version": "0.21.0",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2432,6 +2432,18 @@
           "since": "0.20.3",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Rapid Entry can show matching products while you type, without waiting for the search.",
+          "since": "0.21.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "This is switched off until someone turns it on in Rapid Entry Settings.",
+          "since": "0.21.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2443,7 +2455,7 @@
       "last_stage": "production",
       "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.20.0",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2782,6 +2794,18 @@
           "since": "0.18.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out.",
+          "since": "0.19.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Fresh produce: a new report and morning email list goods received at no price that still wait for their bill.",
+          "since": "0.20.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -4373,6 +4397,12 @@
           "since": "0.3.0",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Staff open the manual with their ERP sign-in; a company email is no longer needed.",
+          "since": "0.3.0",
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -4590,7 +4620,7 @@
       "last_stage": "production",
       "version": "0.14.3",
       "version_date": "2026-12-29",
-      "next_version": "",
+      "next_version": "0.15.0",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4785,11 +4815,47 @@
           "since": "0.14.3",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Counter reports: a branch can have its own share and a monthly minimum for the hypermarket.",
+          "since": "0.15.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry can show matching products while you type, without waiting for the search. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "New: This is switched off until someone turns it on in Rapid Entry Settings. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "FRESH",
+      "text": "New: Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "FRESH",
+      "text": "New: Fresh produce: a new report and morning email list goods received at no price that still wait for their bill. (built)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "HELPLINK",
+      "text": "New: Staff open the manual with their ERP sign-in; a company email is no longer needed. (in production)"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "COUNTER",
+      "text": "New: Counter reports: a branch can have its own share and a monthly minimum for the hypermarket. (built)"
+    },
     {
       "date": "2026-12-31",
       "tag": "RAPID",
@@ -5059,36 +5125,6 @@
       "date": "2026-12-29",
       "tag": "OMAN",
       "text": "New: Oman Base: the dot matrix layouts open by default for invoices, delivery notes and goods received notes. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "New: To email a customer an A4 invoice, choose Oman Tax Invoice in the Email window. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "PARTNERS",
-      "text": "New: Partner Portal: a buyer's delivery note always prints on plain paper; clearer printed requests. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "LOCATE",
-      "text": "On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TRADE",
-      "text": "Version 0.19.1 is on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TRADE",
-      "text": "Price Band by Origin leaves a cell empty where there is no price, instead of showing zero.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "TRADE",
-      "text": "Cost per Shipment leaves a cell empty where a cost per kilogram cannot be worked out, instead of showing zero.: now on the test system"
     }
   ]
 }
