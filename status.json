@@ -2115,9 +2115,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.20.1",
-      "version_date": "2026-12-29",
-      "next_version": "0.21.1",
+      "version": "0.21.1",
+      "version_date": "2026-12-31",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2406,56 +2406,56 @@
         {
           "text": "Rapid Entry: Enter takes the product, customer or supplier you chose with the arrow keys.",
           "since": "0.20.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: the cursor goes on to the quantity when a line is redrawn after a product is chosen.",
           "since": "0.20.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: an arrow key pressed at once after typing now chooses from the right list.",
           "since": "0.20.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: Enter takes only a line that is really on the screen, also on a slow connection.",
           "since": "0.20.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: arrow keys also count while the list of locations or receipts is still opening.",
           "since": "0.20.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry can show matching products while you type, without waiting for the search.",
           "since": "0.21.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "This is switched off until someone turns it on in Rapid Entry Settings.",
           "since": "0.21.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: a product typed too early no longer picks a customer's delivery place",
           "since": "0.21.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: the delivery place window says so when nothing was chosen",
           "since": "0.21.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2465,9 +2465,9 @@
       "description": "Perishable stock: its age against its shelf life, and what was rejected on arrival.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.18.1",
-      "version_date": "2026-12-29",
-      "next_version": "0.20.0",
+      "version": "0.20.0",
+      "version_date": "2026-12-31",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Shelf life, arrival and customer rejections, ripening, a morning email, order suggestions and cold room fill are built. Not in daily use yet.",
       "features": [
@@ -2810,14 +2810,14 @@
         {
           "text": "Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out.",
           "since": "0.19.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Fresh produce: a new report and morning email list goods received at no price that still wait for their bill.",
           "since": "0.20.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2827,9 +2827,9 @@
       "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.1",
-      "version_date": "2026-12-29",
-      "next_version": "0.12.2",
+      "version": "0.12.2",
+      "version_date": "2026-12-31",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3022,8 +3022,8 @@
         {
           "text": "Customer delivery places: people who sign in from outside can no longer add or change them",
           "since": "0.12.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -4636,9 +4636,9 @@
       "description": "Produce kept on hypermarket counters until sold: stock per counter, the sales the hypermarket reports, and the settlement against its statement.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.14.3",
-      "version_date": "2026-12-29",
-      "next_version": "0.16.0",
+      "version": "0.16.0",
+      "version_date": "2026-12-31",
+      "next_version": "",
       "slices_delivered": 2,
       "note": "The hypermarket's share is shown, not booked, until the accountant chooses how it is accounted for",
       "features": [
@@ -4837,19 +4837,69 @@
         {
           "text": "Counter reports: a branch can have its own share and a monthly minimum for the hypermarket.",
           "since": "0.15.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Hypermarket counters: a sales report that lists a product twice is refused",
           "since": "0.16.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "Version 0.21.1 is in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "9 features now in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "FRESH",
+      "text": "Version 0.20.0 is in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "FRESH",
+      "text": "Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out.: now in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "FRESH",
+      "text": "Fresh produce: a new report and morning email list goods received at no price that still wait for their bill.: now in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "LOCATE",
+      "text": "Version 0.12.2 is in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "LOCATE",
+      "text": "Customer delivery places: people who sign in from outside can no longer add or change them: now in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "COUNTER",
+      "text": "Version 0.16.0 is in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "COUNTER",
+      "text": "Counter reports: a branch can have its own share and a monthly minimum for the hypermarket.: now in production"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "COUNTER",
+      "text": "Hypermarket counters: a sales report that lists a product twice is refused: now in production"
+    },
     {
       "date": "2026-12-31",
       "tag": "RAPID",
@@ -5099,56 +5149,6 @@
       "date": "2026-12-30",
       "tag": "LOCATE",
       "text": "Version 0.12.1 is in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "LOCATE",
-      "text": "On the order screen for several locations, Ctrl+Enter is now the one key that shows the orders.: now in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "COUNTER",
-      "text": "Version 0.14.3 is in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "COUNTER",
-      "text": "Counter Sales: a count or write-off that waits for a second person shows in orange at once in its list.: now in production"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "RAPID",
-      "text": "Rapid Entry: after a line is deleted by key, the next product typed gets a line of its own.: now on the test system"
-    },
-    {
-      "date": "2026-12-30",
-      "tag": "RAPID",
-      "text": "Rapid Entry: a wrong date no longer brings a message onto the next form.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: after a line is deleted by key, the next product typed gets a line of its own. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: a wrong date no longer brings a message onto the next form. (built)"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: new keys that do not clash with the browser. Alt+1 shows the list of all keys.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: finishing a document right after choosing a customer's location now works.: now on the test system"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "RAPID",
-      "text": "Rapid Entry: a wrong date stays in its field with a short message, so it can be corrected at once.: now on the test system"
     }
   ]
 }
