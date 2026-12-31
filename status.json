@@ -2406,13 +2406,13 @@
         {
           "text": "Rapid Entry: Enter takes the product, customer or supplier you chose with the arrow keys.",
           "since": "0.20.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: the cursor goes on to the quantity when a line is redrawn after a product is chosen.",
           "since": "0.20.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4733,6 +4733,16 @@
     {
       "date": "2026-12-31",
       "tag": "RAPID",
+      "text": "Rapid Entry: Enter takes the product, customer or supplier you chose with the arrow keys.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
+      "text": "Rapid Entry: the cursor goes on to the quantity when a line is redrawn after a product is chosen.: now on the test system"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "RAPID",
       "text": "New: Rapid Entry: Enter takes the product, customer or supplier you chose with the arrow keys. (built)"
     },
     {
@@ -5019,16 +5029,6 @@
       "date": "2026-12-29",
       "tag": "OMAN",
       "text": "Version 0.36.1 is in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "OMAN",
-      "text": "Customs codes can be loaded from a file on the Data Import screen.: now in production"
-    },
-    {
-      "date": "2026-12-29",
-      "tag": "INTAKE",
-      "text": "Version 0.39.1 is in production"
     }
   ]
 }
