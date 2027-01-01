@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.38.0",
       "version_date": "2026-12-30",
-      "next_version": "0.40.1",
+      "next_version": "0.40.2",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -622,6 +622,12 @@
           "since": "0.40.1",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "The VAT return shows its note about sales from the earlier system in full, in two short rows.",
+          "since": "0.40.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -633,7 +639,7 @@
       "last_stage": "production",
       "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "0.21.1",
+      "next_version": "0.22.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -857,6 +863,12 @@
           "text": "Two Tandem messages now say how to close them, and one names the product.",
           "since": "0.21.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "A delivery sheet without prices can be printed from a sales order or a sales invoice.",
+          "since": "0.22.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2189,7 +2201,7 @@
       "last_stage": "production",
       "version": "0.21.1",
       "version_date": "2026-12-31",
-      "next_version": "",
+      "next_version": "0.21.2",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2528,6 +2540,24 @@
           "since": "0.21.1",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Rapid Entry: a quantity and a price typed quickly with Tab stay on the line.",
+          "since": "0.21.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: when the server is slow, the keys wait for it, and a message says that your typing is kept.",
+          "since": "0.21.2",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Rapid Entry: in a second new document, Enter takes the customer you typed, not another one.",
+          "since": "0.21.2",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2901,7 +2931,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-31",
-      "next_version": "0.13.1",
+      "next_version": "0.14.0",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3113,6 +3143,24 @@
           "text": "Sales forms: a correction in the Location box, made right after a choice, is now kept.",
           "since": "0.13.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Invoice Delivered Notes makes one draft invoice for each delivery note.",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Order for Several Locations shows products that are not on the customer's agreed list before orders are made.",
+          "since": "0.14.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "The Location box asks for the company first when it is empty.",
+          "since": "0.14.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -4955,6 +5003,46 @@
     {
       "date": "2027-01-01",
       "tag": "OMAN",
+      "text": "New: The VAT return shows its note about sales from the earlier system in full, in two short rows. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "TANDEM",
+      "text": "New: A delivery sheet without prices can be printed from a sales order or a sales invoice. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: a quantity and a price typed quickly with Tab stay on the line. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: when the server is slow, the keys wait for it, and a message says that your typing is kept. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "RAPID",
+      "text": "New: Rapid Entry: in a second new document, Enter takes the customer you typed, not another one. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "New: Invoice Delivered Notes makes one draft invoice for each delivery note. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "New: Order for Several Locations shows products that are not on the customer's agreed list before orders are made. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "New: The Location box asks for the company first when it is empty. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
       "text": "Account and cost center names with a web page character code are refused, on save and on rename: now on the test system"
     },
     {
@@ -5211,46 +5299,6 @@
       "date": "2026-12-31",
       "tag": "RAPID",
       "text": "Rapid Entry can show matching products while you type, without waiting for the search.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "This is switched off until someone turns it on in Rapid Entry Settings.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "FRESH",
-      "text": "Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "FRESH",
-      "text": "Fresh produce: a new report and morning email list goods received at no price that still wait for their bill.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "New: Customer delivery places: people who sign in from outside can no longer add or change them (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "COUNTER",
-      "text": "New: Hypermarket counters: a sales report that lists a product twice is refused (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "COUNTER",
-      "text": "Counter reports: a branch can have its own share and a monthly minimum for the hypermarket.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry can show matching products while you type, without waiting for the search. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "New: This is switched off until someone turns it on in Rapid Entry Settings. (built)"
     }
   ]
 }
