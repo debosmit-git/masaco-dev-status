@@ -620,7 +620,7 @@
         {
           "text": "Account and cost center names with a web page character code are refused, on save and on rename",
           "since": "0.40.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4955,6 +4955,11 @@
     {
       "date": "2027-01-01",
       "tag": "OMAN",
+      "text": "Account and cost center names with a web page character code are refused, on save and on rename: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
       "text": "New: Account and cost center names with a web page character code are refused, on save and on rename (built)"
     },
     {
@@ -5246,11 +5251,6 @@
       "date": "2026-12-31",
       "tag": "RAPID",
       "text": "New: This is switched off until someone turns it on in Rapid Entry Settings. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "FRESH",
-      "text": "New: Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out. (built)"
     }
   ]
 }
