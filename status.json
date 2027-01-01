@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.38.0",
       "version_date": "2026-12-30",
-      "next_version": "0.40.0",
+      "next_version": "0.40.1",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -602,18 +602,24 @@
         {
           "text": "VAT return: a warning when the quarter began before the company's first sale in this system",
           "since": "0.40.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Invoices brought over from the earlier system can keep their own numbers",
           "since": "0.40.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Invoices brought over from the earlier system are never emailed to customers",
           "since": "0.40.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Account and cost center names with a web page character code are refused, on save and on rename",
+          "since": "0.40.1",
           "state": "merged",
           "lane": "now"
         }
@@ -850,7 +856,7 @@
         {
           "text": "Two Tandem messages now say how to close them, and one names the product.",
           "since": "0.21.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -4949,6 +4955,31 @@
     {
       "date": "2027-01-01",
       "tag": "OMAN",
+      "text": "New: Account and cost center names with a web page character code are refused, on save and on rename (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
+      "text": "VAT return: a warning when the quarter began before the company's first sale in this system: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
+      "text": "Invoices brought over from the earlier system can keep their own numbers: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
+      "text": "Invoices brought over from the earlier system are never emailed to customers: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "TANDEM",
+      "text": "Two Tandem messages now say how to close them, and one names the product.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
       "text": "New: VAT return: a warning when the quarter began before the company's first sale in this system (built)"
     },
     {
@@ -5220,31 +5251,6 @@
       "date": "2026-12-31",
       "tag": "FRESH",
       "text": "New: Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "FRESH",
-      "text": "New: Fresh produce: a new report and morning email list goods received at no price that still wait for their bill. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "HELPLINK",
-      "text": "New: Staff open the manual with their ERP sign-in; a company email is no longer needed. (in production)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "COUNTER",
-      "text": "New: Counter reports: a branch can have its own share and a monthly minimum for the hypermarket. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "Rapid Entry: an arrow key pressed at once after typing now chooses from the right list.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "Rapid Entry: Enter takes only a line that is really on the screen, also on a slow connection.: now on the test system"
     }
   ]
 }
