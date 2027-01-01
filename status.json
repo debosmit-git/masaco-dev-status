@@ -3166,7 +3166,7 @@
         {
           "text": "Location box: Enter now picks only from the list for what you typed.",
           "since": "0.14.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -5008,6 +5008,11 @@
   "activity": [
     {
       "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "Location box: Enter now picks only from the list for what you typed.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
       "tag": "OMAN",
       "text": "The VAT return shows its note about sales from the earlier system in full, in two short rows.: now on the test system"
     },
@@ -5300,11 +5305,6 @@
       "date": "2026-12-31",
       "tag": "LOCATE",
       "text": "Customer delivery places: people who sign in from outside can no longer add or change them: now in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "COUNTER",
-      "text": "Version 0.16.0 is in production"
     }
   ]
 }
