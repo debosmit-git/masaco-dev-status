@@ -1,7 +1,7 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2026-12-31",
-  "checked": "2026-12-31",
+  "generated": "2027-01-01",
+  "checked": "2027-01-01",
   "stages": [
     {
       "key": "planned",
@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.38.0",
       "version_date": "2026-12-30",
-      "next_version": "0.39.0",
+      "next_version": "0.40.0",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -598,6 +598,24 @@
           "since": "0.39.0",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "VAT return: a warning when the quarter began before the company's first sale in this system",
+          "since": "0.40.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Invoices brought over from the earlier system can keep their own numbers",
+          "since": "0.40.0",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Invoices brought over from the earlier system are never emailed to customers",
+          "since": "0.40.0",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -609,7 +627,7 @@
       "last_stage": "production",
       "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "0.21.0",
+      "next_version": "0.21.1",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -827,6 +845,12 @@
           "text": "The margin of the month a company starts in now counts the stock it started with.",
           "since": "0.21.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Two Tandem messages now say how to close them, and one names the product.",
+          "since": "0.21.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -4923,6 +4947,26 @@
   ],
   "activity": [
     {
+      "date": "2027-01-01",
+      "tag": "OMAN",
+      "text": "New: VAT return: a warning when the quarter began before the company's first sale in this system (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
+      "text": "New: Invoices brought over from the earlier system can keep their own numbers (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
+      "text": "New: Invoices brought over from the earlier system are never emailed to customers (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "TANDEM",
+      "text": "New: Two Tandem messages now say how to close them, and one names the product. (built)"
+    },
+    {
       "date": "2026-12-31",
       "tag": "TANDEM",
       "text": "The margin of the month a company starts in now counts the stock it started with.: now on the test system"
@@ -5201,26 +5245,6 @@
       "date": "2026-12-31",
       "tag": "RAPID",
       "text": "Rapid Entry: Enter takes only a line that is really on the screen, also on a slow connection.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "Rapid Entry: arrow keys also count while the list of locations or receipts is still opening.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "BANKMCT",
-      "text": "Version 0.40.2 is on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "BANKMCT",
-      "text": "7 features now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: an arrow key pressed at once after typing now chooses from the right list. (built)"
     }
   ]
 }
