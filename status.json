@@ -874,7 +874,7 @@
         {
           "text": "Sales orders and invoices: a button prints the delivery sheet without prices.",
           "since": "0.23.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3178,7 +3178,7 @@
         {
           "text": "Location box: when several places fit, the list now opens unless you typed a whole code.",
           "since": "0.14.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -5021,6 +5021,16 @@
     {
       "date": "2027-01-01",
       "tag": "TANDEM",
+      "text": "Sales orders and invoices: a button prints the delivery sheet without prices.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "Location box: when several places fit, the list now opens unless you typed a whole code.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "TANDEM",
       "text": "New: Sales orders and invoices: a button prints the delivery sheet without prices. (built)"
     },
     {
@@ -5307,16 +5317,6 @@
       "date": "2026-12-31",
       "tag": "FRESH",
       "text": "Version 0.20.0 is in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "FRESH",
-      "text": "Fresh produce: a supplier bill whose price differs from its order or the last bill is now pointed out.: now in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "FRESH",
-      "text": "Fresh produce: a new report and morning email list goods received at no price that still wait for their bill.: now in production"
     }
   ]
 }
