@@ -626,7 +626,7 @@
         {
           "text": "The VAT return shows its note about sales from the earlier system in full, in two short rows.",
           "since": "0.40.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -868,7 +868,7 @@
         {
           "text": "A delivery sheet without prices can be printed from a sales order or a sales invoice.",
           "since": "0.22.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2544,19 +2544,19 @@
         {
           "text": "Rapid Entry: a quantity and a price typed quickly with Tab stay on the line.",
           "since": "0.21.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: when the server is slow, the keys wait for it, and a message says that your typing is kept.",
           "since": "0.21.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Rapid Entry: in a second new document, Enter takes the customer you typed, not another one.",
           "since": "0.21.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -2931,7 +2931,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-31",
-      "next_version": "0.14.0",
+      "next_version": "0.14.1",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3148,18 +3148,24 @@
         {
           "text": "Invoice Delivered Notes makes one draft invoice for each delivery note.",
           "since": "0.14.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Order for Several Locations shows products that are not on the customer's agreed list before orders are made.",
           "since": "0.14.0",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "The Location box asks for the company first when it is empty.",
           "since": "0.14.0",
+          "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Location box: Enter now picks only from the list for what you typed.",
+          "since": "0.14.1",
           "state": "merged",
           "lane": "now"
         }
@@ -5003,6 +5009,51 @@
     {
       "date": "2027-01-01",
       "tag": "OMAN",
+      "text": "The VAT return shows its note about sales from the earlier system in full, in two short rows.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "TANDEM",
+      "text": "A delivery sheet without prices can be printed from a sales order or a sales invoice.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "RAPID",
+      "text": "Rapid Entry: a quantity and a price typed quickly with Tab stay on the line.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "RAPID",
+      "text": "Rapid Entry: when the server is slow, the keys wait for it, and a message says that your typing is kept.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "RAPID",
+      "text": "Rapid Entry: in a second new document, Enter takes the customer you typed, not another one.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "New: Location box: Enter now picks only from the list for what you typed. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "Invoice Delivered Notes makes one draft invoice for each delivery note.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "Order for Several Locations shows products that are not on the customer's agreed list before orders are made.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "The Location box asks for the company first when it is empty.: now on the test system"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "OMAN",
       "text": "New: The VAT return shows its note about sales from the earlier system in full, in two short rows. (built)"
     },
     {
@@ -5254,51 +5305,6 @@
       "date": "2026-12-31",
       "tag": "COUNTER",
       "text": "Version 0.16.0 is in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "COUNTER",
-      "text": "Counter reports: a branch can have its own share and a monthly minimum for the hypermarket.: now in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: a sales report that lists a product twice is refused: now in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "Rapid Entry: a product typed too early no longer picks a customer's delivery place: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "Rapid Entry: the delivery place window says so when nothing was chosen: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "Customer delivery places: people who sign in from outside can no longer add or change them: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "COUNTER",
-      "text": "Hypermarket counters: a sales report that lists a product twice is refused: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: a product typed too early no longer picks a customer's delivery place (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: the delivery place window says so when nothing was chosen (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "Rapid Entry can show matching products while you type, without waiting for the search.: now on the test system"
     }
   ]
 }
