@@ -639,7 +639,7 @@
       "last_stage": "production",
       "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "0.22.0",
+      "next_version": "0.23.0",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -869,6 +869,12 @@
           "text": "A delivery sheet without prices can be printed from a sales order or a sales invoice.",
           "since": "0.22.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Sales orders and invoices: a button prints the delivery sheet without prices.",
+          "since": "0.23.0",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2931,7 +2937,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-31",
-      "next_version": "0.14.1",
+      "next_version": "0.14.2",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3167,6 +3173,12 @@
           "text": "Location box: Enter now picks only from the list for what you typed.",
           "since": "0.14.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Location box: when several places fit, the list now opens unless you typed a whole code.",
+          "since": "0.14.2",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -5008,6 +5020,16 @@
   "activity": [
     {
       "date": "2027-01-01",
+      "tag": "TANDEM",
+      "text": "New: Sales orders and invoices: a button prints the delivery sheet without prices. (built)"
+    },
+    {
+      "date": "2027-01-01",
+      "tag": "LOCATE",
+      "text": "New: Location box: when several places fit, the list now opens unless you typed a whole code. (built)"
+    },
+    {
+      "date": "2027-01-01",
       "tag": "LOCATE",
       "text": "Location box: Enter now picks only from the list for what you typed.: now on the test system"
     },
@@ -5295,16 +5317,6 @@
       "date": "2026-12-31",
       "tag": "FRESH",
       "text": "Fresh produce: a new report and morning email list goods received at no price that still wait for their bill.: now in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "Version 0.12.2 is in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "Customer delivery places: people who sign in from outside can no longer add or change them: now in production"
     }
   ]
 }
