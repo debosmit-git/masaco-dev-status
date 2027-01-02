@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.38.0",
       "version_date": "2026-12-30",
-      "next_version": "0.40.3",
+      "next_version": "0.40.6",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -634,6 +634,24 @@
           "since": "0.40.3",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "Prints show every customer LPO number, or say how many more there are, with the LPO date.",
+          "since": "0.40.4",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Sales forms now say LPO No. and LPO Date.",
+          "since": "0.40.5",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Goods received notes are titled GRN, and typing GRN in the search bar finds them.",
+          "since": "0.40.6",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -645,7 +663,7 @@
       "last_stage": "production",
       "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "0.23.1",
+      "next_version": "0.23.2",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -887,6 +905,12 @@
           "text": "The same-product notice no longer interrupts typing; a changed setting shows after a page reload.",
           "since": "0.23.1",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "The Delivery Sheet shows every customer order number, or says how many did not fit.",
+          "since": "0.23.2",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2949,7 +2973,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-31",
-      "next_version": "0.14.3",
+      "next_version": "0.14.4",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3197,6 +3221,12 @@
           "text": "Location box: typing a town now always shows the list when several places fit.",
           "since": "0.14.3",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Location box: Enter in an empty box no longer fills in a location or changes the customer.",
+          "since": "0.14.4",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -5039,6 +5069,31 @@
     {
       "date": "2027-01-02",
       "tag": "OMAN",
+      "text": "New: Prints show every customer LPO number, or say how many more there are, with the LPO date. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "New: Sales forms now say LPO No. and LPO Date. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "New: Goods received notes are titled GRN, and typing GRN in the search bar finds them. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "TANDEM",
+      "text": "New: The Delivery Sheet shows every customer order number, or says how many did not fit. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "New: Location box: Enter in an empty box no longer fills in a location or changes the customer. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
       "text": "The dot matrix invoice prints a long company name in full above the signature.: now on the test system"
     },
     {
@@ -5310,31 +5365,6 @@
       "date": "2026-12-31",
       "tag": "TANDEM",
       "text": "Saving a sales document now warns about any line with price 0. Nothing is refused.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "Sales forms: choose the delivery place first, and the customer and prices are filled in: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "Customer search also finds a customer by the number from the old system: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "OMAN",
-      "text": "New: Oman Base: a user can set one date for all their new documents until midnight. Off until switched on. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "OMAN",
-      "text": "New: Oman Base: the date can be a day of the current month or later. An earlier month is refused. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "TANDEM",
-      "text": "New: A setting can refuse the same product on two lines of one document. It is off for now. (built)"
     }
   ]
 }
