@@ -35,8 +35,8 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.38.0",
-      "version_date": "2026-12-30",
+      "version": "0.40.3",
+      "version_date": "2027-01-02",
       "next_version": "0.40.6",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
@@ -590,67 +590,67 @@
         {
           "text": "Oman Base: a user can set one date for all their new documents until midnight. Off until switched on.",
           "since": "0.39.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Oman Base: the date can be a day of the current month or later. An earlier month is refused.",
           "since": "0.39.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "VAT return: a warning when the quarter began before the company's first sale in this system",
           "since": "0.40.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Invoices brought over from the earlier system can keep their own numbers",
           "since": "0.40.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Invoices brought over from the earlier system are never emailed to customers",
           "since": "0.40.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Account and cost center names with a web page character code are refused, on save and on rename",
           "since": "0.40.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The VAT return shows its note about sales from the earlier system in full, in two short rows.",
           "since": "0.40.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The dot matrix invoice prints a long company name in full above the signature.",
           "since": "0.40.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Prints show every customer LPO number, or say how many more there are, with the LPO date.",
           "since": "0.40.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Sales forms now say LPO No. and LPO Date.",
           "since": "0.40.5",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         },
         {
           "text": "Goods received notes are titled GRN, and typing GRN in the search bar finds them.",
           "since": "0.40.6",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -661,8 +661,8 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.18.1",
-      "version_date": "2026-12-29",
+      "version": "0.23.1",
+      "version_date": "2027-01-02",
       "next_version": "0.23.2",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
@@ -868,49 +868,49 @@
         {
           "text": "A setting can refuse the same product on two lines of one document. It is off for now.",
           "since": "0.19.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Saving a sales document now warns about any line with price 0. Nothing is refused.",
           "since": "0.20.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The margin of the month a company starts in now counts the stock it started with.",
           "since": "0.21.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Two Tandem messages now say how to close them, and one names the product.",
           "since": "0.21.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A delivery sheet without prices can be printed from a sales order or a sales invoice.",
           "since": "0.22.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Sales orders and invoices: a button prints the delivery sheet without prices.",
           "since": "0.23.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The same-product notice no longer interrupts typing; a changed setting shows after a page reload.",
           "since": "0.23.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The Delivery Sheet shows every customer order number, or says how many did not fit.",
           "since": "0.23.2",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -921,9 +921,9 @@
       "description": "Vehicles: fuel and trip costs, repairs, papers that fall due, a view for the workshop.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.18.0",
-      "version_date": "2026-12-29",
-      "next_version": "0.19.0",
+      "version": "0.19.0",
+      "version_date": "2027-01-01",
+      "next_version": "",
       "slices_delivered": 0,
       "note": "Vehicles, fridge units, papers, fuel checks, the workshop, delivery runs and costs are built. Not in daily use yet.",
       "features": [
@@ -1242,14 +1242,14 @@
         {
           "text": "Fuel card bills show one line per vehicle, with the fuel of its fridge unit included.",
           "since": "0.19.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "A fridge unit's vehicle entered after approval now counts when the fuel bill is made.",
           "since": "0.19.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2241,9 +2241,9 @@
       "description": "Keyboard-only entry for documents with many lines.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.21.1",
-      "version_date": "2026-12-31",
-      "next_version": "0.21.2",
+      "version": "0.21.2",
+      "version_date": "2027-01-01",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2586,20 +2586,20 @@
         {
           "text": "Rapid Entry: a quantity and a price typed quickly with Tab stay on the line.",
           "since": "0.21.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: when the server is slow, the keys wait for it, and a message says that your typing is kept.",
           "since": "0.21.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Rapid Entry: in a second new document, Enter takes the customer you typed, not another one.",
           "since": "0.21.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2971,8 +2971,8 @@
       "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.12.2",
-      "version_date": "2026-12-31",
+      "version": "0.14.3",
+      "version_date": "2027-01-02",
       "next_version": "0.14.4",
       "slices_delivered": 1,
       "note": "",
@@ -3172,61 +3172,61 @@
         {
           "text": "Sales forms: choose the delivery place first, and the customer and prices are filled in",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Customer search also finds a customer by the number from the old system",
           "since": "0.13.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Sales forms: a correction in the Location box, made right after a choice, is now kept.",
           "since": "0.13.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Invoice Delivered Notes makes one draft invoice for each delivery note.",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Order for Several Locations shows products that are not on the customer's agreed list before orders are made.",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "The Location box asks for the company first when it is empty.",
           "since": "0.14.0",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Location box: Enter now picks only from the list for what you typed.",
           "since": "0.14.1",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Location box: when several places fit, the list now opens unless you typed a whole code.",
           "since": "0.14.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Location box: typing a town now always shows the list when several places fit.",
           "since": "0.14.3",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Location box: Enter in an empty box no longer fills in a location or changes the customer.",
           "since": "0.14.4",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -5069,6 +5069,96 @@
     {
       "date": "2027-01-02",
       "tag": "OMAN",
+      "text": "Version 0.40.3 is in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "8 features now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "Prints show every customer LPO number, or say how many more there are, with the LPO date.: now on the test system"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "Sales forms now say LPO No. and LPO Date.: now on the test system"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "Goods received notes are titled GRN, and typing GRN in the search bar finds them.: now on the test system"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "TANDEM",
+      "text": "Version 0.23.1 is in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "TANDEM",
+      "text": "7 features now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "TANDEM",
+      "text": "The Delivery Sheet shows every customer order number, or says how many did not fit.: now on the test system"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "HAUL",
+      "text": "Version 0.19.0 is in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "HAUL",
+      "text": "Fuel card bills show one line per vehicle, with the fuel of its fridge unit included.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "HAUL",
+      "text": "A fridge unit's vehicle entered after approval now counts when the fuel bill is made.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "RAPID",
+      "text": "Version 0.21.2 is in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "RAPID",
+      "text": "Rapid Entry: a quantity and a price typed quickly with Tab stay on the line.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "RAPID",
+      "text": "Rapid Entry: when the server is slow, the keys wait for it, and a message says that your typing is kept.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "RAPID",
+      "text": "Rapid Entry: in a second new document, Enter takes the customer you typed, not another one.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "Version 0.14.3 is in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "9 features now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "Location box: Enter in an empty box no longer fills in a location or changes the customer.: now on the test system"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
       "text": "New: Prints show every customer LPO number, or say how many more there are, with the LPO date. (built)"
     },
     {
@@ -5275,96 +5365,6 @@
       "date": "2027-01-01",
       "tag": "OMAN",
       "text": "New: Invoices brought over from the earlier system are never emailed to customers (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "TANDEM",
-      "text": "New: Two Tandem messages now say how to close them, and one names the product. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "TANDEM",
-      "text": "The margin of the month a company starts in now counts the stock it started with.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "HAUL",
-      "text": "Fuel card bills show one line per vehicle, with the fuel of its fridge unit included.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "HAUL",
-      "text": "A fridge unit's vehicle entered after approval now counts when the fuel bill is made.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "Sales forms: a correction in the Location box, made right after a choice, is now kept.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "MARGIN",
-      "text": "Version 0.12.0 is on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "MARGIN",
-      "text": "Margin Desk: the Weekly Pack can show a month beside the month before.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "MARGIN",
-      "text": "Margin Desk: the home page no longer shows the number of orders with few quotations.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "TANDEM",
-      "text": "New: The margin of the month a company starts in now counts the stock it started with. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "HAUL",
-      "text": "New: Fuel card bills show one line per vehicle, with the fuel of its fridge unit included. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "HAUL",
-      "text": "New: A fridge unit's vehicle entered after approval now counts when the fuel bill is made. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "New: Sales forms: a correction in the Location box, made right after a choice, is now kept. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "MARGIN",
-      "text": "New: Margin Desk: the Weekly Pack can show a month beside the month before. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "MARGIN",
-      "text": "New: Margin Desk: the home page no longer shows the number of orders with few quotations. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "OMAN",
-      "text": "Oman Base: a user can set one date for all their new documents until midnight. Off until switched on.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "OMAN",
-      "text": "Oman Base: the date can be a day of the current month or later. An earlier month is refused.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "TANDEM",
-      "text": "A setting can refuse the same product on two lines of one document. It is off for now.: now on the test system"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "TANDEM",
-      "text": "Saving a sales document now warns about any line with price 0. Nothing is refused.: now on the test system"
     }
   ]
 }
