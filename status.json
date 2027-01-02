@@ -35,9 +35,9 @@
       "description": "Oman localisation: VAT, tax invoices, regional and payroll setup, in English and Arabic.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.40.3",
+      "version": "0.40.6",
       "version_date": "2027-01-02",
-      "next_version": "0.40.6",
+      "next_version": "",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -638,20 +638,20 @@
         {
           "text": "Prints show every customer LPO number, or say how many more there are, with the LPO date.",
           "since": "0.40.4",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Sales forms now say LPO No. and LPO Date.",
           "since": "0.40.5",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         },
         {
           "text": "Goods received notes are titled GRN, and typing GRN in the search bar finds them.",
           "since": "0.40.6",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -661,9 +661,9 @@
       "description": "Two companies that share stock: the invoices between them are prepared by the system.",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.23.1",
+      "version": "0.23.2",
       "version_date": "2027-01-02",
-      "next_version": "0.23.2",
+      "next_version": "",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -910,8 +910,8 @@
         {
           "text": "The Delivery Sheet shows every customer order number, or says how many did not fit.",
           "since": "0.23.2",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -2971,9 +2971,9 @@
       "description": "A client's branches under one customer, with sales and unpaid invoices per branch",
       "stage": "production",
       "last_stage": "production",
-      "version": "0.14.3",
+      "version": "0.14.4",
       "version_date": "2027-01-02",
-      "next_version": "0.14.4",
+      "next_version": "",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3226,8 +3226,8 @@
         {
           "text": "Location box: Enter in an empty box no longer fills in a location or changes the customer.",
           "since": "0.14.4",
-          "state": "staging",
-          "lane": "now"
+          "state": "production",
+          "lane": "shipped"
         }
       ]
     },
@@ -5069,6 +5069,46 @@
     {
       "date": "2027-01-02",
       "tag": "OMAN",
+      "text": "Version 0.40.6 is in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "Prints show every customer LPO number, or say how many more there are, with the LPO date.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "Sales forms now say LPO No. and LPO Date.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "Goods received notes are titled GRN, and typing GRN in the search bar finds them.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "TANDEM",
+      "text": "Version 0.23.2 is in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "TANDEM",
+      "text": "The Delivery Sheet shows every customer order number, or says how many did not fit.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "Version 0.14.4 is in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "Location box: Enter in an empty box no longer fills in a location or changes the customer.: now in production"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
       "text": "Version 0.40.3 is in production"
     },
     {
@@ -5325,46 +5365,6 @@
       "date": "2027-01-01",
       "tag": "OMAN",
       "text": "Account and cost center names with a web page character code are refused, on save and on rename: now on the test system"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "OMAN",
-      "text": "New: Account and cost center names with a web page character code are refused, on save and on rename (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "OMAN",
-      "text": "VAT return: a warning when the quarter began before the company's first sale in this system: now on the test system"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "OMAN",
-      "text": "Invoices brought over from the earlier system can keep their own numbers: now on the test system"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "OMAN",
-      "text": "Invoices brought over from the earlier system are never emailed to customers: now on the test system"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "TANDEM",
-      "text": "Two Tandem messages now say how to close them, and one names the product.: now on the test system"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "OMAN",
-      "text": "New: VAT return: a warning when the quarter began before the company's first sale in this system (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "OMAN",
-      "text": "New: Invoices brought over from the earlier system can keep their own numbers (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "OMAN",
-      "text": "New: Invoices brought over from the earlier system are never emailed to customers (built)"
     }
   ]
 }
