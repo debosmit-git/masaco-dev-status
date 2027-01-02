@@ -1,6 +1,6 @@
 {
   "title": "MASACO ERP: app development status",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "checked": "2027-01-02",
   "stages": [
     {
@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.38.0",
       "version_date": "2026-12-30",
-      "next_version": "0.40.2",
+      "next_version": "0.40.3",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -628,6 +628,12 @@
           "since": "0.40.2",
           "state": "staging",
           "lane": "now"
+        },
+        {
+          "text": "The dot matrix invoice prints a long company name in full above the signature.",
+          "since": "0.40.3",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -639,7 +645,7 @@
       "last_stage": "production",
       "version": "0.18.1",
       "version_date": "2026-12-29",
-      "next_version": "0.23.0",
+      "next_version": "0.23.1",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -875,6 +881,12 @@
           "text": "Sales orders and invoices: a button prints the delivery sheet without prices.",
           "since": "0.23.0",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "The same-product notice no longer interrupts typing; a changed setting shows after a page reload.",
+          "since": "0.23.1",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -2937,7 +2949,7 @@
       "last_stage": "production",
       "version": "0.12.2",
       "version_date": "2026-12-31",
-      "next_version": "0.14.2",
+      "next_version": "0.14.3",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3179,6 +3191,12 @@
           "text": "Location box: when several places fit, the list now opens unless you typed a whole code.",
           "since": "0.14.2",
           "state": "staging",
+          "lane": "now"
+        },
+        {
+          "text": "Location box: typing a town now always shows the list when several places fit.",
+          "since": "0.14.3",
+          "state": "merged",
           "lane": "now"
         }
       ]
@@ -5019,6 +5037,21 @@
   ],
   "activity": [
     {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "New: The dot matrix invoice prints a long company name in full above the signature. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "TANDEM",
+      "text": "New: The same-product notice no longer interrupts typing; a changed setting shows after a page reload. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "New: Location box: typing a town now always shows the list when several places fit. (built)"
+    },
+    {
       "date": "2027-01-01",
       "tag": "TANDEM",
       "text": "Sales orders and invoices: a button prints the delivery sheet without prices.: now on the test system"
@@ -5302,21 +5335,6 @@
       "date": "2026-12-31",
       "tag": "LOCATE",
       "text": "New: Customer search also finds a customer by the number from the old system (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "Version 0.21.1 is in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "RAPID",
-      "text": "9 features now in production"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "FRESH",
-      "text": "Version 0.20.0 is in production"
     }
   ]
 }
