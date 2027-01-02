@@ -37,7 +37,7 @@
       "last_stage": "production",
       "version": "0.40.6",
       "version_date": "2027-01-02",
-      "next_version": "",
+      "next_version": "0.40.8",
       "slices_delivered": 12,
       "note": "Built in slices. Leave and overtime rules and the e-invoice file are built; working hours rules are still to come.",
       "features": [
@@ -652,6 +652,24 @@
           "since": "0.40.6",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "The search bar also understands words from the old system, such as Credit Sale, GRV and Stock Card",
+          "since": "0.40.7",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A4 tax invoices with many LPO numbers keep each number whole and the header readable",
+          "since": "0.40.8",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "On crowded dot matrix lines, missing LPO numbers are counted as +2",
+          "since": "0.40.8",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -663,7 +681,7 @@
       "last_stage": "production",
       "version": "0.23.2",
       "version_date": "2027-01-02",
-      "next_version": "",
+      "next_version": "0.23.3",
       "slices_delivered": 3,
       "note": "Built in slices: period invoices, cost and receipt pass-on, stock counts, losses and the reports comparing both companies.",
       "features": [
@@ -2243,7 +2261,7 @@
       "last_stage": "production",
       "version": "0.21.2",
       "version_date": "2027-01-01",
-      "next_version": "",
+      "next_version": "0.21.4",
       "slices_delivered": 1,
       "note": "Enter between fields, one-key accept, profiles, function keys and less waiting per line are built. Installed on the live system but switched off; the timing test with the person who enters invoices is not done yet.",
       "features": [
@@ -2600,6 +2618,48 @@
           "since": "0.21.2",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "After Ctrl+Enter, typing on no longer submits the document by accident.",
+          "since": "0.21.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Numbers typed while a message opens go into the right box.",
+          "since": "0.21.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "A notice stays on the screen when something you typed was not entered.",
+          "since": "0.21.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "After a price is corrected with the mouse, the next product goes on a new line.",
+          "since": "0.21.3",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "In a copied quotation, the next product goes on a new line.",
+          "since": "0.21.4",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Lines typed before the delivery place is chosen now bring a clear notice.",
+          "since": "0.21.4",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Payments and receipts can be typed with the Enter key alone.",
+          "since": "0.21.4",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -2973,7 +3033,7 @@
       "last_stage": "production",
       "version": "0.14.4",
       "version_date": "2027-01-02",
-      "next_version": "",
+      "next_version": "0.14.5",
       "slices_delivered": 1,
       "note": "",
       "features": [
@@ -3228,6 +3288,24 @@
           "since": "0.14.4",
           "state": "production",
           "lane": "shipped"
+        },
+        {
+          "text": "Order for Several Locations lists only the customers of the chosen company.",
+          "since": "0.14.5",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Location box: a warning when a typed code also belongs to a place of the other company.",
+          "since": "0.14.5",
+          "state": "merged",
+          "lane": "now"
+        },
+        {
+          "text": "Location box: when nothing is found, the message names the company to check.",
+          "since": "0.14.5",
+          "state": "merged",
+          "lane": "now"
         }
       ]
     },
@@ -5069,6 +5147,41 @@
     {
       "date": "2027-01-02",
       "tag": "OMAN",
+      "text": "New: The search bar also understands words from the old system, such as Credit Sale, GRV and Stock Card (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "New: A4 tax invoices with many LPO numbers keep each number whole and the header readable (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
+      "text": "New: On crowded dot matrix lines, missing LPO numbers are counted as +2 (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "RAPID",
+      "text": "7 features added to the list"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "New: Order for Several Locations lists only the customers of the chosen company. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "New: Location box: a warning when a typed code also belongs to a place of the other company. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "New: Location box: when nothing is found, the message names the company to check. (built)"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
       "text": "Version 0.40.6 is in production"
     },
     {
@@ -5330,41 +5443,6 @@
       "date": "2027-01-01",
       "tag": "TANDEM",
       "text": "New: A delivery sheet without prices can be printed from a sales order or a sales invoice. (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: a quantity and a price typed quickly with Tab stay on the line. (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: when the server is slow, the keys wait for it, and a message says that your typing is kept. (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "RAPID",
-      "text": "New: Rapid Entry: in a second new document, Enter takes the customer you typed, not another one. (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "LOCATE",
-      "text": "New: Invoice Delivered Notes makes one draft invoice for each delivery note. (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "LOCATE",
-      "text": "New: Order for Several Locations shows products that are not on the customer's agreed list before orders are made. (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "LOCATE",
-      "text": "New: The Location box asks for the company first when it is empty. (built)"
-    },
-    {
-      "date": "2027-01-01",
-      "tag": "OMAN",
-      "text": "Account and cost center names with a web page character code are refused, on save and on rename: now on the test system"
     }
   ]
 }
