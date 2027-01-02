@@ -632,7 +632,7 @@
         {
           "text": "The dot matrix invoice prints a long company name in full above the signature.",
           "since": "0.40.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -886,7 +886,7 @@
         {
           "text": "The same-product notice no longer interrupts typing; a changed setting shows after a page reload.",
           "since": "0.23.1",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -3196,7 +3196,7 @@
         {
           "text": "Location box: typing a town now always shows the list when several places fit.",
           "since": "0.14.3",
-          "state": "merged",
+          "state": "staging",
           "lane": "now"
         }
       ]
@@ -5039,6 +5039,21 @@
     {
       "date": "2027-01-02",
       "tag": "OMAN",
+      "text": "The dot matrix invoice prints a long company name in full above the signature.: now on the test system"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "TANDEM",
+      "text": "The same-product notice no longer interrupts typing; a changed setting shows after a page reload.: now on the test system"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "LOCATE",
+      "text": "Location box: typing a town now always shows the list when several places fit.: now on the test system"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "OMAN",
       "text": "New: The dot matrix invoice prints a long company name in full above the signature. (built)"
     },
     {
@@ -5320,21 +5335,6 @@
       "date": "2026-12-31",
       "tag": "TANDEM",
       "text": "New: A setting can refuse the same product on two lines of one document. It is off for now. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "TANDEM",
-      "text": "New: Saving a sales document now warns about any line with price 0. Nothing is refused. (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "New: Sales forms: choose the delivery place first, and the customer and prices are filled in (built)"
-    },
-    {
-      "date": "2026-12-31",
-      "tag": "LOCATE",
-      "text": "New: Customer search also finds a customer by the number from the old system (built)"
     }
   ]
 }
